@@ -1,0 +1,1238 @@
+[
+ {
+  "id": "r1",
+  "title": "阅读理解",
+  "paragraphs": [
+   "Distinctive handmade products showing Chinese culture and art have proved popular at the 2023 China Cross-Border E-Commerce Trade Fair that opened on March 18 in Fuzhou, East China’s Fujian Province.",
+   "Handmade items have been a very popular category in cross-border e-commerce trade and there is a rise in the interest in Chinese cultural items overseas, says Huang Chaoying, head of communication work with the three-day fair.",
+   "“We’ve attracted more than 100 handmade enterprises to the fair this year,” Huang says.",
+   "“A considerable number of items carry Chinese cultural messages,” he adds.",
+   "Dou Weiyong with Fuyue Daily Necessities Manufacturing Co., based in Shaowu, Fujian Province, has been contacted by many international buyers.",
+   "“Many international buyers, especially those from Europe, have shown great interest in our bamboo products,” Dou says. It is the second time he has joined the fair.",
+   "“We have three booths exhibiting our products this year, as opposed to just one we had last year, and we have also increased the varieties of our products,” says Dou.",
+   "Zhang Bin from Beijing Meida Technology Co. was also surrounded by visitors at the fair asking about details of the delicate works featuring the country’s palatial art from the Ming (1368-1644) and Qing (1644-1911) dynasties.",
+   "“We joined the fair to have a try, and the feedback has been very positive,” Zhang says.",
+   "“Next, we will bring more products featuring traditional Chinese culture and related elements to the overseas market,” Zhang says."
+  ],
+  "questions": [
+   {
+    "n": 1,
+    "stem": "What products were shown at the 2023 China Cross-Border E-Commerce Trade Fair?",
+    "options": {
+     "A": "Imported products.",
+     "B": "Handmade products.",
+     "C": "Technological products.",
+     "D": "Mass-produced products."
+    },
+    "a": "B",
+    "quote": "Distinctive handmade products showing Chinese culture and art have proved popular at the 2023 China Cross-Border E-Commerce Trade Fair that opened on March 18 in Fuzhou, East China’s Fujian Province.",
+    "why": "第一句以 Distinctive handmade products 作主语，后面的竹制品和宫廷艺术作品均为例子。",
+    "reject": {
+     "A": "文中说展品走向海外。",
+     "C": "参展公司的名称里有 Technology，不能据此判断展品种类。",
+     "D": "handmade 强调手工制作。"
+    }
+   },
+   {
+    "n": 2,
+    "stem": "Which is true about handmade items in cross-border e-commerce trade according to Huang Chaoying?",
+    "options": {
+     "A": "They are as popular as before.",
+     "B": "There are not enough booths for them.",
+     "C": "Fewer enterprises are interested in them.",
+     "D": "Fewer international buyers show interest in them."
+    },
+    "a": "A",
+    "quote": "Handmade items have been a very popular category in cross-border e-commerce trade and there is a rise in the interest in Chinese cultural items overseas, says Huang Chaoying, head of communication work with the three-day fair.",
+    "why": "have been a very popular category 表明手工艺品一直很受欢迎。A 与这点最接近。后半句还指出海外兴趣正在上升。",
+    "reject": {
+     "B": "没有说展位供不应求。",
+     "C": "当年吸引了一百多家参展企业。",
+     "D": "海外兴趣表现为上升。"
+    }
+   },
+   {
+    "n": 3,
+    "stem": "What was featured in the delicate works presented by Beijing Meida Technology Co.?",
+    "options": {
+     "A": "Folk art.",
+     "B": "Palatial art.",
+     "C": "Modern art.",
+     "D": "Religious art."
+    },
+    "a": "B",
+    "quote": "Zhang Bin from Beijing Meida Technology Co. was also surrounded by visitors at the fair asking about details of the delicate works featuring the country’s palatial art from the Ming (1368-1644) and Qing (1644-1911) dynasties.",
+    "why": "featuring 后直接给出作品所展示的艺术，即明清宫廷艺术 palatial art。",
+    "reject": {
+     "A": "folk art 是民间艺术。",
+     "C": "文中指明清时期。",
+     "D": "未提宗教题材。"
+    }
+   },
+   {
+    "n": 4,
+    "stem": "What does Beijing Meida Technology Co. plan to do at the next trade fair?",
+    "options": {
+     "A": "To reduce its supply of bamboo products.",
+     "B": "To maintain its supply of handmade items.",
+     "C": "To withdraw its supply of handmade items.",
+     "D": "To increase its supply of products carrying Chinese cultural messages."
+    },
+    "a": "D",
+    "quote": "“Next, we will bring more products featuring traditional Chinese culture and related elements to the overseas market,” Zhang says.",
+    "why": "张斌说下一步会把更多带有中国传统文化元素的产品推向海外。D 抓住 more products 和文化特色。",
+    "reject": {
+     "A": "竹产品属于另一家企业。",
+     "B": "more 有增加之意。",
+     "C": "积极反馈促成进一步供应。"
+    }
+   },
+   {
+    "n": 5,
+    "stem": "What is the author’s attitude towards handmade products?",
+    "options": {
+     "A": "Positive.",
+     "B": "Negative.",
+     "C": "Critical.",
+     "D": "Indifferent."
+    },
+    "a": "A",
+    "quote": "Distinctive handmade products showing Chinese culture and art have proved popular at the 2023 China Cross-Border E-Commerce Trade Fair that opened on March 18 in Fuzhou, East China’s Fujian Province. “We joined the fair to have a try, and the feedback has been very positive,” Zhang says.",
+    "why": "popular、positive 等评价以及买家关注的例子都传达了肯定态度。",
+    "reject": {
+     "B": "没有整体否定展品。",
+     "C": "无批判性论证。",
+     "D": "作者明确介绍了展品受到欢迎。"
+    }
+   }
+  ],
+  "topic": "跨境展会上的中国手工艺"
+ },
+ {
+  "id": "r2",
+  "title": "阅读理解",
+  "paragraphs": [
+   "One morning, when the employees of a company arrived at work, they received a message:",
+   "“The person stopping you from succeeding in the company has passed away. Please gather for funeral service in the meeting room.”",
+   "While there was some sadness among the employees at the unexpected news of the death of their co-worker, they were curious to know who was stopping them from succeeding. Moreover, most of them were now interested in the possibility of moving up and succeeding in the company.",
+   "Many employees were shocked to find all their co-workers still present and very much alive when they entered the meeting room. “If it wasn’t him or her, then who? Who was holding us back from succeeding? Who has passed away?” they all thought.",
+   "The employees went to the coffin one by one, and each was at a loss when they saw what was inside. They could not make sense of what they were seeing.",
+   "There was only a mirror in the coffin. So, when each employee looked in to see who was “holding them back from success,” they saw themselves. Besides, there was a sign next to the mirror that read:",
+   "You are the only person who can limit your growth. You are the only person who is capable of creating your success. It is not the situations and people that change your life; the way you face different situations and people in life makes the difference. Your life will change when you overstep your limiting beliefs and realize you are in control of your life. You now know who has been preventing you from reaching your full potential. Will you continue to let that person hold you back?"
+  ],
+  "questions": [
+   {
+    "n": 6,
+    "stem": "What were most of the employees now interested in?",
+    "options": {
+     "A": "Moving up in the company.",
+     "B": "The unexpected death of their co-worker.",
+     "C": "The possibility of succeeding in the company.",
+     "D": "The funeral service they were invited to attend."
+    },
+    "a": "A",
+    "quote": "Moreover, most of them were now interested in the possibility of moving up and succeeding in the company.",
+    "why": "原句将 moving up 和 succeeding 并列，同受 the possibility of 支配。A 直接对应升职，C 也能从原句得到支持，汇编这题的选项不够严密。",
+    "reject": {
+     "B": "原文说员工有些难过，随后另说他们关心的可能性。",
+     "C": "C 同样对应原句 succeeding in the company，不能从措辞上彻底排除。",
+     "D": "参加仪式是通知的要求。"
+    },
+    "alternative": [
+     "C"
+    ]
+   },
+   {
+    "n": 7,
+    "stem": "The employees were shocked at the fact that ________ when they entered the meeting room.",
+    "options": {
+     "A": "there was a co-worker holding them back",
+     "B": "all of them got a message about the funeral service",
+     "C": "all of their co-workers were present and much alive",
+     "D": "there was a coffin in the center of the meeting room"
+    },
+    "a": "C",
+    "quote": "Many employees were shocked to find all their co-workers still present and very much alive when they entered the meeting room.",
+    "why": "shocked to find 后解释惊讶的原因，本以为同事去世，却发现大家都在场且活着。",
+    "reject": {
+     "A": "这是员工此前的猜想。",
+     "B": "收到信息发生在去会议室之前。",
+     "D": "棺材出现在后面的场景。"
+    }
+   },
+   {
+    "n": 8,
+    "stem": "What does the underlined phrase “make sense of” probably mean in Para. 4?",
+    "options": {
+     "A": "Feel.",
+     "B": "Decide.",
+     "C": "Understand.",
+     "D": "Communicate."
+    },
+    "a": "C",
+    "quote": "The employees went to the coffin one by one, and each was at a loss when they saw what was inside. They could not make sense of what they were seeing.",
+    "why": "他们看到棺材内的东西时 at a loss，不知道怎么解释。因此 could not make sense of 意为无法理解。",
+    "reject": {
+     "A": "feel 表示感觉。",
+     "B": "decide 是作决定。",
+     "D": "communicate 指交流。"
+    }
+   },
+   {
+    "n": 9,
+    "stem": "What did the employees see inside the coffin?",
+    "options": {
+     "A": "Nothing.",
+     "B": "Only a sign.",
+     "C": "A co-worker.",
+     "D": "A mirror and a sign."
+    },
+    "a": "D",
+    "quote": "There was only a mirror in the coffin. So, when each employee looked in to see who was “holding them back from success,” they saw themselves. Besides, there was a sign next to the mirror that read:",
+    "why": "文中先明确棺材里有镜子，又写镜子旁有标牌。D 是四项中唯一包含镜子的。若严格按 only a mirror，最准确的答案应当是“一面镜子”，原选项没有单列。",
+    "reject": {
+     "A": "棺材并非空无一物。",
+     "B": "不可能只有标牌。",
+     "C": "他们看到的是自己的镜像。"
+    }
+   },
+   {
+    "n": 10,
+    "stem": "Which can be the best title of this passage?",
+    "options": {
+     "A": "An Empty Coffin",
+     "B": "A Sad Funeral Service",
+     "C": "The Person Passing Away",
+     "D": "The Person Holding You Back"
+    },
+    "a": "D",
+    "quote": "You are the only person who can limit your growth. Your life will change when you overstep your limiting beliefs and realize you are in control of your life.",
+    "why": "故事借镜子揭晓“阻碍你的人”就是自己，再引出如何突破自我限制。D 既保留悬念又点出主题。",
+    "reject": {
+     "A": "棺材里有镜子。",
+     "B": "葬礼是教学情境。",
+     "C": "没有同事真正去世。"
+    }
+   }
+  ],
+  "topic": "棺材里的镜子"
+ },
+ {
+  "id": "r3",
+  "title": "阅读理解",
+  "paragraphs": [
+   "There are a few things you should keep in mind when you talk to your professors, especially if you ask for a particular favor.",
+   "Call them by the right title. A “Doctor” is someone with a Ph.D.; not all professors have a Ph.D. “Professor” is usually acceptable, unless you have been told otherwise. I prefer to be called by my first name, and I make that point clear on the first day of my class. If you are totally unsure, a “Mr.” or “Ms.” is usually fine. Do not use “Mrs.” unless the professor herself uses it; it is time to recognize that not all adult women are or want to be married.",
+   "Be prepared to do the work. If you have missed an assignment or a test or are falling behind in your reading, and you are seeking help to catch up or a special dispensation to make up the assignment, you had better be prepared to do the work — and generally under more difficult conditions. I get the impression that a lot of students imagine I might just say “Don’t worry about it.",
+   "I'll give you the points anyway.” This, of course, is not going to happen.",
+   "Prepare for disappointment. So often a professor will not or cannot help you. Your professor probably spent hours writing his or her syllabus, and probably spent another hour explaining it to you at the beginning of the class, so he or she has invested a lot in the rules. They especially hate it when you do not do an assignment and then ask for a way to make it up. Your only choice might be to shift into damage control, see what you can do, and ask honestly if you should continue in the class.",
+   "As a general rule, professors respect true interest. They will go out of their way to help if they feel that you are honestly interested in doing well."
+  ],
+  "questions": [
+   {
+    "n": 11,
+    "stem": "Which title is usually acceptable for a student to call a teacher at a university?",
+    "options": {
+     "A": "Doctor.",
+     "B": "Professor.",
+     "C": "Mr. or Mrs.",
+     "D": "First name."
+    },
+    "a": "B",
+    "quote": "“Professor” is usually acceptable, unless you have been told otherwise.",
+    "why": "题干问 usually acceptable，原句以同样措辞推荐 Professor。",
+    "reject": {
+     "A": "Doctor 涉及博士学位。",
+     "C": "Mrs. 只在当事人自己使用时才合适。",
+     "D": "直呼名字是这位作者个人的偏好。"
+    }
+   },
+   {
+    "n": 12,
+    "stem": "As a university student who has missed a test, you had better ________.",
+    "options": {
+     "A": "ask for a particular favor",
+     "B": "ask for an easy makeup test",
+     "C": "get prepared to work harder",
+     "D": "seek help from your professor"
+    },
+    "a": "C",
+    "quote": "Be prepared to do the work. If you have missed an assignment or a test or are falling behind in your reading, and you are seeking help to catch up or a special dispensation to make up the assignment, you had better be prepared to do the work — and generally under more difficult conditions.",
+    "why": "be prepared to do the work 后面补上 under more difficult conditions，合起来就是要有更努力补做的准备。",
+    "reject": {
+     "A": "只求通融没有体现要付出的努力。",
+     "B": "补做条件可能更难。",
+     "D": "寻求帮助是前提，题目问该作什么准备。"
+    }
+   },
+   {
+    "n": 13,
+    "stem": "Professors hate it when students do not do an assignment and then ask for a way to make it up, for they have already ________.",
+    "options": {
+     "A": "explained the syllabus",
+     "B": "invested much in the rules",
+     "C": "finished writing their syllabus",
+     "D": "prepared to disappoint their students"
+    },
+    "a": "B",
+    "quote": "Your professor probably spent hours writing his or her syllabus, and probably spent another hour explaining it to you at the beginning of the class, so he or she has invested a lot in the rules. They especially hate it when you do not do an assignment and then ask for a way to make it up.",
+    "why": "写课程大纲、解释规定都花费时间。so 后总结，老师已在规则上投入很多，这就是不喜欢随意破例的原因。",
+    "reject": {
+     "A": "只提了其中一项投入。",
+     "C": "只提了写大纲，概括不完整。",
+     "D": "老师并非存心让学生失望。"
+    }
+   },
+   {
+    "n": 14,
+    "stem": "What will professors do when they feel that you are really interested in doing well?",
+    "options": {
+     "A": "Offer you help as much as possible.",
+     "B": "Require you to catch up with others.",
+     "C": "Ask you to get prepared for the work.",
+     "D": "Give you the points you want to have."
+    },
+    "a": "A",
+    "quote": "As a general rule, professors respect true interest. They will go out of their way to help if they feel that you are honestly interested in doing well.",
+    "why": "go out of their way to help 指格外费心帮助，条件是学生确实愿意学好。",
+    "reject": {
+     "B": "文中没把追上他人当成老师的反应。",
+     "C": "这是前段对补作业学生的要求。",
+     "D": "文中说不会无条件给分。"
+    }
+   },
+   {
+    "n": 15,
+    "stem": "What can you infer from the passage?",
+    "options": {
+     "A": "We can often use “Mrs.” for women professors.",
+     "B": "The author is likely to give the points as the students wish.",
+     "C": "You should drop out of the class when you fail to do an assignment.",
+     "D": "Students should follow some advice when dealing with their professors."
+    },
+    "a": "D",
+    "quote": "There are a few things you should keep in mind when you talk to your professors, especially if you ask for a particular favor. As a general rule, professors respect true interest.",
+    "why": "称呼、补作业、遵循课程规定、表现出真诚兴趣都属于与老师相处的建议。",
+    "reject": {
+     "A": "Mrs. 使用有明确限制。",
+     "B": "作者否定无条件给分。",
+     "C": "应诚实询问是否继续上课，并非必须退课。"
+    }
+   }
+  ],
+  "topic": "怎样与大学老师沟通"
+ },
+ {
+  "id": "r4",
+  "title": "阅读理解",
+  "paragraphs": [
+   "Imagine there is a small fire in your kitchen. Your fire alarm goes off, warning everyone nearby about the danger. Someone calls 911. You try to put the fire out yourself — maybe you even have a fire extinguisher in the kitchen. If that does not work, you know how to safely leave. By the time you get outside, a fire truck is already pulling up. Firefighters use the hydrant in front of your house to extinguish the fire before any of your neighbors’ homes are ever at risk of catching fire.",
+   "We need to prepare to fight disease outbreaks just as we prepare to fight fires. If a fire is left to burn out of control, it becomes a threat not only to one home but to an entire community. The same is true for infectious diseases, except on a much bigger scale. As we know all too well from Covid-19, an outbreak in one town can quickly spread across an entire country and then around the world.",
+   "When the World Health Organization first described Covid-19 as a pandemic just over three years ago, it marked a collective failure to prepare for pandemics, despite many warnings. And I worry that we are making the same mistakes again. The world has not done as much to get ready for the next pandemic as I had hoped. But it is not too late to stop history from repeating itself. The world needs a well-funded system that is ready to act immediately when danger appears. We need a fire department for pandemics.",
+   "I am optimistic about a network called the Global Health Emergency Corps that the WHO and its partners are building. This network of the world’s top health emergency leaders will work together to get ready for the next pandemic. Just as firefighters run drills to practice responding to a fire, the Emergency Corps plans to run drills to practice for outbreaks. The exercises will make sure that everyone — governments, health care providers, emergency health workers — knows what to do when a potential outbreak appears."
+  ],
+  "questions": [
+   {
+    "n": 16,
+    "stem": "What is the relationship between pandemics and fires according to the author?",
+    "options": {
+     "A": "Pandemics are not as dangerous as fires.",
+     "B": "Fires are easier to control than pandemics.",
+     "C": "Both can quickly spread across an entire country.",
+     "D": "Both pose a threat to a community if left uncontrolled."
+    },
+    "a": "D",
+    "quote": "If a fire is left to burn out of control, it becomes a threat not only to one home but to an entire community. The same is true for infectious diseases, except on a much bigger scale.",
+    "why": "The same is true 将两种情况联系起来。火失控会威胁整个社区，传染病同样如此，规模还可能更大。",
+    "reject": {
+     "A": "文中强调疾病的影响规模可能更大。",
+     "B": "没有直接比较两者的控制难度。",
+     "C": "跨国传播在此具体指传染病。"
+    }
+   },
+   {
+    "n": 17,
+    "stem": "As for pandemics, the author is worried that ________ ‘",
+    "options": {
+     "A": "they are not dangerous than fires",
+     "B": "firefighters are not trained to respond to them",
+     "C": "the world is not doing enough to prepare for them",
+     "D": "the Global Health Emergency Corps will not be successful"
+    },
+    "a": "C",
+    "quote": "And I worry that we are making the same mistakes again. The world has not done as much to get ready for the next pandemic as I had hoped.",
+    "why": "making the same mistakes 指准备仍不充分，下一句直接说世界尚未做到作者期望的程度。",
+    "reject": {
+     "A": "没有认为疫情危险性较低。",
+     "B": "并未要求消防员负责防疫。",
+     "D": "作者对这一网络持乐观态度。"
+    }
+   },
+   {
+    "n": 18,
+    "stem": "What is the Global Health Emergency Corps?",
+    "options": {
+     "A": "An organization that provides funding for medical research.",
+     "B": "A program to train firefighters to respond to health emergencies.",
+     "C": "A new technology launched by WHO to extinguish fires more efficiently.",
+     "D": "A network of top health emergency leaders preparing for the next pandemic."
+    },
+    "a": "D",
+    "quote": "I am optimistic about a network called the Global Health Emergency Corps that the WHO and its partners are building. This network of the world’s top health emergency leaders will work together to get ready for the next pandemic.",
+    "why": "This network 回指 Global Health Emergency Corps，其成员是应急领域的领导者，目标是为下一次疫情作准备。",
+    "reject": {
+     "A": "文中强调应急协作，并非资助科研。",
+     "B": "消防训练用于类比。",
+     "C": "它是组织网络，不是技术。"
+    }
+   },
+   {
+    "n": 19,
+    "stem": "What is the purpose of running drills for outbreaks?",
+    "options": {
+     "A": "To ensure everyone knows what to do.",
+     "B": "To ask people to take health measures.",
+     "C": "To find an effective cure for pandemics.",
+     "D": "To test fire extinguishers in case of a fire."
+    },
+    "a": "A",
+    "quote": "Just as firefighters run drills to practice responding to a fire, the Emergency Corps plans to run drills to practice for outbreaks. The exercises will make sure that everyone — governments, health care providers, emergency health workers — knows what to do when a potential outbreak appears.",
+    "why": "make sure that 后面说明演练的目的，即让政府、医疗机构和工作人员知道出现风险时该做什么。",
+    "reject": {
+     "B": "笼统的健康措施没有说出分工准备。",
+     "C": "目标不是发现疗法。",
+     "D": "灭火器属于开篇类比。"
+    }
+   },
+   {
+    "n": 20,
+    "stem": "What is the main idea of the passage?",
+    "options": {
+     "A": "We should always have a fire extinguisher in our kitchen.",
+     "B": "Covid-19 was not described as a pandemic over three years ago.;",
+     "C": "The world needs to prepare for pandemics as we prepare for fires.",
+     "D": "Firefighters should work together with healthcare providers during pandemics."
+    },
+    "a": "C",
+    "quote": "We need to prepare to fight disease outbreaks just as we prepare to fight fires. The world needs a well-funded system that is ready to act immediately when danger appears.",
+    "why": "厨房火灾引出中心句，后文讨论应急网络和演练，都在说明世界应像防火一样为疫情作准备。",
+    "reject": {
+     "A": "厨房灭火器只是一项例子。",
+     "B": "文中明确提到世卫组织曾宣布大流行。",
+     "D": "消防与防疫是类比，文中未要求两队共同执行工作。"
+    }
+   }
+  ],
+  "topic": "像防火一样防范疫情"
+ },
+ {
+  "id": "gap",
+  "title": "七选五",
+  "topic": "如何重建社交联系",
+  "paragraphs": [
+   "Positive social connections are very important to your health and happiness. You might have found that your friendship circles become smaller as you have gotten older, but it is not too late to reconnect with old friends again and even make some new ones. Here are some suggestions.",
+   "{{21}} To whom from your past would you most enjoy being closer? The answer could be friends, former co-workers, family members, even people you have met just once or twice but with whom you were highly impressed. Put them in order, and contact them one by one.",
+   "{{22}} Today, email and social networks such as Facebook have become a wonderful way of reconnecting with long-lost friends and co-workers. Write a short note saying hello, making sure that the address is correct, and asking if it is okay if you send a longer note. Who can turn down such an online offer?",
+   "{{23}} As you begin to make social connections, new or old, you are going to be asked a lot of questions about you, your recent past and your plans for the future. Think about them and work on your answers ahead of time. This will greatly increase your confidence and will help you to focus on giving out positive messages.",
+   "{{24}} Do you play the drum? Join the town band. Do you love the theatre? Volunteer to play a role on stage. Have you a special skill or collection? Find others with the same interests.",
+   "{{25}} For example, if you see a neighbor, walk over and chat for a few minutes. Stay after church services, classes or work and chat with people you know. Have a short conversation with local shop owners for a while. Talk to shoppers at the supermarket who are buying the same products as you are. You may find that these little conversations are great fun and build up your confidence."
+  ],
+  "options": {
+   "A": "Make a list.",
+   "B": "Get rid of shyness.",
+   "C": "Build up your confidence.",
+   "D": "Use the Internet to reconnect.",
+   "E": "Do lots of little conversations.",
+   "F": "Prepare your self-introduction.",
+   "G": "Turn a hobby into a social activity."
+  },
+  "questions": [
+   {
+    "n": 21,
+    "a": "A",
+    "quote": "Put them in order, and contact them one by one.",
+    "why": "开头问你想与过去哪些人亲近，随后列出同事、家人等人选，末尾要求排序并逐个联系。要排序就先得列清单，A 概括了这一准备。",
+    "reject": {
+     "B": "B 把段意概括成克服害羞，但文中只以自信增加作为若干做法的结果。",
+     "C": "C 泛指建立自信，不能替代作者明确建议的备答、联络或交谈等行动。",
+     "D": "D 提出用网络重新联系，和第 22 空里的邮件、社交网络相合。",
+     "E": "E 要多进行简短交谈，与第 25 空中多组日常聊天场景相合。",
+     "F": "F 说提前准备自我介绍，体现第 23 空要想好如何回答个人情况的问题。",
+     "G": "G 把爱好变成社交活动，见第 24 空的乐队、舞台和收藏等例子。"
+    }
+   },
+   {
+    "n": 22,
+    "a": "D",
+    "quote": "email and social networks such as Facebook have become a wonderful way of reconnecting with long-lost friends and co-workers.",
+    "why": "本段先点出电子邮件、社交平台，再教如何发第一封短消息。D 同时涵盖联系渠道和重新联系旧友的目的。",
+    "reject": {
+     "A": "A 提议先列名单，才能像第 21 空后所说给联系人排序。",
+     "B": "B 把段意概括成克服害羞，但文中只以自信增加作为若干做法的结果。",
+     "C": "C 泛指建立自信，不能替代作者明确建议的备答、联络或交谈等行动。",
+     "E": "E 要多进行简短交谈，与第 25 空中多组日常聊天场景相合。",
+     "F": "F 说提前准备自我介绍，体现第 23 空要想好如何回答个人情况的问题。",
+     "G": "G 把爱好变成社交活动，见第 24 空的乐队、舞台和收藏等例子。"
+    }
+   },
+   {
+    "n": 23,
+    "a": "F",
+    "quote": "Think about them and work on your answers ahead of time.",
+    "why": "别人会问你的近况和未来打算。them 指这些问题，作者要求提前准备回答，即事先准备自我介绍；自信增加是这样做带来的结果。",
+    "reject": {
+     "A": "A 提议先列名单，才能像第 21 空后所说给联系人排序。",
+     "B": "B 把段意概括成克服害羞，但文中只以自信增加作为若干做法的结果。",
+     "C": "C 泛指建立自信，不能替代作者明确建议的备答、联络或交谈等行动。",
+     "D": "D 提出用网络重新联系，和第 22 空里的邮件、社交网络相合。",
+     "E": "E 要多进行简短交谈，与第 25 空中多组日常聊天场景相合。",
+     "G": "G 把爱好变成社交活动，见第 24 空的乐队、舞台和收藏等例子。"
+    }
+   },
+   {
+    "n": 24,
+    "a": "G",
+    "quote": "Do you play the drum? Join the town band.",
+    "why": "把打鼓变成加入乐队，把爱戏剧变成参加演出。这两组问答都在教人把爱好变成与他人相处的活动。",
+    "reject": {
+     "A": "A 提议先列名单，才能像第 21 空后所说给联系人排序。",
+     "B": "B 把段意概括成克服害羞，但文中只以自信增加作为若干做法的结果。",
+     "C": "C 泛指建立自信，不能替代作者明确建议的备答、联络或交谈等行动。",
+     "D": "D 提出用网络重新联系，和第 22 空里的邮件、社交网络相合。",
+     "E": "E 要多进行简短交谈，与第 25 空中多组日常聊天场景相合。",
+     "F": "F 说提前准备自我介绍，体现第 23 空要想好如何回答个人情况的问题。"
+    }
+   },
+   {
+    "n": 25,
+    "a": "E",
+    "quote": "walk over and chat for a few minutes.",
+    "why": "与邻居、店主、顾客分别聊几句，四个例子更换的是人和场景，重复的是简短交谈。E 指出共同做法，信心提高只是结果。",
+    "reject": {
+     "A": "A 提议先列名单，才能像第 21 空后所说给联系人排序。",
+     "B": "B 把段意概括成克服害羞，但文中只以自信增加作为若干做法的结果。",
+     "C": "C 泛指建立自信，不能替代作者明确建议的备答、联络或交谈等行动。",
+     "D": "D 提出用网络重新联系，和第 22 空里的邮件、社交网络相合。",
+     "F": "F 说提前准备自我介绍，体现第 23 空要想好如何回答个人情况的问题。",
+     "G": "G 把爱好变成社交活动，见第 24 空的乐队、舞台和收藏等例子。"
+    }
+   }
+  ]
+ },
+ {
+  "id": "bank",
+  "title": "选词填空",
+  "topic": "浓烟中救出孩子的少年",
+  "paragraphs": [
+   "Fire officials say two boys saved two young children from a burning mobile home in central Florida.",
+   "Ten-year-old Isiah Francis and 11-year-old Jeremiah Grimes {{26}} into a neighbor’s home around 11:30 a.m. Tuesday in Orange County after a {{27}} broke out and saved a I-year-old and an 8-month-old.",
+   "Isiah and Jeremiah say the smoke inside the home was so thick they could {{28}} see.",
+   "“I was really frightened because I thought I was going to get {{29}},” Isiah told CBS station in Orlando. “T was nervous because there was so much {{30}} it was hard for me to see.”",
+   "Fire officials say two other children, aged 2 and 5, who live in the home, were injured. One was taken to the {{31}} in a medical plane. They were both in dangerous but stable {{32}} at Arnold Palmer Hospital.",
+   "Orange County Fire Rescue says a {{33}} of four children and their father were in the home when the fire broke out.",
+   "The {{34}} of the fire has not been found out, but it is believed to have started on the stove.",
+   "CBS reports investigators are {{35}} to determine why the father did not get all the kids out, and what was on the stove that caused the fire to start.",
+   "Isiah said he has dreams of becoming a firefighter some day."
+  ],
+  "options": {
+   "A": "swam",
+   "B": "rushed",
+   "C": "burned",
+   "D": "trying",
+   "E": "fire",
+   "F": "asking",
+   "G": "cinema",
+   "H": "almost",
+   "I": "cause",
+   "J": "hardly",
+   "K": "smoke",
+   "L": "total",
+   "M": "condition",
+   "N": "team",
+   "O": "hospital"
+  },
+  "questions": [
+   {
+    "n": 26,
+    "a": "B",
+    "quote": "Ten-year-old Isiah Francis and 11-year-old Jeremiah Grimes rushed into a neighbor’s home around 11:30 a.m. Tuesday in Orange County after a fire broke out and saved a I-year-old and an 8-month-old.",
+    "why": "主语是两个人名 Isiah Francis and Jeremiah Grimes。into a neighbor’s home 前缺过去式谓语，与后面的 saved 并列。起火后孩子们冲进屋营救邻居，rush into 表示“冲进”。",
+    "reject": {
+     "A": "swam into 要有可供游泳的水域，救援发生在失火住宅。"
+    }
+   },
+   {
+    "n": 27,
+    "a": "E",
+    "quote": "Ten-year-old Isiah Francis and 11-year-old Jeremiah Grimes rushed into a neighbor’s home around 11:30 a.m. Tuesday in Orange County after a fire broke out and saved a I-year-old and an 8-month-old.",
+    "why": "after 后有自己的主语 a … 和谓语 broke out，空处应填单数名词。整段讲火灾救援，break out 与 fire 搭配表示火灾突然发生。",
+    "reject": {
+     "K": "smoke 表烟雾，多作不可数名词，这里既有 a，也要能和 broke out 搭配。"
+    }
+   },
+   {
+    "n": 28,
+    "a": "J",
+    "quote": "Isiah and Jeremiah say the smoke inside the home was so thick they could hardly see.",
+    "why": "结果从句的主语 they 后接 could see，谓语成分齐全。空处修饰 see，要副词。so thick 指烟太浓，导致他们几乎看不见，因此是带否定意义的 hardly。",
+    "reject": {
+     "H": "almost see 指接近看得见，不能像 hardly see 那样自然地刻画浓烟使视线几乎全被挡住。"
+    }
+   },
+   {
+    "n": 29,
+    "a": "C",
+    "quote": "“I was really frightened because I thought I was going to get burned,” Isiah told CBS station in Orlando.",
+    "why": "引语里 I thought 后的从句是 I was going to get …。get 后可接过去分词，主语是可能受到火焰伤害的人，get burned 就是“被烧伤”。",
+    "reject": {
+     "D": "trying 表“正设法”，放在 get 后不能说明火中危险。"
+    }
+   },
+   {
+    "n": 30,
+    "a": "K",
+    "quote": "“T was nervous because there was so much smoke it was hard for me to see.”",
+    "why": "there was so much … 是存在句，much 后需不可数名词。下一部分说难以看清，前文也刚说 smoke … so thick，填 smoke 对应两处线索。",
+    "reject": {
+     "E": "fire 在前文指火灾，但眼前阻挡视线的东西已明确是 smoke。"
+    }
+   },
+   {
+    "n": 31,
+    "a": "O",
+    "quote": "One was taken to the hospital in a medical plane.",
+    "why": "One 指受伤儿童，是主语，was taken 是被动谓语，to the … 说明医疗转运的目的地。下文出现具体医院名称，故选 hospital。",
+    "reject": {
+     "G": "cinema 虽同为地点名词，却与医疗飞机转运伤者无关。"
+    }
+   },
+   {
+    "n": 32,
+    "a": "M",
+    "quote": "They were both in dangerous but stable condition at Arnold Palmer Hospital.",
+    "why": "They 指两名伤者，were in … 是主干。dangerous but stable 两个形容词一同限定其病情，要名词 condition，in stable condition 表示“病情稳定”。",
+    "reject": {
+     "N": "team 是团队，不用于说明两位伤者的医疗状况。"
+    }
+   },
+   {
+    "n": 33,
+    "a": "L",
+    "quote": "Orange County Fire Rescue says a total of four children and their father were in the home when the fire broke out.",
+    "why": "says 后的从句主语是 a … of four children and their father，谓语 were。空处填名词组成 a total of，报告起火时屋内共有四个孩子和父亲。",
+    "reject": {
+     "N": "a team of 暗示为了同一任务组成的队伍，文章只统计事发时在场的一家人。"
+    }
+   },
+   {
+    "n": 34,
+    "a": "I",
+    "quote": "The cause of the fire has not been found out, but it is believed to have started on the stove.",
+    "why": "The … of the fire 是主语，has not been found out 为谓语。后半提出炉灶可能是起点，调查尚未确定的是火灾起因，名词 cause 合适。",
+    "reject": {
+     "L": "total 指总数，不能指火灾是怎样发生的。"
+    }
+   },
+   {
+    "n": 35,
+    "a": "D",
+    "quote": "CBS reports investigators are trying to determine why the father did not get all the kids out, and what was on the stove that caused the fire to start.",
+    "why": "宾语从句中 investigators 是主语，are … to determine 是现在进行时，空处须用现在分词。to determine 引出他们力图查明的两个问题，try to do 表示设法做。",
+    "reject": {
+     "F": "are asking to determine 更像请求获准调查，不能自然地说明调查人员正在努力查清原因。"
+    }
+   }
+  ]
+ },
+ {
+  "id": "cloze",
+  "title": "完形填空",
+  "topic": "夏令时与睡眠节律",
+  "paragraphs": [
+   "Have you heard of Daylight Saving Time? It is a system used to make {{36}} use of the longer daylight {{37}} during the summer months. The idea is {{38}} the clocks forward by one hour {{39}} the spring and {{40}} back again by one hour in the fall, {{41}} people more daylight hours during their {{42}} hours. The most important {{43}} of DST is to reduce power usage by taking advantage {{44}} the longer periods of natural daylight.",
+   "Time changes can have a big influence on {{45}} patterns, particularly for the spring DST shift when clocks are moved forward {{46}} one hour. The shift to DST can affect sleep patterns for several days {{47}} the body gets used to the new time schedule. This is because the clock inside the body, {{48}} regulates sleep-wake cycles, is tied to daylight and {{49}}. When the time changes, it can {{50}} several days for the body to get used to the {{51}} schedule.",
+   "Research has shown {{52}} the spring DST shift, in particular, can {{53}} to an increase in sleep disorder, daytime sleepiness, and tiredness. This is {{54}} people lose an hour of sleep, which can break their sleep {{55}} and lead to difficulty falling asleep or waking up earlier than usual."
+  ],
+  "questions": [
+   {
+    "n": 36,
+    "options": {
+     "A": "better",
+     "B": "worse",
+     "C": "bigger",
+     "D": "smaller"
+    },
+    "a": "A",
+    "why": "主句是 It is a system，后面的 used to make … use of … 说明制度的用途。夏令时是为了更充分利用日照，make better use of 即「更好地利用」。"
+   },
+   {
+    "n": 37,
+    "options": {
+     "A": "seconds",
+     "B": "minutes",
+     "C": "hours",
+     "D": "years"
+    },
+    "a": "C",
+    "why": "make better use of 后面是被利用的对象。longer daylight … 指夏季较长的日照时段，小时数 hours 与下文 one hour 以及 daylight hours 相呼应。"
+   },
+   {
+    "n": 38,
+    "options": {
+     "A": "move",
+     "B": "moves",
+     "C": "moved",
+     "D": "to move"
+    },
+    "a": "D",
+    "why": "主语 The idea，系动词 is 后面缺说明「做法是什么」的表语。用不定式 to move the clocks forward，解释这个想法就是把时钟拨快。"
+   },
+   {
+    "n": 39,
+    "options": {
+     "A": "on",
+     "B": "in",
+     "C": "at",
+     "D": "to"
+    },
+    "a": "B",
+    "why": "主语所指的做法是在春季拨快一小时，season 作时间状语时通常用 in。后半句 in the fall 用同一个介词，也印证 in the spring。"
+   },
+   {
+    "n": 40,
+    "options": {
+     "A": "then",
+     "B": "soon",
+     "C": "after",
+     "D": "before"
+    },
+    "a": "A",
+    "why": "不定式里先说春季向前拨，and 后省略了重复的 move the clocks，再说秋季拨回。需要表示动作顺序的副词 then「然后」。"
+   },
+   {
+    "n": 41,
+    "options": {
+     "A": "give",
+     "B": "gave",
+     "C": "gives",
+     "D": "giving"
+    },
+    "a": "D",
+    "why": "主干 The idea is to move … 已经完整，逗号后不能另接没有连词的谓语。giving people … 是现在分词短语，写出拨钟带来的结果。"
+   },
+   {
+    "n": 42,
+    "options": {
+     "A": "waking",
+     "B": "playing",
+     "C": "sleeping",
+     "D": "relaxing"
+    },
+    "a": "A",
+    "why": "giving 的直接宾语是 more daylight hours，during … hours 是时间状语。在人醒着、可以活动的时间里多得到一些日光，waking hours 表示「清醒时段」。"
+   },
+   {
+    "n": 43,
+    "options": {
+     "A": "way",
+     "B": "step",
+     "C": "goal",
+     "D": "process"
+    },
+    "a": "C",
+    "why": "主语是 The most important … of DST，系动词 is 后的不定式解释它的内容。减少用电是这项制度想达到的目标，名词用 goal。"
+   },
+   {
+    "n": 44,
+    "options": {
+     "A": "in",
+     "B": "of",
+     "C": "on",
+     "D": "at"
+    },
+    "a": "B",
+    "why": "主句说减少用电，by 引出方法。taking advantage … the longer periods 是「利用更长的自然光照时间」，take advantage of 的介词固定用 of。"
+   },
+   {
+    "n": 45,
+    "options": {
+     "A": "work",
+     "B": "sleep",
+     "C": "eating",
+     "D": "reading"
+    },
+    "a": "B",
+    "why": "主语 Time changes，谓语 can have a big influence on …。下一句明确说时制转换影响 sleep patterns，原词复现，填 sleep。"
+   },
+   {
+    "n": 46,
+    "options": {
+     "A": "by",
+     "B": "in",
+     "C": "for",
+     "D": "with"
+    },
+    "a": "A",
+    "why": "when 从句主语 clocks，谓语 are moved forward，one hour 是调动的幅度。by one hour 指「拨快一个小时」，区别于在某段时间之内完成。"
+   },
+   {
+    "n": 47,
+    "options": {
+     "A": "if",
+     "B": "as",
+     "C": "but",
+     "D": "although"
+    },
+    "a": "B",
+    "why": "主句说改变会影响睡眠数日，后面 the body gets used to … 说明这正是身体逐渐适应的这几天。as 引导时间从句，可译作「在……的过程中」。"
+   },
+   {
+    "n": 48,
+    "options": {
+     "A": "that",
+     "B": "who",
+     "C": "when",
+     "D": "which"
+    },
+    "a": "D",
+    "why": "主干是 the clock inside the body … is tied to …。两逗号之间是非限制性定语从句，先行词 clock 是事物，且从句 regulates 缺主语，所以用 which。"
+   },
+   {
+    "n": 49,
+    "options": {
+     "A": "cloud",
+     "B": "darkness",
+     "C": "sunshine",
+     "D": "brightness"
+    },
+    "a": "B",
+    "why": "daylight and … 是并列的两种环境条件。身体的钟受到昼夜明暗交替的影响，与 daylight 相对的是 darkness「黑暗」。"
+   },
+   {
+    "n": 50,
+    "options": {
+     "A": "have",
+     "B": "pass",
+     "C": "take",
+     "D": "spend"
+    },
+    "a": "C",
+    "why": "主句形式主语 it 后是 can … several days，句尾 to get used to … 是实际耗时的事。It takes time for someone to do 是「某人做某事要花时间」，情态动词后用 take。"
+   },
+   {
+    "n": 51,
+    "options": {
+     "A": "new",
+     "B": "slow",
+     "C": "busy",
+     "D": "lazy"
+    },
+    "a": "A",
+    "why": "不定式里 get used to 后需接适应的对象。时间刚刚调整，和上文 new time schedule 对应，所以是新的作息安排 new schedule。"
+   },
+   {
+    "n": 52,
+    "options": {
+     "A": "that",
+     "B": "what",
+     "C": "which",
+     "D": "whether"
+    },
+    "a": "A",
+    "why": "主语 Research，谓语 has shown，后接一个陈述研究结论的宾语从句。从句 the spring DST shift … can … 成分齐全，用只起连接作用的 that。"
+   },
+   {
+    "n": 53,
+    "options": {
+     "A": "get",
+     "B": "come",
+     "C": "lead",
+     "D": "result"
+    },
+    "a": "C",
+    "why": "从句主语 the spring DST shift，情态动词 can 后接原形。空后已有 to an increase，lead to 表示「导致」。同义的 result 通常要搭配 in 才能引出结果。"
+   },
+   {
+    "n": 54,
+    "options": {
+     "A": "but",
+     "B": "for",
+     "C": "since",
+     "D": "because"
+    },
+    "a": "D",
+    "why": "主语 This 回指前述睡眠障碍、困倦和疲劳增多的情况。is 后的从句给出原因「人们损失了一小时睡眠」，用 This is because …。"
+   },
+   {
+    "n": 55,
+    "options": {
+     "A": "bed",
+     "B": "room",
+     "C": "cycle",
+     "D": "method"
+    },
+    "a": "C",
+    "why": "which 引导的从句说损失一小时会破坏什么，随后列出入睡、醒来时间异常。上段出现 sleep-wake cycles，故这里是打乱 sleep cycle「睡眠周期」。"
+   }
+  ]
+ },
+ {
+  "id": "short",
+  "title": "简答题",
+  "topic": "一句鼓励如何传递下去",
+  "paragraphs": [
+   "A simple message has helped carry Emily Sue Snyder, 32, out of her darkest hours including hopelessness, domestic violence and a suicide attempt. Now, she is sharing the encouraging expression with anyone who can receive it: “You are enough.”",
+   "Snyder, a hairstylist and mother of two young sons living in Tulsa, Oklahoma, makes it her daily mission to remind others of their value.",
+   "“You’re always enough; it doesn’t matter if you’re at your lowest point,” Snyder told USA TODAY. “You're still enough to be worthy.”",
+   "Nearly a decade after trying to take her own life, she began leaving small handwritten motivational notes in gas stations, grocery stores — “almost anywhere I went,” she said.",
+   "Conversations about mental health struggles during the pandemic inspired her to spread the positive messages, such as “Hey, you’re doing a great job!” or “You are loved.”",
+   "People would share the cards online as they found them. This warmed Snyder’s heart, she said.",
+   "Her efforts to spread kindness — and the size of her cards — grew in March of 2021, when Snyder put on a red coat during rush hour in the middle of Sapulpa, Oklahoma. She stood on a corner alone for two hours holding a large bright-green poster that read “You are enough.”",
+   "The outpouring of love from passersby flooded her, she said.",
+   "“The thing that really got me was the teenagers and kids that rolled down their car windows to tell me they love me”, Snyder recalled. “It made me realize everybody needs something positive and a little bit of hope in their lives.”",
+   "She calls her mission “Stay Another Day: Suicide Prevention and Awareness”. Last month, she was “shocked” that a group of 25 joined her recent sign-holding event.",
+   "“People are really eager to be part of the movement to let people know they’re loved,” she said."
+  ],
+  "questions": [
+   {
+    "n": 56,
+    "stem": "What is the expression that has helped Snyder out of her darkest hours?",
+    "answerText": "You are enough.",
+    "quote": "You are enough.",
+    "why": "expression 要求找出原话。首段冒号后的短句正是支撑她、后来被她传递给他人的那句话。"
+   },
+   {
+    "n": 57,
+    "stem": "The most important thing for Snyder to do every day is to ____________________.",
+    "answerText": "remind others of their value",
+    "quote": "makes it her daily mission to remind others of their value",
+    "why": "every day 与 daily mission 对应。题干已有 to，补动词原形及其宾语。"
+   },
+   {
+    "n": 58,
+    "stem": "Where did Snyder leave her encouraging notes?",
+    "answerText": "In gas stations, grocery stores and almost everywhere she went.",
+    "quote": "in gas stations, grocery stores",
+    "why": "where 问留下便条的地点。原文举两类地点后又说几乎所到之处都会留下便条。"
+   },
+   {
+    "n": 59,
+    "stem": "What did the outpouring of love from the passersby make Snyder realize?",
+    "answerText": "Everybody needs something positive and a little hope.",
+    "quote": "everybody needs something positive and a little bit of hope",
+    "why": "看到青少年和孩子回应后，她用 It made me realize 引出领悟。省去修饰语即可控制字数。"
+   },
+   {
+    "n": 60,
+    "stem": "Why did a group of 25 people join her recent sign-holding event?",
+    "answerText": "To let people know they are loved.",
+    "quote": "to let people know they’re loved",
+    "why": "末段说明人们加入这项活动的目的，照应 Why，用目的不定式回答。"
+   }
+  ],
+  "directions": "每题用不超过 10 个英语单词回答问题或补全句子。"
+ },
+ {
+  "id": "c2e",
+  "title": "汉译英",
+  "topic": "情绪、比较与计划",
+  "paragraphs": [],
+  "questions": [
+   {
+    "n": 61,
+    "stem": "Let’s ________________（尽力而为）for the success of the Hangzhou Asian Games.",
+    "answerText": "Let’s do our best for the success of the Hangzhou Asian Games.",
+    "fill": "do our best",
+    "why": "Let’s 后接动词原形，所指是“我们”，故把 do one’s best 中的所有格换成 our。",
+    "mapping": [
+     [
+      "尽力而为",
+      "do … best",
+      "固定表达"
+     ],
+     [
+      "我们的",
+      "our",
+      "与 Let’s 的 we 呼应"
+     ]
+    ]
+   },
+   {
+    "n": 62,
+    "stem": "When Tom heard the funny story, he ________________（禁不住大笑起来）.",
+    "answerText": "When Tom heard the funny story, he couldn’t help laughing.",
+    "fill": "couldn’t help laughing",
+    "why": "When Tom heard … 交代过去发生的事。can’t help doing 表示忍不住做某事，把 can’t 改成 couldn’t，保留 laughing。",
+    "mapping": [
+     [
+      "禁不住",
+      "couldn’t help",
+      "主句为过去时"
+     ],
+     [
+      "大笑起来",
+      "laughing",
+      "help 后动名词"
+     ]
+    ]
+   },
+   {
+    "n": 63,
+    "stem": "The guide asked us whether ________________（我们参观过）the museum.",
+    "answerText": "The guide asked us whether we had visited the museum.",
+    "fill": "we had visited",
+    "why": "whether 已引出宾语从句，要用陈述语序。导游发问是过去的事，而参观发生在问之前，用 had visited。",
+    "mapping": [
+     [
+      "我们",
+      "we",
+      "宾语从句主语"
+     ],
+     [
+      "参观过",
+      "had visited",
+      "过去完成时，后接题干 the museum"
+     ]
+    ]
+   },
+   {
+    "n": 64,
+    "stem": "The more successful he became, ________________（他就越感到幸福）.",
+    "answerText": "The more successful he became, the happier he felt.",
+    "fill": "the happier he felt",
+    "why": "前半句 The more successful … 已开启成对的比较级结构。后半句把 happier 放在 the 后，剩余部分按 he felt 排列。",
+    "mapping": [
+     [
+      "越感到幸福",
+      "the happier",
+      "第二个 the 加比较级"
+     ],
+     [
+      "他感到",
+      "he felt",
+      "与 became 的过去时一致"
+     ]
+    ]
+   },
+   {
+    "n": 65,
+    "stem": "It’s never ________________（为时过早）to start planning for your future.",
+    "answerText": "It’s never too early to start planning for your future.",
+    "fill": "too early",
+    "why": "句尾有 to start …，可组成 too early to …。“为时过早”是 too early，题干中的 never 给整个判断加上否定。",
+    "mapping": [
+     [
+      "过",
+      "too",
+      "程度副词"
+     ],
+     [
+      "早",
+      "early",
+      "形容词表语"
+     ]
+    ]
+   }
+  ],
+  "directions": "把括号内的中文译成英语，补全句子。"
+ },
+ {
+  "id": "e2c",
+  "title": "英译汉",
+  "topic": "改善城市里的睡眠环境",
+  "paragraphs": [
+   "The quality of sleep you achieve can directly influence your health and everyday happiness; it is therefore highly important to do everything possible to ensure a good night’s sleep. 66. For many people such factors as sound, light and heat can all affect sleep, and for those living in a city these factors may become more serious. In order to get the good night’s sleep required in the central area of a busy noisy city, here are some simple tips to follow.",
+   "Being surrounded by the liveliness of a city can mean an increase in noise, whether it is from traffic or the people in the room next door. In order to ensure you remain in a deep sleep throughout the night, 67. it is important to ensure your bedroom is as quiet as possible. Where soundproofing may seem extreme, there are small changes which can help to reduce sound levels.",
+   "68. Bookshelves can be excellent for absorbing noise through the walls, but for smaller apartments this may not be the ideal solution. Fans, televisions or radios are another great measure to reduce harm from sound in a room.",
+   "For reducing noise levels from the street hanging heavier curtains will help to lessen the sound, while having a small impact on the overall beauty of the room. If such changes are not possible or space is restricted, then 69. buying a pair of earplugs could be the simplest way to reduce noise for a good sleep at night.",
+   "The natural light and dark cycle directly influences sleep, letting the human body know",
+   "70. when it is time to wake up and when it should be sleeping. City central locations tend to have a huge increase in man-made light, which in turn can impact the quality of sleep and prevent falling into a deep sleep."
+  ],
+  "questions": [
+   {
+    "n": 66,
+    "stem": "For many people such factors as sound, light and heat can all affect sleep",
+    "answerText": "对许多人来说，声音、光线和温度等因素都会影响睡眠。",
+    "why": "For many people 限定适用人群。主语中心是 factors，such … as … 在此举例，can all affect 是谓语。",
+    "mapping": [
+     [
+      "For many people",
+      "对许多人来说",
+      "句首状语"
+     ],
+     [
+      "such factors as sound, light and heat",
+      "声音、光线和温度等因素",
+      "主语及举例"
+     ],
+     [
+      "can all affect sleep",
+      "都会影响睡眠",
+      "谓宾"
+     ]
+    ]
+   },
+   {
+    "n": 67,
+    "stem": "it is important to ensure your bedroom is as quiet as possible.",
+    "answerText": "让卧室尽可能保持安静很重要。",
+    "why": "it 是形式主语，真正要评价的是 to ensure 后的事情。as quiet as possible 表示安静的程度。",
+    "mapping": [
+     [
+      "it is important",
+      "……很重要",
+      "形式主语结构"
+     ],
+     [
+      "to ensure your bedroom is",
+      "让卧室保持",
+      "真正的主语"
+     ],
+     [
+      "as quiet as possible",
+      "尽可能安静",
+      "表语和程度"
+     ]
+    ]
+   },
+   {
+    "n": 68,
+    "stem": "Bookshelves can be excellent for absorbing noise through the walls",
+    "answerText": "书架能很好地吸收透过墙壁传来的噪声。",
+    "why": "主语 Bookshelves，be excellent for 加动名词，说明书架很适合做什么。through the walls 交代噪声传来的路径。",
+    "mapping": [
+     [
+      "Bookshelves can be excellent for",
+      "书架能很好地",
+      "主语和评价"
+     ],
+     [
+      "absorbing noise",
+      "吸收噪声",
+      "for 后的动名词"
+     ],
+     [
+      "through the walls",
+      "透过墙壁传来的",
+      "译在噪声前"
+     ]
+    ]
+   },
+   {
+    "n": 69,
+    "stem": "buying a pair of earplugs could be the simplest way to reduce noise for a good sleep at night.",
+    "answerText": "买一副耳塞，可能就是减少噪声、让自己晚上睡个好觉的最简单办法。",
+    "why": "动名词短语 buying … 作主语。表语中心是 the simplest way，后面用 to reduce … 和 for a good sleep 逐层交代办法的用途。",
+    "mapping": [
+     [
+      "buying a pair of earplugs",
+      "买一副耳塞",
+      "主语"
+     ],
+     [
+      "could be the simplest way",
+      "可能是最简单的办法",
+      "系表"
+     ],
+     [
+      "to reduce noise for a good sleep at night",
+      "减少噪声，好在晚上睡个好觉",
+      "用途"
+     ]
+    ]
+   },
+   {
+    "n": 70,
+    "stem": "when it is time to wake up and when it should be sleeping.",
+    "answerText": "什么时候该醒来，什么时候该睡觉。",
+    "why": "这两个 when 从句共同作前文 know 的宾语。第一个 it 用于 it is time to …，第二个 it 指前面的 human body，中文不用重复主语。",
+    "mapping": [
+     [
+      "when it is time to wake up",
+      "什么时候该醒来",
+      "第一个并列宾语从句"
+     ],
+     [
+      "and when it should be sleeping",
+      "以及什么时候该睡觉",
+      "第二个并列宾语从句"
+     ]
+    ]
+   }
+  ],
+  "directions": "结合文章上下文，将第 66—70 题对应的英文译成中文。"
+ },
+ {
+  "id": "writing",
+  "title": "写作",
+  "topic": "我对在教室吃东西的看法",
+  "essayTitle": "My View on Eating in the Classroom",
+  "prompt": [
+   "Directions: For this part, you are allowed 30 minutes to write a composition on the topic My View on Eating in the Classroom. You should write about 120 words following the Chinese outline given below.",
+   "1. 请阐明你对学生在教室里吃东西的看法；",
+   "2. 陈述你的理由。"
+  ],
+  "plan": [
+   {
+    "title": "明确讨论的范围",
+    "body": "开头直接说明上课时应把食物收起来。加上 during lessons，读者就知道你主要讨论的是上课时段。"
+   },
+   {
+    "title": "从旁边同学的角度解释",
+    "body": "同一情景里写出包装声与食物气味造成的两种干扰，再补充课间留下的碎屑如何影响下一节课。"
+   },
+   {
+    "title": "给出可行的办法",
+    "body": "可提出安排合适的用餐地点，也体谅因身体原因需要进食的同学。方案有边界，观点更容易被接受。"
+   }
+  ],
+  "model": [
+   [
+    {
+     "en": "I think students should put their food away during lessons.",
+     "zh": "我认为，学生上课时应该把食物收起来。",
+     "analysis": "主干是 I think，后面省略 that 的宾语从句表达观点。put ... away 表示收起，during lessons 限定讨论的时段。"
+    },
+    {
+     "en": "Everyone in a classroom needs a fair chance to hear the teacher and concentrate on the subject.",
+     "zh": "在教室里，每个人都应有同样的机会听清老师讲什么、专心学习。",
+     "analysis": "Everyone 是主语，needs 用单数。to hear 和 concentrate 并列，说明这里指的是怎样的机会。"
+    }
+   ],
+   [
+    {
+     "en": "Last week someone behind me opened a bag of nuts just as our teacher was explaining a difficult question.",
+     "zh": "上周，正当老师讲解一道难题时，我身后有同学拆开了一袋坚果。",
+     "analysis": "主句是 someone ... opened a bag of nuts。just as 引出时间从句，was explaining 突出被打断时正在进行的讲解。"
+    },
+    {
+     "en": "I missed the first step, and the smell of food distracted the student beside me as well.",
+     "zh": "我漏听了第一步，我旁边的同学也因为食物的气味分了心。",
+     "analysis": "and 连接两个分句。第二句的主语是 the smell，distracted 是谓语，beside me 修饰 student。"
+    },
+    {
+     "en": "Even after the bell, crumbs on a desk can cause trouble for the next class.",
+     "zh": "即使已经下课，课桌上的食物碎屑也会给下一节课的同学带来麻烦。",
+     "analysis": "crumbs 是主语，on a desk 作后置定语。cause trouble for ... 指给谁带来麻烦。"
+    }
+   ],
+   [
+    {
+     "en": "Schools could provide a place near the classrooms where students can eat during breaks.",
+     "zh": "学校可以在教学区附近提供一个地方，让同学们课间在那里进食。",
+     "analysis": "主干是 Schools could provide a place。where 引出定语从句修饰 place，during breaks 表示用餐时段。"
+    },
+    {
+     "en": "Anyone who needs a snack for medical reasons should be able to arrange this with the teacher in advance.",
+     "zh": "因身体原因需要吃点东西的同学，可以提前与老师作好安排。",
+     "analysis": "Anyone 作主语，who 从句限定适用的人群。arrange this with the teacher 表示与老师商量此事，in advance 表示提前。"
+    },
+    {
+     "en": "Such a rule would protect learning time and still take individual needs seriously.",
+     "zh": "这样的规定既能保障学习时间，也能照顾同学的具体需要。",
+     "analysis": "主语 Such a rule，would 后并列 protect 和 take。take something seriously 指认真对待某事。"
+    }
+   ]
+  ]
+ }
+]

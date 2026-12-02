@@ -1,0 +1,1240 @@
+[
+ {
+  "id": "r1",
+  "title": "阅读理解",
+  "paragraphs": [
+   "The moment two humans lay eyes on each other has incredible. The first sight of you bums its way into your new acquaintance’s eyes and can stay printed in his or her memory forever.",
+   "Artists are something able to capture this quicksilver, short emotional response. I have a friend, Robert Grossman, an accomplished artist who draws regularly for Forbes, Newsweek, Sports Illustrated, Rolling Stone and other popular publications. Robert has a unique gift for capturing not only the physical appearance of his subjects, but zeroing in on the essence of their personalities. The bodies and souls of hundreds of figures radiate from his sketch pad. One glance at his pictures of famous people, you can see, for instance, the insecure of arrogance of Madonna, the boyishness of Clinton, the awkwardness of George Bush.",
+   "Something at a party, Robert will do a quick sketch on a cocktail napkin of a guest. When he’s finished drawing, he puts his pen down and hands a napkin to the guest. Often a puzzled look comes over the subject’s face. He or she usually mumbles some politeness like, “well, er, that is great. But it really is not me. ” The crowd’s convincing echo of “Oh yes it is!” drowns down the subject,who is left to stare back at the world’s view of himself of herself in the napkin. Once I asked Robert how he could capture people’s personalities so well. He said, It is simple. I just look at them.” Almost every side of people’s personalities is evident from their appearance, their gesture, the way they move.",
+   "First impressions are incredible. Because in our fast-paced information-overload world, multiple stimuli bombard us every second, people’s heads are spinning. They must form quick judgments to make sense of the world and get on with what they have to do. Whenever people meet you, they take an instant mental snapshot. That image of you becomes the data that they deal with tor a long time."
+  ],
+  "questions": [
+   {
+    "n": 1,
+    "stem": "People usually get the first impression if a person through ________.",
+    "options": {
+     "A": "reading an article about him or her in a famous magazine",
+     "B": "getting acquainted with his or her beat friends",
+     "C": "taking a brief look at his or her appearance",
+     "D": "studying his or her personality carefully"
+    },
+    "a": "C",
+    "quote": "Whenever people meet you, they take an instant mental snapshot.",
+    "why": "instant mental snapshot 比喻刚见面就快速留下外貌印象，选 C 的 brief look。",
+    "reject": {
+     "A": "杂志是速写发表的平台。",
+     "B": "文中没人靠结交朋友获得第一印象。",
+     "D": "carefully studying 所需时间与 instant 相反。"
+    }
+   },
+   {
+    "n": 2,
+    "stem": "Why does the author say that Robert has a unique gift? ________",
+    "options": {
+     "A": "He can draw the subject carefully",
+     "B": "He can memorize the names of people instantly",
+     "C": "He can illustrate the subject’s characteristic",
+     "D": "He can communicate with famous people effectively"
+    },
+    "a": "C",
+    "quote": "Robert has a unique gift for capturing not only the physical appearance of his subjects, but zeroing in on the essence of their personalities.",
+    "why": "not only ... but ... 的后半句突出比外貌更难捕捉的东西，即人物性格中的独特之处。",
+    "reject": {
+     "A": "仔细画并不能表现作者强调的性格刻画本领。",
+     "B": "文中没有展示他记名字的能力。",
+     "D": "作品中出现名人，不等于重点在与名人交流。"
+    }
+   },
+   {
+    "n": 3,
+    "stem": "What does the phrase “zeroing in on” most probably mean? ________",
+    "options": {
+     "A": "relying on",
+     "B": "responding on",
+     "C": "acknowledging on",
+     "D": "grasping"
+    },
+    "a": "D",
+    "quote": "capturing not only the physical appearance of his subjects, but zeroing in on the essence of their personalities",
+    "why": "把后半句与 capturing 并读，艺术家能够把握人物的性格本质。grasping 最贴近这里“准确抓住”的意思。",
+    "reject": {
+     "A": "relying on 表示依赖。",
+     "B": "responding 表示作出反应。",
+     "C": "acknowledging 表示承认，缺少准确捕捉之意。"
+    }
+   },
+   {
+    "n": 4,
+    "stem": "The puzzled look on the subject’s face suggests that ________.",
+    "options": {
+     "A": "the artist’s drawing is out of subject’s expectation",
+     "B": "the crowed treated the subject rudely",
+     "C": "the artist failed to show his respect for the subject",
+     "D": "the image of the drawing was too real to believe"
+    },
+    "a": "A",
+    "quote": "But it really is not me.",
+    "why": "被画者觉得画像和自己想象中的样子有出入，旁观者却认为很像。puzzled 来自这份落差。",
+    "reject": {
+     "B": "人群的附和出现在他困惑之后。",
+     "C": "作者没有表示画家对客人失礼。",
+     "D": "客人自己说画得不像，并未表示因为过分逼真而不敢相信。"
+    }
+   },
+   {
+    "n": 5,
+    "stem": "We can conclude from the passage that. ________.",
+    "options": {
+     "A": "one should never trust a person by his or her appearance",
+     "B": "the first impression usually has a long lasting influence",
+     "C": "the judgment based on the first impression is always reliable",
+     "D": "we can no longer make any sense of the information an hand"
+    },
+    "a": "B",
+    "quote": "That image of you becomes the data that they deal with tor a long time.",
+    "why": "第一次形成的心理快照会在很长一段时间里作为判断依据，所以初步印象往往具有持续影响。",
+    "reject": {
+     "A": "文章描述人怎样判断他人，未发出绝对的禁止。",
+     "C": "long-lasting 只说持续时间，不能推出 always reliable。",
+     "D": "快速判断恰是为了理解大量信息。"
+    }
+   }
+  ],
+  "topic": "第一印象与人物速写"
+ },
+ {
+  "id": "r2",
+  "title": "阅读理解",
+  "paragraphs": [
+   "My dad was a plumber for the public works department in our town, so from time to time he came into my school. Can you imagine sitting in the class and seeing your dad peek through the door of your classroom and wave at you? In junior high?",
+   "One girl in our class always made fun of me because my dad was a plumber and hers was a lawyer, and she would always say things like, “that’s gross!” I must admit that I was sometimes embarrassed by what my dad did, especially in my early teens, when the only thing I really cared about was what the other girls thought.",
+   "The girl lived a few streets away from us, and a winter day--the day her older sister got married--the toilet in their main upstairs bathroom cracked and there was water everywhere. Her father called every plumber in the yellow book but nobody would come out because of the major snowstorm. His daughter told her father that my father was a plumber, and he called. My father went over and took me with him. (maybe he was hoping that the lawyer’s daughter would be nicer to me.) My father fixed the toilet, help them clean up everything, and didn’t take a dime for the trouble. But as we were leaving, he told the girl, “If I ever need a lawyer, I’ll be happy to call your dad.”",
+   "As we walked to our car, he said to me, “Do you believe he didn’t know where the main shut-off valve was? What a dumb ass!”",
+   "From that point on, her dad was known in school as Attorney Dumb Ass.",
+   "When my husband and I bought our house, the first thing my father showed him was shut-off valve. I have always been proud to say that I am a plumber’s daughter."
+  ],
+  "questions": [
+   {
+    "n": 6,
+    "stem": "When her father came to her school and peeked through the classroom door, the writer might feel ________.",
+    "options": {
+     "A": "pleased",
+     "B": "embarrassed",
+     "C": "disappointed",
+     "D": "threatened"
+    },
+    "a": "B",
+    "quote": "I must admit that I was sometimes embarrassed by what my dad did",
+    "why": "她年少时在意同学的目光，父亲出现在教室门口，可能使她难为情。",
+    "reject": {
+     "A": "她后来以父亲为荣，不能据此倒推当时高兴。",
+     "C": "没写她对父亲有某个期待落空。",
+     "D": "父亲只是挥手，没有威胁她。"
+    }
+   },
+   {
+    "n": 7,
+    "stem": "The girl’s attitude towards the writer can be best described as ________.",
+    "options": {
+     "A": "unfriendly",
+     "B": "doubtful",
+     "C": "kind",
+     "D": "sympathetic"
+    },
+    "a": "A",
+    "quote": "One girl in our class always made fun of me because my dad was a plumber",
+    "why": "always made fun of 表示反复嘲笑对方，由此判断女孩态度不友好。",
+    "reject": {
+     "B": "她没有询问或怀疑父亲的职业。",
+     "C": "嘲笑不体现善意。",
+     "D": "女孩没有表达同情。"
+    }
+   },
+   {
+    "n": 8,
+    "stem": "In her early teens, the only thing the writer cared about was ________.",
+    "options": {
+     "A": "her study",
+     "B": "her appearance",
+     "C": "what her father did",
+     "D": "what the other girls thought"
+    },
+    "a": "D",
+    "quote": "the only thing I really cared about was what the other girls thought",
+    "why": "only 限定她当时最关心的是其他女孩的看法，D 直接复现原句。",
+    "reject": {
+     "A": "没有提到学习成绩是她唯一关心的事。",
+     "B": "文中谈的是同伴眼光，没有特指自己的相貌。",
+     "C": "父亲的职业是被嘲笑的原因，而她最在意的是别人的想法。"
+    }
+   },
+   {
+    "n": 9,
+    "stem": "Why couldn’t the lawyer find anybody to fix the toilet on that winter day? ________",
+    "options": {
+     "A": "He had little money",
+     "B": "All the plumbers were too busy to come",
+     "C": "There was a major snowstorm and nobody would come out",
+     "D": "One of his daughters was getting married and the house was in a mess"
+    },
+    "a": "C",
+    "quote": "nobody would come out because of the major snowstorm",
+    "why": "because of 后直接给出原因。当时有暴风雪，打给多位水暖工也无人愿意出门。",
+    "reject": {
+     "A": "律师没有表示付不起费用。",
+     "B": "没有说工人已有其他活要做。",
+     "D": "婚礼是故事发生的背景，并非工人不来的原因。"
+    }
+   },
+   {
+    "n": 10,
+    "stem": "What might the writer’s father think of the lawyer? ________",
+    "options": {
+     "A": "Generous",
+     "B": "Intelligent",
+     "C": "Stupid",
+     "D": "Respectful"
+    },
+    "a": "C",
+    "quote": "Do you believe he didn’t know where the main shut-off valve was? What a dumb ass!",
+    "why": "父亲因律师连总阀门的位置都不知道而讥讽他。dumb 与选项中的 stupid 含义接近。",
+    "reject": {
+     "A": "没有收费是父亲自己的决定，不能说明律师慷慨。",
+     "B": "父亲的话是在取笑律师缺乏常识。",
+     "D": "父亲没有在此赞许对方的礼貌。"
+    }
+   }
+  ],
+  "topic": "水暖工父亲"
+ },
+ {
+  "id": "r3",
+  "title": "阅读理解",
+  "paragraphs": [
+   "Imagine a guitar so tiny that you can't see it with the human eye, but you can hear sound when its strings are pulled. Some people say the future is big, but when it comes to technology, the world is getting smaller.",
+   "Nanotechnology is the science that deals with doing things in a very small way, and it is being explored and developed all over the world. Micro-machines too small to been seen by the eye are being designed to do many things. And these machines no larger than in diameter than a human hair, are extremely powerfully. Many scientists say nanotechnology will produce the next industrial revolution.",
+   "Nano comes from the Greek word dwarf. A nanometer is one-billion of a meter. The period of the end of this sentence can contain about 100 micrometers, which in equal to 100,000 nanometers. To understand this new technology, we have to get rid of the normal ideas of size and strength.",
+   "Minute robots, called “nanorobots” are being developed in the revolutionize manufacturing. Instead of cars being produced on assembling line, for example, scientist predict that cars can be built in a giant container onto which raw material and machines have been placed. Thousands of nanorobots will direct the process and tell the machine what to do.",
+   "Micro-machines can also be used to make our environment safer. Today, poison chemicals are stored in containers or transported by trucks or trains. This sometimes result in dangerous spills. But with nanotechnology, manufacturers could have their own tiny chemical factories. The produce would be no bigger than a sugar cube and would manufacture exactly the amount of chemicals needed at the moment. No chemicals would need to be stored. The workplace would be safer, and the environment would be cleaner."
+  ],
+  "questions": [
+   {
+    "n": 11,
+    "stem": "The author mentions guitar at the beginning of the passage in order to ________:",
+    "options": {
+     "A": "introduce the knowledge of guitar",
+     "B": "introduce the topic of nanotechnology",
+     "C": "show his or her own interest in music",
+     "D": "describe the craft of making musical instruments"
+    },
+    "a": "B",
+    "quote": "Some people say the future is big, but when it comes to technology, the world is getting smaller.",
+    "why": "首句让读者想象微小到肉眼看不见的吉他，随即转到技术小型化，下段即介绍 nanotechnology。",
+    "reject": {
+     "A": "后文没有系统介绍吉他知识。",
+     "C": "作者未表明个人音乐爱好。",
+     "D": "没有介绍制作乐器的工序。"
+    }
+   },
+   {
+    "n": 12,
+    "stem": "According to the passage, why does the nanotechnology lead to the next industrial revolution?",
+    "options": {
+     "A": "Micro-machines are tiny but beautiful",
+     "B": "Micro-machines are strong but smart",
+     "C": "Micro-machines are small but powerful",
+     "D": "Micro-machines are cute and varied"
+    },
+    "a": "C",
+    "quote": "And these machines no larger than in diameter than a human hair, are extremely powerfully.",
+    "why": "机器直径可与头发相比，却能发挥巨大作用。后文的造车和化工例子展开的正是这种“小而强”的潜力。",
+    "reject": {
+     "A": "原文没有讨论机器美观。",
+     "B": "这里未用聪明概括它们最突出的特性。",
+     "D": "可爱和多样性都不是论点。"
+    }
+   },
+   {
+    "n": 13,
+    "stem": "The word “dwarf” in Paragraph 3 is closest in meaning to ________.",
+    "options": {
+     "A": "clever",
+     "B": "slow",
+     "C": "quick",
+     "D": "minute"
+    },
+    "a": "D",
+    "quote": "Nano comes from the Greek word dwarf.",
+    "why": "前面说肉眼难辨，后面以极小长度说明 nano 的量级；由词源与语境可知此处强调微小，minute 在此作形容词。",
+    "reject": {
+     "A": "词源说明尺寸，没有谈聪明。",
+     "B": "不涉运行速度。",
+     "C": "句子没有提供快速的含义。"
+    }
+   },
+   {
+    "n": 14,
+    "stem": "With nanotechnology, where will cars probably be produced?",
+    "options": {
+     "A": "On assemble line",
+     "B": "In huge containers",
+     "C": "Inside the micro-machines",
+     "D": "Inside the nanorobots"
+    },
+    "a": "B",
+    "quote": "cars can be built in a giant container",
+    "why": "instead of 先对照传统生产线，随后给出预测的制造场所。giant 和 huge 同指巨大的容器。",
+    "reject": {
+     "A": "on an assembling line 是被对比的旧方法。",
+     "C": "微型机器是工具，非装汽车的场所。",
+     "D": "纳米机器人负责指挥流程，汽车并非在机器人体内制造。"
+    }
+   },
+   {
+    "n": 15,
+    "stem": "Which of the following is NOT the causes leading to cleaner environment after adopting nanotechnology?",
+    "options": {
+     "A": "There will be less dangerous spills.",
+     "B": "The amount of produced chemicals can be precisely controlled.",
+     "C": "Micro-factories need not store chemicals.",
+     "D": "The factories will be of large size."
+    },
+    "a": "D",
+    "quote": "manufacturers could have their own tiny chemical factories",
+    "why": "题干问不符合文意的项目。工厂是 tiny，D 说 large，与原文相反。",
+    "reject": {
+     "A": "减少运输、储存环节意味着危险泄漏的机会减少。",
+     "B": "文中说只生产当下所需的精确数量。",
+     "C": "按需生产后，文中直接说明没有必要储存化学品。"
+    }
+   }
+  ],
+  "topic": "微小而强大的纳米机器"
+ },
+ {
+  "id": "r4",
+  "title": "阅读理解",
+  "paragraphs": [
+   "When Caroline heard the phone ring late in the evening, she knew it was something important. He listen as a park ranger explained the situation. Seven children were lost in the Pennsylvania wildness. Caroline pulled on the red jacket that said Rescue on it and called on her dog. Aly, a shepherd. She and Aly raced to their rescue truck and climbed in. Then Caroline put on the emergency light and stepped on the gas. She knew they had no time to late.",
+   "In the dark Pennsylvania wood, Caroline and Aly walked for hours to looking for sigh of children. It was a fierce autumn night, and she became cold and exhausted. Suddenly, she saw footprint ahead. In the cold, it was difficult for Aly to pick up the children’s scent, but finally he found it and began to bark. Then two miles down the road, Aly began to yelp with joy, and Caroline began to run. There were shivering and crying, but they were safe.",
+   "Caroline and Aly are a specialized team with many amazing, life-saving rescues to their credit. She had always loved dogs and used to raise them as hobby. One day a friend suggested canine search and rescue team.",
+   "Caroline and Aly makes an excellent team. Dogs have a great sensitivity to smell. She trained Aly to find the scent of humans underground and in open spaces. Caroline is a natural athletes who skis and mountain climbs, and she is highly skilled in wilderness survival. She and Aly can find people faster than a dozen human searchers can. Caroline can also speak seven languages, so she often translates for other rescue works when she works in different countries."
+  ],
+  "questions": [
+   {
+    "n": 16,
+    "stem": "Which of the following can best describe the situation in Paragraph 1?",
+    "options": {
+     "A": "Relaxing",
+     "B": "Urgent",
+     "C": "Indifferent",
+     "D": "Ordinary"
+    },
+    "a": "B",
+    "quote": "Then Caroline put on the emergency light and stepped on the gas.",
+    "why": "七个孩子失踪，Caroline 立即上救援车、开警示灯、加速。这些细节表现出情况紧急。",
+    "reject": {
+     "A": "没有放松休闲的气氛。",
+     "C": "快速出动不能解释为漠不关心。",
+     "D": "儿童集体失踪并非普通的日常场景。"
+    }
+   },
+   {
+    "n": 17,
+    "stem": "Which of the following is NOT a factor leading to the different situation in Paragraph 2?",
+    "options": {
+     "A": "Caroline got lost.",
+     "B": "The weather was cold.",
+     "C": "Caroline was very tired.",
+     "D": "It was difficult for Aly to find the scent."
+    },
+    "a": "A",
+    "quote": "It was a fierce autumn night, and she became cold and exhausted.",
+    "why": "题目用 NOT。搜救员受寒、疲惫，犬也难辨气味；走失的是孩子，没有说 Caroline 自己迷路。",
+    "reject": {
+     "B": "寒冷在原文出现。",
+     "C": "exhausted 直接对应 very tired。",
+     "D": "下句直接说低温之下 Aly 难以辨出孩子的气味。"
+    }
+   },
+   {
+    "n": 18,
+    "stem": "When the children were found, they were ________.",
+    "options": {
+     "A": "excited and happy",
+     "B": "shivering and crying",
+     "C": "disappointed and angry",
+     "D": "shouting and smiling"
+    },
+    "a": "B",
+    "quote": "shivering and crying, but they were safe.",
+    "why": "shivering 是因冷或害怕而发抖，crying 是在哭。找到孩子时他们已安全，状态仍是发抖、哭泣。",
+    "reject": {
+     "A": "兴奋叫起来的是 Aly。",
+     "C": "文中没有愤怒或失望。",
+     "D": "没有写孩子微笑着喊叫。"
+    }
+   },
+   {
+    "n": 19,
+    "stem": "It can be learned from the last paragraph that ________.",
+    "options": {
+     "A": "Aly rescued many earthquake victims",
+     "B": "Caroline climbed many famous mountains",
+     "C": "Caroline knows how to survive in wilderness",
+     "D": "Caroline and Aly are best team in the world"
+    },
+    "a": "C",
+    "quote": "she is highly skilled in wilderness survival",
+    "why": "in wilderness survival 直接说明她掌握野外生存本领，对应 C。",
+    "reject": {
+     "A": "没有给出地震受害者的数量或救援经历。",
+     "B": "说她会登山，未说登上许多名山。",
+     "D": "称其为优秀团队，未作全球排名。"
+    }
+   },
+   {
+    "n": 20,
+    "stem": "Which of the following can be best title of the passage?",
+    "options": {
+     "A": "Seven children",
+     "B": "Aly the rescue dog",
+     "C": "Search and rescue skills",
+     "D": "A search and rescue team"
+    },
+    "a": "D",
+    "quote": "Caroline and Aly are a specialized team with many amazing, life-saving rescues to their credit.",
+    "why": "前半用救回孩子举例，后半分别介绍 Caroline 的技能和 Aly 的嗅觉，中心始终是这支人犬搜救队。",
+    "reject": {
+     "A": "七名孩子只在一次任务里出现。",
+     "B": "只写 Aly 会遗漏其搭档。",
+     "C": "文中叙述了一支具体队伍，并未系统讲授搜救技术。"
+    }
+   }
+  ],
+  "topic": "搜救员和搜救犬"
+ },
+ {
+  "id": "gap",
+  "title": "七选五",
+  "topic": "用感官体会友谊",
+  "paragraphs": [
+   "A dictionary contains a definition of friendship somewhere in the F’s between the words “fear” and “Friday”. An encyclopedia supplies interesting facts on friendship. But all the definitions and facts do not convey what friendship is really all about. {{21}}. It is an experience that involves all senses.",
+   "{{22}}. It is seen in an old couple sitting in the park holding hands. Friendship is seen in a child freely sharing the last cookie. It is the small arm over the shoulder of another as they walk on the playground. Seeing friendship is not casual. It is watching for subtlety, but friendship is there for eyes that can see.",
+   "{{23}}. It is heard in the words of two friends squeezing in lunch together on an extremely busy day. It is the way they walk each other, not the words. Their tone is unique. Friendship can be heard by those willing to listen.",
+   "Friendship is felt in a touch. It is a pat on the back from a teammate, a high five between classes, the slimy, wet kiss from the family dog. It’s a touch that reassures that someone is there, someone who cares. The touch communicates more than words or gestures. It is instantly understood and speaks volumes beyond the point of contact, to the heart.",
+   "Friendship has a taste. {{24}}, the ingredients all measured and planned, then carefully mixed and kneaded, then the quiet waiting as the dough rises. Hot from the oven, the bread tastes more than the sum of its ingredients. There are something else there, perhaps the thoughts of the baker as her hands knead the dough, or her patience as she waits for the dough to rise. Unseen and unmeasured, this is the ingredient that makes the difference.Warm, fresh from the oven with a little butter, the difference you taste is friendship.",
+   "Finally, more than the other senses, friendship is an experience of the heart. {{25}}, --- a language without words, vowels, or consonants; a language that, whether seen, felt, heard, or tasted, is understood by the heart. Like air fills the lungs, friendship fills the heart, allowing us to experience the best life has to offer: a friend."
+  ],
+  "options": {
+   "A": "Friendship has a smell.",
+   "B": "It is the language of the heart",
+   "C": "lt tastes like homemade bread",
+   "D": "The only way to understand friendship is through experience.",
+   "E": "Friendship can be seen.",
+   "F": "lt is a pat on the back from a teammate.",
+   "G": "Friendship can be heard."
+  },
+  "questions": [
+   {
+    "n": 21,
+    "a": "D",
+    "quote": "But all the definitions and facts do not convey what friendship is really all about.",
+    "why": "词典定义、百科事实仍无法让人真正理解友谊。紧接着文章用五感来写亲身体验。D 的 through experience 正好从书面知识过渡到这一层。",
+    "reject": {
+     "A": "A 谈嗅觉，原文列举的具体例子没有通过气味说明友谊的段落。",
+     "B": "B 用 language of the heart 做总结，后文必须接对这种“语言”的解释，见第 25 空。",
+     "C": "C 用面包作味觉比喻，需要接揉面、发酵和烘烤，见第 24 空。",
+     "E": "E 把中心限定为视觉，与第 22 空描写牵手等可见场景相合。",
+     "F": "F 是拍拍后背的触觉例子，原文在已写完整的触觉段里就给了这个细节。",
+     "G": "G 以听觉统领例子，与第 23 空的语气和朋友说话相连。"
+    }
+   },
+   {
+    "n": 22,
+    "a": "E",
+    "quote": "It is seen in an old couple sitting in the park holding hands.",
+    "why": "牵手、分享饼干、勾肩搭背都是眼睛可以看到的动作，段内还复现 seen 和 eyes。E 用“看得见”统领这些画面。",
+    "reject": {
+     "A": "A 谈嗅觉，原文列举的具体例子没有通过气味说明友谊的段落。",
+     "B": "B 用 language of the heart 做总结，后文必须接对这种“语言”的解释，见第 25 空。",
+     "C": "C 用面包作味觉比喻，需要接揉面、发酵和烘烤，见第 24 空。",
+     "D": "D 从定义转向亲身体验，是进入各个感官段落以前第 21 空的总述。",
+     "F": "F 是拍拍后背的触觉例子，原文在已写完整的触觉段里就给了这个细节。",
+     "G": "G 以听觉统领例子，与第 23 空的语气和朋友说话相连。"
+    }
+   },
+   {
+    "n": 23,
+    "a": "G",
+    "quote": "Their tone is unique. Friendship can be heard by those willing to listen.",
+    "why": "本段是在说朋友讲话时的语气，heard、tone、listen 都属于听觉。G 先提出“友谊听得见”，和上一段写视觉的结构也相呼应。",
+    "reject": {
+     "A": "A 谈嗅觉，原文列举的具体例子没有通过气味说明友谊的段落。",
+     "B": "B 用 language of the heart 做总结，后文必须接对这种“语言”的解释，见第 25 空。",
+     "C": "C 用面包作味觉比喻，需要接揉面、发酵和烘烤，见第 24 空。",
+     "D": "D 从定义转向亲身体验，是进入各个感官段落以前第 21 空的总述。",
+     "E": "E 把中心限定为视觉，与第 22 空描写牵手等可见场景相合。",
+     "F": "F 是拍拍后背的触觉例子，原文在已写完整的触觉段里就给了这个细节。"
+    }
+   },
+   {
+    "n": 24,
+    "a": "C",
+    "quote": "Hot from the oven, the bread tastes more than the sum of its ingredients.",
+    "why": "段首是 Friendship has a taste，后面紧接配料、揉面、发酵、出炉。C 把友谊比作自家烤的面包，这样整段的制作细节都有了对象。",
+    "reject": {
+     "A": "A 谈嗅觉，原文列举的具体例子没有通过气味说明友谊的段落。",
+     "B": "B 用 language of the heart 做总结，后文必须接对这种“语言”的解释，见第 25 空。",
+     "D": "D 从定义转向亲身体验，是进入各个感官段落以前第 21 空的总述。",
+     "E": "E 把中心限定为视觉，与第 22 空描写牵手等可见场景相合。",
+     "F": "F 是拍拍后背的触觉例子，原文在已写完整的触觉段里就给了这个细节。",
+     "G": "G 以听觉统领例子，与第 23 空的语气和朋友说话相连。"
+    }
+   },
+   {
+    "n": 25,
+    "a": "B",
+    "quote": "a language without words, vowels, or consonants",
+    "why": "前句把友谊说成心灵的体验，空后又接一串对 a language 的解释。B 中 the language of the heart 同时接住 heart 并给后面的同位说明一个中心词。",
+    "reject": {
+     "A": "A 谈嗅觉，原文列举的具体例子没有通过气味说明友谊的段落。",
+     "C": "C 用面包作味觉比喻，需要接揉面、发酵和烘烤，见第 24 空。",
+     "D": "D 从定义转向亲身体验，是进入各个感官段落以前第 21 空的总述。",
+     "E": "E 把中心限定为视觉，与第 22 空描写牵手等可见场景相合。",
+     "F": "F 是拍拍后背的触觉例子，原文在已写完整的触觉段里就给了这个细节。",
+     "G": "G 以听觉统领例子，与第 23 空的语气和朋友说话相连。"
+    }
+   }
+  ]
+ },
+ {
+  "id": "bank",
+  "title": "选词填空",
+  "topic": "售票窗口前的诚实选择",
+  "paragraphs": [
+   "It was a sunny Saturday afternoon in Oklahoma City. Bobby Lewis was taking his two little boys to {{26}} golf. He walked up to the fellow at the ticket counter and said, \"How {{27}} is it to get in?\"",
+   "The young man replied,\"$3.00 for you and $3.00 {{28}} any kid who is older than six, We let them in free {{29}} they are six or younger. How old are they?\"",
+   "Bobby replied, \"Bob is three and John is seven, so I guess I have {{30}} pay $6.00.\"",
+   "The man at the ticket counter {{31}}, \"Hey, Mister, did you just win the lottery or something? You could have saved yourself three bucks. You could have told me that the older one was six; I wouldn't have known the {{32}} -\"Bobby replied,\" Yes, that may be true, but the kids would have known the difference.\"",
+   "{{33}} Ralph Waldo Emerson said, “Who you are speaks so loudly I can’t hear what you’re saying.” In challenging times when ethics are more important {{34}} ever before, make sure you set a good {{35}} for everyone you work and live with."
+  ],
+  "options": {
+   "A": "handle",
+   "B": "though",
+   "C": "difference",
+   "D": "for",
+   "E": "As",
+   "F": "to",
+   "G": "than",
+   "H": "play",
+   "I": "said",
+   "J": "spreads",
+   "K": "example",
+   "L": "which",
+   "M": "Due to",
+   "N": "if",
+   "O": "much"
+  },
+  "questions": [
+   {
+    "n": 26,
+    "a": "H",
+    "quote": "Bobby Lewis was taking his two little boys to play golf.",
+    "why": "Bobby Lewis 是主语，was taking 是谓语，his two little boys 是宾语。to 后用动词原形表示带孩子去做什么，运动名词 golf 前搭配 play。",
+    "reject": {
+     "A": "handle 是应付或操作，不能与 golf 搭配表示打高尔夫球。"
+    }
+   },
+   {
+    "n": 27,
+    "a": "O",
+    "quote": "He walked up to the fellow at the ticket counter and said, \"How much is it to get in?\"",
+    "why": "疑问句中 it 作形式主语，is 为系动词。父亲在售票台问进去要多少钱，要用 How much is it …，much 和 how 组成问价短语。",
+    "reject": {
+     "L": "which 要在明确的一组对象中选择，不能与 how 组成问费用的表达。"
+    }
+   },
+   {
+    "n": 28,
+    "a": "D",
+    "quote": "The young man replied,\"$3.00 for you and $3.00 for any kid who is older than six, We let them in free if they are six or younger.",
+    "why": "售票员在并列报价，前半是 $3.00 for you，后半是 $3.00 … any kid。句子省去了重复的系动词，空处用同一个介词 for 标明票价适用于谁。",
+    "reject": {
+     "G": "than 用来比较，比价需另有比较级，此处只并列两类人的费用。"
+    }
+   },
+   {
+    "n": 29,
+    "a": "N",
+    "quote": "The young man replied,\"$3.00 for you and $3.00 for any kid who is older than six, We let them in free if they are six or younger.",
+    "why": "主句 We let them in free 主谓宾齐全，they are six or younger 是享受免费的条件。空处需条件连词 if，表示“如果六岁或更小”。",
+    "reject": {
+     "B": "though 表让步，会把年龄条件变成“虽然他们年幼”，说不出免费规则。"
+    }
+   },
+   {
+    "n": 30,
+    "a": "F",
+    "quote": "Bobby replied, \"Bob is three and John is seven, so I guess I have to pay $6.00.\"",
+    "why": "从句里 I 是主语，have … pay 表示按票价必须支付。构成 have to do 的不定式标记是 to，pay 与它组成谓语的一部分。",
+    "reject": {
+     "D": "for 是介词，后面不能像 to 一样直接加 pay 构成“必须支付”。"
+    }
+   },
+   {
+    "n": 31,
+    "a": "I",
+    "quote": "The man at the ticket counter said, \"Hey, Mister, did you just win the lottery or something?",
+    "why": "The man at the ticket counter 是主语，逗号后是一段直接引语。空处要过去式谓语说明是谁说了话，选 said。",
+    "reject": {
+     "J": "spreads 是一般现在时，且通常需要说明传播什么，不能在这里自然引出对话。"
+    }
+   },
+   {
+    "n": 32,
+    "a": "C",
+    "quote": "You could have told me that the older one was six; I wouldn't have known the difference -\"Bobby replied,\" Yes, that may be true, but the kids would have known the difference.\"",
+    "why": "I 是主语，wouldn't have known 是谓语，the 后应有名词宾语。售票员说无法判断两种报龄的区别，孩子的答话直接重复 known the difference。",
+    "reject": {
+     "K": "example 是例子，这里并不需要知道某个事例。"
+    }
+   },
+   {
+    "n": 33,
+    "a": "E",
+    "quote": "As Ralph Waldo Emerson said, “Who you are speaks so loudly I can’t hear what you’re saying.”",
+    "why": "主句是名言本身，Ralph Waldo Emerson said 构成引语前的说明。空处用 As 引出“正如爱默生所说”，把引语归于这位作者。",
+    "reject": {
+     "M": "Due to 后接名词性成分表示原因，不能这样直接引出含 said 的完整分句。"
+    }
+   },
+   {
+    "n": 34,
+    "a": "G",
+    "quote": "In challenging times when ethics are more important than ever before, make sure you set a good example for everyone you work and live with.",
+    "why": "时间状语中 ethics 是主语，are more important 是系表，后接 ever before 作为比较对象。more 前已标比较级，接比较连词 than。",
+    "reject": {
+     "B": "though 接让步内容，不能把比较级同 ever before 连接起来。"
+    }
+   },
+   {
+    "n": 35,
+    "a": "K",
+    "quote": "In challenging times when ethics are more important than ever before, make sure you set a good example for everyone you work and live with.",
+    "why": "祈使句 make sure 后，you 是从句主语，set 为谓语。a good … 是宾语，for everyone 说明影响对象；set a good example for sb. 即给某人树好榜样。",
+    "reject": {
+     "C": "difference 通常与 make 搭配，set a good difference 不能表达树立榜样。"
+    }
+   }
+  ]
+ },
+ {
+  "id": "cloze",
+  "title": "完形填空",
+  "topic": "被锁在车内的孩子",
+  "paragraphs": [
+   "I collected my two-year-old grandson Max from kindergarten to take him to hospital to visit his mother and new baby brother. {{36}} buckling him into his car seat, I shut the rear door and went round to the driver’s door to collect the {{37}}, only to find that it was locked. {{38}} I realized the central locking meant there was no way I could {{39}} the car.",
+   "The temperature was 30°C and my mobile phone was locked in the car {{40}} I couldn’t call for help. Panicked, I looked around for some help and saw a young man standing by his large truck. Seeing my agitation, he came over and {{41}} to try to open the door. He was {{42}} in his attempts but failed. My hero went back to his truck and used his phone to call for help.",
+   "{{43}} my growing anxiety, I forced myself to talk {{44}} to Max, explaining the situation. He was so good, {{45}} with his toys, but he was getting distressed. Sweat rolled down his face, arms and legs, but he was calm and {{46}}. I told him that someone was coming to {{47}} him, pushing to the back of my mind the terrible consequences if he was not released soon.",
+   "Eventually, Automobile Association officers {{48}} and began to work on the two front doors. {{49}} was having any success. Anxiety levels {{50}}. The officers then worked together on the driver’s door, pushing it open, {{51}} then released the other doors.",
+   "I lift Max {{52}} the car. It was only when the officers poured bottles of water over the two of us to cool him down that he began to {{53}}.",
+   "I thanked the young man for his kindness but he refused {{54}} to tell his name. I hoped he knew how much his kindness and {{55}} meant to me that day."
+  ],
+  "questions": [
+   {
+    "n": 36,
+    "options": {
+     "A": "When",
+     "B": "After",
+     "C": "Since",
+     "D": "Because"
+    },
+    "a": "B",
+    "why": "主句是 I shut the rear door。buckling him into his car seat 交代关门以前的动作，先给孩子系上安全带，再关后门。After 接动名词正好表达这个先后次序。"
+   },
+   {
+    "n": 37,
+    "options": {
+     "A": "keys",
+     "B": "gifts",
+     "C": "materials",
+     "D": "bags"
+    },
+    "a": "A",
+    "why": "I went round … to collect … 写走到驾驶座车门的目的。紧接着发现门锁住，上文又讲到儿童座椅和汽车，急需取的东西是车钥匙 keys。"
+   },
+   {
+    "n": 38,
+    "options": {
+     "A": "Gradually",
+     "B": "Consequently",
+     "C": "Immediately",
+     "D": "Probably"
+    },
+    "a": "C",
+    "why": "主干是 I realized …，句首空处修饰「意识到」这个动作。发现驾驶座的门上锁后，作者马上明白中央门锁让其他门也打不开，选 Immediately。"
+   },
+   {
+    "n": 39,
+    "options": {
+     "A": "hold onto",
+     "B": "get into",
+     "C": "peek into",
+     "D": "turn on"
+    },
+    "a": "B",
+    "why": "there was no way 后的 I could … the car 说明做不到什么。作者在车外、孩子在车内，问题是无法进入，get into the car 表示「进入车内」。"
+   },
+   {
+    "n": 40,
+    "options": {
+     "A": "but",
+     "B": "for",
+     "C": "so",
+     "D": "or"
+    },
+    "a": "C",
+    "why": "前一分句 my mobile phone was locked in the car 是原因，后一分句 I couldn’t call for help 是由此造成的结果。用 so 连接，即「所以我没法打电话求助」。"
+   },
+   {
+    "n": 41,
+    "options": {
+     "A": "asked",
+     "B": "demanded",
+     "C": "decided",
+     "D": "offered"
+    },
+    "a": "D",
+    "why": "主语 he 指年轻人，与 came over 并列的谓语后接 to try …。他看出作者焦急而主动走来帮忙，offer to do 表示主动提出做某事。"
+   },
+   {
+    "n": 42,
+    "options": {
+     "A": "tireless",
+     "B": "painful",
+     "C": "rude",
+     "D": "violent"
+    },
+    "a": "A",
+    "why": "主语是 He，was 后需要形容词作表语，in his attempts 指尝试开门的过程。but failed 表示尽管他一再努力仍失败，tireless 表示「不知疲倦的」。"
+   },
+   {
+    "n": 43,
+    "options": {
+     "A": "For",
+     "B": "To",
+     "C": "Despite",
+     "D": "On"
+    },
+    "a": "C",
+    "why": "主句是 I forced myself to talk …，开头空后是名词短语 my growing anxiety。内心越发焦虑，却要稳住自己，介词 Despite 可直接接名词表示让步。"
+   },
+   {
+    "n": 44,
+    "options": {
+     "A": "formally",
+     "B": "calmly",
+     "C": "desperately",
+     "D": "nervously"
+    },
+    "a": "B",
+    "why": "主语 I 强迫自己同 Max 讲话，空格修饰 talk，要用描写讲话方式的副词。为了使孩子安心，作者努力让语气平静下来，故选 calmly。"
+   },
+   {
+    "n": 45,
+    "options": {
+     "A": "playing",
+     "B": "dealing",
+     "C": "fighting",
+     "D": "helping"
+    },
+    "a": "A",
+    "why": "主干是 He was so good，空后 with his toys 补充孩子当时做什么。孩子是动作执行者，用现在分词 playing，play with toys 即「玩玩具」。"
+   },
+   {
+    "n": 46,
+    "options": {
+     "A": "thinking",
+     "B": "trusting",
+     "C": "angry",
+     "D": "flexible"
+    },
+    "a": "B",
+    "why": "主句 he was calm and …，and 把两个表语并列起来。尽管孩子开始难受，他仍安静地信赖大人，选形容词 trusting。"
+   },
+   {
+    "n": 47,
+    "options": {
+     "A": "scold",
+     "B": "answer",
+     "C": "observe",
+     "D": "rescue"
+    },
+    "a": "D",
+    "why": "that 从句中 someone was coming，to … him 表示来此的目的。孩子困在车里且情况危险，来人要把他救出来，用 rescue。"
+   },
+   {
+    "n": 48,
+    "options": {
+     "A": "broke in",
+     "B": "moved in",
+     "C": "stood up",
+     "D": "turned up"
+    },
+    "a": "D",
+    "why": "主语是 Automobile Association officers，后面有并列谓语 began to work。维修人员先抵达现场，才开始开门，turned up 在此表示「出现、到场」。"
+   },
+   {
+    "n": 49,
+    "options": {
+     "A": "Neither",
+     "B": "It",
+     "C": "Either",
+     "D": "Both"
+    },
+    "a": "A",
+    "why": "空处是 was having any success 的主语。前面说他们分别处理两扇前门，后面又转为合力开一扇，可知此前两边都没成功。Neither 可指「两者都没有」并接单数谓语。"
+   },
+   {
+    "n": 50,
+    "options": {
+     "A": "improved",
+     "B": "dropped",
+     "C": "rose",
+     "D": "declined"
+    },
+    "a": "C",
+    "why": "主语 Anxiety levels，缺表示变化的过去式谓语。车门开不了，而孩子在高温下等着，焦虑程度必然上升。rose 是不及物动词 rise 的过去式。"
+   },
+   {
+    "n": 51,
+    "options": {
+     "A": "when",
+     "B": "which",
+     "C": "when",
+     "D": "who"
+    },
+    "a": "B",
+    "why": "主句是 The officers … worked together，pushing it open 补写动作。若按「推开驾驶座车门这件事随即解开了其他门锁」来读，非限制性定语从句用 which 作 released 的主语，呼应前文 central locking。也有参考解析按救援人员随后打开其他门取 D；这里按与推门动作紧接的读法作答。"
+   },
+   {
+    "n": 52,
+    "options": {
+     "A": "except for",
+     "B": "regardless of",
+     "C": "back from",
+     "D": "thanks to"
+    },
+    "a": null,
+    "why": "主语是 I，谓语 lift，宾语 Max，空处需交代从哪里把孩子抱出。按上下文可写 lift Max from the car 或 lift Max out of the car。汇编的四项和上一年同题号完全相同，缺少能清楚表达「从车内抱出来」的原项，所填为语境补写。",
+    "answerText": "from"
+   },
+   {
+    "n": 53,
+    "options": {
+     "A": "cry",
+     "B": "run",
+     "C": "doubt",
+     "D": "shake"
+    },
+    "a": "A",
+    "why": "强调句还原为 he began to … only when …，孩子在什么时刻才开始出现反应是重点。他此前一直保持冷静，获救、被浇水降温后才哭出来，故用 cry。"
+   },
+   {
+    "n": 54,
+    "options": {
+     "A": "thus",
+     "B": "yet",
+     "C": "even",
+     "D": "still"
+    },
+    "a": "C",
+    "why": "主句主语 he 指年轻人，refused 后接 to tell …。他帮了忙，却连自己的名字都不肯说，副词 even 把「报个姓名」这个很小的要求也包括在拒绝之内。"
+   },
+   {
+    "n": 55,
+    "options": {
+     "A": "support",
+     "B": "problem",
+     "C": "promise",
+     "D": "ability"
+    },
+    "a": "A",
+    "why": "how much 从句的主语是 his kindness and …，谓语是 meant。年轻人一直设法开门，还用自己的手机求援，这些都是对作者的支持，名词 support 与 kindness 并列。"
+   }
+  ]
+ },
+ {
+  "id": "short",
+  "title": "简答题",
+  "topic": "音乐与治疗",
+  "paragraphs": [
+   "Imagine going to your doctor with a complaint of frequent headaches. Your doctor takes a prescription and writes a word on it. The word is not “aspirin”. It's “Mozart”.",
+   "The idea is not so farfetched. In China, instead of pills, doctors often recommend musical albums with names like Insomnia or Heart, Liver and Lungs, and Chinese people take these musical pieces as prescriptions. In fact, in China music is prescribed as often as herbal medicine to help people with common, everyday problems or to strengthen organs like the liver or the kidneys. Other countries use music for healing as well. In Jagan, Mendelssohn’s “Spring Song” is often used to treat headaches. And hospital in India use different kinds of music to treat mental illness.",
+   "Using music as therapy is not new. It dates back to the beginning of civilization, when people got together to play music ob primitive drums and rattles. Music plays a part in every ritual and important life event, from weddings and funerals to crop planting and harvesting to marching people into battle. There is even evidence that music was our first language. Scientists found that 2/3 of the tiny hairs insides human ears respond only to the higher frequency of music, which shows that people probably sang before that talked.",
+   "Many kinds of music can stir the imagination and produce strong feelings. For some people, romantic composers such as Chopin and Tchaikovsky enhance feelings of love and compassion. Religious and spiritual music can help some people feel peace or lessen their pain. But one musician seems to have a unique ability to heal the human body—Maozart. Scientists have found Mozart's music to be remarkable in its ability to calm its listeners. It can also increase their perception, and help them express themselves more clearly."
+  ],
+  "questions": [
+   {
+    "n": 56,
+    "stem": "In China, doctors often give patients music and __________ to help people deal with their problems.",
+    "answerText": "herbal medicine",
+    "quote": "music is prescribed as often as herbal medicine",
+    "why": "and 连接两种帮助病人的方式。原文把音乐与草药相比较，故补名词短语。"
+   },
+   {
+    "n": 57,
+    "stem": "What is the probable profession of Mendelssohn, Chopin, and Tchaikovsky?",
+    "answerText": "Composers.",
+    "quote": "romantic composers such as Chopin and Tchaikovsky",
+    "why": "文中称肖邦和柴可夫斯基为作曲家，也把《春之歌》归于门德尔松。题目问三人的共同职业。"
+   },
+   {
+    "n": 58,
+    "stem": "Many kinds of music can produce ____________________",
+    "answerText": "strong feelings",
+    "quote": "Many kinds of music can stir the imagination and produce strong feelings",
+    "why": "原句有两个并列谓语 stir 和 produce。题干已经给出 produce，只补它的宾语。"
+   },
+   {
+    "n": 59,
+    "stem": "Why is Mozart’s music especially effective to heal the human body?",
+    "answerText": "It calms listeners and improves perception and self-expression.",
+    "quote": "Scientists have found Mozart's music to be remarkable in its ability to calm its listeners. It can also increase their perception, and help them express themselves more clearly.",
+    "why": "末段连用 calm、increase 和 help 表达三个效果。用简短的动词和名词归纳即可。"
+   },
+   {
+    "n": 60,
+    "stem": "The main idea of this passage is to discuss ____________________",
+    "answerText": "the use of music as therapy",
+    "quote": "Using music as therapy is not new",
+    "why": "前文举各国用音乐治病的例子，后文介绍音乐的历史和莫扎特作品的作用。共同主题是音乐的治疗用途。"
+   }
+  ]
+ },
+ {
+  "id": "c2e",
+  "title": "汉译英",
+  "topic": "从句、介词与比较",
+  "paragraphs": [],
+  "questions": [
+   {
+    "n": 61,
+    "stem": "Only when I started working in an international trade, did I realize ________________.（掌握一门外语有多么重要）",
+    "answerText": "Only when I started working in international trade did I realize how important it was to master a foreign language.",
+    "fill": "how important it was to master a foreign language",
+    "why": "主句的动词是 realize，后接宾语从句。从句按 how important 加主语和谓语排列，it 是形式主语，不把 was 提到 it 之前。完整参考句将 international trade 按不可数用法处理。",
+    "mapping": [
+     [
+      "有多么重要",
+      "how important",
+      "how 修饰形容词"
+     ],
+     [
+      "掌握一门外语",
+      "to master a foreign language",
+      "不定式是真正的主语"
+     ],
+     [
+      "是",
+      "it was",
+      "用陈述语序并与 realized 的过去视角呼应"
+     ]
+    ]
+   },
+   {
+    "n": 62,
+    "stem": "________________（就利润而言）, this corporation ranks the first in 2012.",
+    "answerText": "In terms of profits, this corporation ranked first in 2012.",
+    "fill": "In terms of profits",
+    "why": "逗号后有完整主句，前面只限定排名的衡量标准。用介词短语 in terms of，of 后接利润。in 2012 指过去的年份，完整参考句用 ranked first。",
+    "mapping": [
+     [
+      "就……而言",
+      "In terms of",
+      "句首介词短语"
+     ],
+     [
+      "利润",
+      "profits",
+      "of 的宾语"
+     ]
+    ]
+   },
+   {
+    "n": 63,
+    "stem": "The activist say nobody can ________________（剥夺孩子们受教育的权利）.",
+    "answerText": "The activist says nobody can deprive children of their right to education.",
+    "fill": "deprive children of their right to education",
+    "why": "can 后用动词原形。deprive 的搭配是 deprive somebody of something，先写被剥夺者，再写权利。原题主句的 The activist 是单数，参考句中对应 says。",
+    "mapping": [
+     [
+      "剥夺",
+      "deprive",
+      "情态动词后的原形"
+     ],
+     [
+      "孩子们",
+      "children",
+      "动词宾语"
+     ],
+     [
+      "受教育的权利",
+      "of their right to education",
+      "of 引出被剥夺的权利"
+     ]
+    ]
+   },
+   {
+    "n": 64,
+    "stem": "The fact that he changed the data ________________（使教授很生气）.",
+    "answerText": "The fact that he changed the data made the professor very angry.",
+    "fill": "made the professor very angry",
+    "why": "主语是整个 The fact that he changed the data，从句解释 fact 的内容。要补主句谓语，用 make 加宾语和形容词补足语。",
+    "mapping": [
+     [
+      "使",
+      "made",
+      "过去时主句谓语"
+     ],
+     [
+      "教授",
+      "the professor",
+      "宾语"
+     ],
+     [
+      "很生气",
+      "very angry",
+      "说明宾语的状态"
+     ]
+    ]
+   },
+   {
+    "n": 65,
+    "stem": "Mary was born and brought up in America, but she speaks Chinese very fluently ________________（好像她是个土生土长的中国人似的）.",
+    "answerText": "Mary was born and brought up in America, but she speaks Chinese very fluently as if she were a native Chinese speaker.",
+    "fill": "as if she were a native Chinese speaker",
+    "why": "主句说她中文说得非常流利，as if 引出非事实的比较。用虚拟语气 were，native Chinese speaker 指以汉语为母语的人。",
+    "mapping": [
+     [
+      "好像",
+      "as if",
+      "比较状语从句"
+     ],
+     [
+      "她是",
+      "she were",
+      "与实际背景有距离的假设"
+     ],
+     [
+      "土生土长的中国人",
+      "a native Chinese speaker",
+      "结合前文突出母语般的中文；也可说 a native of China"
+     ]
+    ]
+   }
+  ],
+  "directions": "把括号内的中文译成英语，补全句子。"
+ },
+ {
+  "id": "e2c",
+  "title": "英译汉",
+  "topic": "森林减少的影响",
+  "paragraphs": [
+   "66) There is nothing new about people cutting down trees. In ancient times, Greece, Italy and England were covered with forests. But now almost nothing were left.",
+   "Today, however, trees are being cut down far more rapidly. Each year, about 42 million acers of forest are cut down. While there are important reasons for cutting down trees, there are also dangerous consequences for life on earth.",
+   "A major cause of present destruction is the worldwide demand for wood. 67) In industrialized countries, people are using more and more wood for paper, furniture and houses. There is not enough wood in these countries to satify the demand, Wood companies, therefore, they begun taking wood from the forest of Asia, Africa, and even Siberia.",
+   "Wood is also in great demand as firewood in developing countries. 68) In many area, people depend on wood to cook their food. As the population grows, the need for wood grows, too. But when too many trees are cut at once, forests are destroyed. A future source of wood is destroyed as well. When some trees in a forest are left standing, the forest can grow back. But only if it is not cut again for at least 100 years. In reality, it usually has no chance to grow back. Small farmers who are desperate for land move in. They cut down the rest of the trees and burn them. In this way, many million of acres of forests are destroyed every year.",
+   "69) The destruction of forests affects first the people who used to lived there. However, It also has other effects far way. For example, on the mountainsides, trees help to absorb heavy rains. When the trees are cut down, the rain pours all at once into the rivers and there are terrible floods.",
+   "70) But finally, the loss of forests may have an effect on the climate of our planet. Together with increasing pollution, it could cause temperature to raise, and the climate will change around the world. No one would know exactly what effects the world would have on our life. For many people the effects would probably be destructive."
+  ],
+  "questions": [
+   {
+    "n": 66,
+    "stem": "There is nothing new about people cutting down trees.",
+    "answerText": "人们砍伐树木这件事并不新鲜。",
+    "why": "英语先说 There is nothing new，再用 about 指明谈论的事情。中文先说砍树这件事，再评价它。",
+    "mapping": [
+     [
+      "people cutting down trees",
+      "人们砍伐树木",
+      "about 后说明的事情"
+     ],
+     [
+      "There is nothing new about …",
+      "……这件事并不新鲜",
+      "把存在句译成评价"
+     ]
+    ]
+   },
+   {
+    "n": 67,
+    "stem": "In industrialized countries, people are using more and more wood for paper, furniture and houses.",
+    "answerText": "在工业化国家，人们使用的木材越来越多，用来造纸、制作家具和建造房屋。",
+    "why": "地点和主谓先译。for 引出三种用途，中文分别补“造、制作、建造”，使并列的宾语都能自然接上。",
+    "mapping": [
+     [
+      "In industrialized countries",
+      "在工业化国家",
+      "地点"
+     ],
+     [
+      "people are using more and more wood",
+      "人们使用的木材越来越多",
+      "进行中的趋势"
+     ],
+     [
+      "for paper, furniture and houses",
+      "用于造纸、制作家具和建造房屋",
+      "用途"
+     ]
+    ]
+   },
+   {
+    "n": 68,
+    "stem": "In many area, people depend on wood to cook their food.",
+    "answerText": "在许多地区，人们靠木柴做饭。",
+    "why": "depend on 表示依靠什么；to cook their food 说明用途。原句 many area 的可数名词按通常用法应为 areas，翻译仍取复数意义。",
+    "mapping": [
+     [
+      "In many area",
+      "在许多地区",
+      "地点状语"
+     ],
+     [
+      "people depend on wood",
+      "人们靠木柴",
+      "主语、谓语和依靠对象"
+     ],
+     [
+      "to cook their food",
+      "做饭",
+      "用途"
+     ]
+    ]
+   },
+   {
+    "n": 69,
+    "stem": "The destruction of forests affects first the people who used to lived there.",
+    "answerText": "森林遭到破坏，首先受影响的是原先住在那里的人。",
+    "why": "主干是 The destruction of forests affects … the people。who 从句限定是哪群人。原文 used to lived 中，used to 后按语法应接 live。",
+    "mapping": [
+     [
+      "The destruction of forests",
+      "森林遭到破坏",
+      "名词结构可译成小句"
+     ],
+     [
+      "affects first the people",
+      "首先受影响的是这些人",
+      "中文调整施受顺序"
+     ],
+     [
+      "who used to lived there",
+      "原先住在那里的人",
+      "定语从句"
+     ]
+    ]
+   },
+   {
+    "n": 70,
+    "stem": "But finally, the loss of forests may have an effect on the climate of our planet.",
+    "answerText": "但从长远来看，森林的消失可能会影响地球的气候。",
+    "why": "finally 在逐步展开的后果中有“最终”之义。主语 the loss of forests 配 have an effect on，中文直接用动词“影响”。",
+    "mapping": [
+     [
+      "But finally",
+      "但最终",
+      "承接前文后果"
+     ],
+     [
+      "the loss of forests",
+      "森林的消失",
+      "主语"
+     ],
+     [
+      "may have an effect on the climate of our planet",
+      "可能会影响地球的气候",
+      "情态和谓宾"
+     ]
+    ]
+   }
+  ],
+  "directions": "结合文章上下文，将第 66—70 题对应的英文译成中文。"
+ },
+ {
+  "id": "writing",
+  "title": "写作",
+  "topic": "我为什么不再开车",
+  "essayTitle": "Why Did I Stop Driving the Car?",
+  "prompt": [
+   "71. Directions: For this part, you are allowed 30 minutes to write a composition Why did I stop Driving the Car? You should write about 120 words following the Chinese outline given below.",
+   "1. 城市里越来越多的人以车代步",
+   "2. 而我决定不再开车，其原因是……",
+   "3. 结论或者建议"
+  ],
+  "plan": [
+   {
+    "title": "交代变化",
+    "body": "开头按题意写城市里开车的人越来越多，接着用第一人称说明自己去年改变了上班方式，形成叙事起点。"
+   },
+   {
+    "title": "算一笔通勤时间账",
+    "body": "把“堵车浪费时间”落到一个有起点和终点的场景里，再比较步行和开车的亲身感受。全文的过去经历和如今习惯可用不同时态区分。"
+   },
+   {
+    "title": "让建议可实行",
+    "body": "结尾针对住得离单位近的人提出小建议，例如选一天走路上班，自己比较两种方式。"
+   }
+  ],
+  "model": [
+   [
+    {
+     "en": "More and more people in my city drive to work, even when their offices are close to home.",
+     "zh": "在我住的城市，越来越多的人开车上班，即使单位离家很近也是如此。",
+     "analysis": "More and more people 是主语，drive 是谓语。even when 引出的从句说明一个出乎意料的情形。"
+    },
+    {
+     "en": "I did the same until a rainy morning last autumn changed my mind.",
+     "zh": "我以前也这么做，直到去年秋天一个下雨的早晨改变了我的想法。",
+     "analysis": "I did the same 指我也开车。until 后面是完整从句，a rainy morning 作主语，changed 作谓语。"
+    }
+   ],
+   [
+    {
+     "en": "I sat in traffic for half an hour and watched a colleague walk past my car with an umbrella.",
+     "zh": "我在车流中堵了半个小时，看着一位同事撑着伞从车旁走过。",
+     "analysis": "I 同时是 sat 和 watched 的主语。watch a colleague walk 是感官动词加宾语和动词原形。"
+    },
+    {
+     "en": "When I finally reached the office, she was already drinking her second cup of tea.",
+     "zh": "等我终于到办公室时，她已经在喝第二杯茶了。",
+     "analysis": "When 引出过去的时间点。主句用 was drinking 表示我到达时她正在做的事，already 让对比更鲜明。"
+    },
+    {
+     "en": "The following week I tried walking the same route and found that it took only twenty minutes.",
+     "zh": "接下来的一周我试着走同一条路，发现只要二十分钟。",
+     "analysis": "tried walking 表示试用这种方法。found 后的 that 从句说明发现的结果，it 指前文说的这段步行路程。"
+    },
+    {
+     "en": "I now arrive feeling more awake, and I no longer spend money on parking.",
+     "zh": "如今我到单位时精神更好，也不用再付停车费了。",
+     "analysis": "feeling more awake 说明 I 到达时的状态。and 连接另一个主句，spend money on 后接花钱的项目。"
+    }
+   ],
+   [
+    {
+     "en": "For anyone who lives close enough to work, my suggestion is to leave the car at home one day a week.",
+     "zh": "对住得离单位足够近的人，我建议每周挑一天把车留在家里。",
+     "analysis": "主干是 my suggestion is to leave ...。who lives close enough to work 修饰 anyone，这里的 work 指工作地点。"
+    },
+    {
+     "en": "You may find that the journey becomes a pleasant part of your day.",
+     "zh": "你或许会发现，上班这段路会成为一天中让人愉快的一部分。",
+     "analysis": "find 后接 that 宾语从句。从句的主语是 the journey，becomes 后用名词短语说明这段路带来的新体验。"
+    }
+   ]
+  ]
+ }
+]

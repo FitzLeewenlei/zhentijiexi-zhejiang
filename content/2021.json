@@ -1,0 +1,1217 @@
+[
+ {
+  "id": "r1",
+  "title": "阅读理解",
+  "paragraphs": [
+   "I was brought up in a house with lots of music. There was one record player with seven of us living in the house. It was a really beautiful way to grow up just listening to so much amusing stuff. I loved it all but I specifically remember seeing a movie about Billie Holiday and being just so fascinated.",
+   "When I was about 15, I bought my first record, The Legend of Billie Holiday. And that was it. It started a love affair. It opened up a whole new world to me of Billie Holiday and then I started to search deeper and discovered where she came from and where she went. Thanks to her, I discovered loads of other artists. That was the starting point. Her voice really blew me away. She was so young when she started, which obviously influenced me because I was just teenager and I started singing in clubs at 16.",
+   "I was probably 17-18 and I was already singing. I had very few records and I was living in a tiny room with a record player and a bed and a little kitchen. I used to listen to these records eagerly. Already singing at the time, I was interested in how to move my voice. I never studied music or vocal coaching-these records were my vocal coaches. I had the best vocal record coaches in the world!",
+   "The singing of Clare Torry impressed me too. I used to sit and copy what she sang every part of it because I loved that she lost herself in it. I never heard anything like it before, so I used to just try and copy it. And it definitely went into my singing. She inspired me to have the confidence to just go for it and lose myself and see what happens. Without that record, I wouldn’t have felt that joy."
+  ],
+  "questions": [
+   {
+    "n": 1,
+    "stem": "What is a really beautiful way to grow up?",
+    "options": {
+     "A": "Going to see movies often.",
+     "B": "Having many music records.",
+     "C": "Living in a large family of seven.",
+     "D": "Listening to lots of amusing music."
+    },
+    "a": "D",
+    "quote": "It was a really beautiful way to grow up just listening to so much amusing stuff.",
+    "why": "作者把成长经历形容为 beautiful，紧接着用 listening to 说出原因：家里总有各种有趣的音乐可听。",
+    "reject": {
+     "A": "电影只在后面作为关于 Billie Holiday 的一段回忆。",
+     "B": "作者反而说自己拥有的唱片很少。",
+     "C": "七口人共用唱机是背景，作者赞美的是从小听音乐。"
+    }
+   },
+   {
+    "n": 2,
+    "stem": "What opened up a new world for me when I was 15 years old?",
+    "options": {
+     "A": "Movie I watched.",
+     "B": "My first job as a singer.",
+     "C": "A record of Billie Holiday.",
+     "D": "The beginning of my love affair."
+    },
+    "a": "C",
+    "quote": "When I was about 15, I bought my first record, The Legend of Billie Holiday.",
+    "why": "题干给出 15 岁。此时作者买下第一张 Billie Holiday 的唱片，随后的 It opened up 指这张唱片使她接触到更多艺人。",
+    "reject": {
+     "A": "电影是前一段的回忆，不是 15 岁买到的东西。",
+     "B": "作者 16 岁才开始到俱乐部唱歌。",
+     "D": "love affair 在这里比喻对音乐的热爱，是听唱片带来的结果。"
+    }
+   },
+   {
+    "n": 3,
+    "stem": "Which can best explain the underlined part “blew me away” in Para 2?",
+    "options": {
+     "A": "Made me jealous",
+     "B": "Sent me off quickly",
+     "C": "Impressed me deeply",
+     "D": "Filled me with great expectation"
+    },
+    "a": "C",
+    "quote": "Her voice really blew me away.",
+    "why": "作者不但喜欢她的声音，还主动追寻她的生平和作品，自己也开始唱歌。这里指她的声音令人震撼、印象极深。",
+    "reject": {
+     "A": "上下文表达喜爱和受启发，没有嫉妒。",
+     "B": "不能把 blew away 按字面理解为把人赶走。",
+     "D": "这里回顾已经受到的震撼，未说对未来有怎样的期待。"
+    }
+   },
+   {
+    "n": 4,
+    "stem": "Who/What are my best voice coaches?",
+    "options": {
+     "A": "The records [had.",
+     "B": "My favorite artists.",
+     "C": "Record players.",
+     "D": "Singers like Billie Holiday."
+    },
+    "a": "A",
+    "quote": "I never studied music or vocal coaching-these records were my vocal coaches.",
+    "why": "作者说自己没接受过正式声乐训练，随后直接把反复听的唱片称为 vocal coaches，A 的排印虽有误，所指仍是这些唱片。",
+    "reject": {
+     "B": "歌手是作者仰慕的人，但她把“老师”明确比作唱片。",
+     "C": "唱机是播放设备，唱片上的演唱才是她模仿的对象。",
+     "D": "Billie 是重要影响之一，作者所说的“教练”还包括其他唱片。"
+    }
+   },
+   {
+    "n": 5,
+    "stem": "Which is the best title for this passage?",
+    "options": {
+     "A": "My youthful hobbies",
+     "B": "A song that I liked best",
+     "C": "Records that influenced my life",
+     "D": "The first record player in my life"
+    },
+    "a": "C",
+    "quote": "I never studied music or vocal coaching-these records were my vocal coaches.",
+    "why": "一张唱片打开了音乐世界，其他唱片帮助她练声，Clare Torry 的演唱又让她更敢投入。几段共同讲改变她的唱片。",
+    "reject": {
+     "A": "本文集中写音乐和唱片，不概括各种业余爱好。",
+     "B": "作者写到多位艺人和多张唱片，没有选一首最爱的歌。",
+     "D": "唱机只提供背景，不是各段共同叙述的对象。"
+    }
+   }
+  ],
+  "topic": "唱片教我唱歌"
+ },
+ {
+  "id": "r2",
+  "title": "阅读理解",
+  "paragraphs": [
+   "Too much stress is bad for your body and soul. Fortunately, even when you can’t change a successful situation, you have some control over the way you deal with it.",
+   "What is stress? Your body is on the alert, telling you something’s wrong and you need to fix it. Stress can cause your endocrine system to produce certain hormones that weaken immune system, damage the heart and blood vessels, and increase chances of colds and illnesses.",
+   "Stress also harms your mind. Stress makes people irritable: they may feel extreme anxiety and lose their ability to concentrate. They may also experience sleeplessness, have an upset stomach and suffer from headaches and tiredness.",
+   "Luckily there are various relaxation techniques to relieve stress.",
+   "Relaxation through meditation has been proven to relieve stress. Sit in a comfortable position where you won’t be disturbed. Close your eyes. Choose a word or phrase to focus on -“it’s ok”, for example. As you concentrate on breathing, repeat the phrase each time you breathe out. If you get distracted by other thoughts, greatly put them out of your mind and return to your phrase. Continue for over 10 minutes. Practice at least once a day.",
+   "Do a time-travel exercise. When you feel stressed, remember something you felt just as tense about a year ago. How important does it seem today? Now try to project a year into the future and look back on your present dilemma. Chances are that your “leap forward” in time will give you a better viewpoint on what you are going through.",
+   "Some other tips to fight tress include: having baths with aromatherapy oils and salts, getting more vitamin C, ginseng, or turning to some herbs. Today, an estimated 1 million cups of chamomile are consumed each day throughout the world, which herbalists recommend as a wonderful remedy for stress."
+  ],
+  "questions": [
+   {
+    "n": 6,
+    "stem": "What harm can stress do to your body?",
+    "options": {
+     "A": "Annoying you easily.",
+     "B": "Making you feel anxious.",
+     "C": "Causing you to suffer from sleeplessness.",
+     "D": "Increase the possibility of catching colds."
+    },
+    "a": "D",
+    "quote": "Stress can cause your endocrine system to produce certain hormones that weaken immune system, damage the heart and blood vessels, and increase chances of colds and illnesses.",
+    "why": "题干特意问对 body 的伤害。介绍身体反应的一段说免疫系统受影响，感冒和生病的概率因此增大。",
+    "reject": {
+     "A": "易怒在下一段的心理反应中出现。",
+     "B": "感到焦虑属于文章随后列出的心理影响。",
+     "C": "失眠确实在文中出现，但被放在 Stress also harms your mind 一段；D 与身体段措辞直接对应。"
+    }
+   },
+   {
+    "n": 7,
+    "stem": "What does the underlined word “meditation” in Para. 5 mean?",
+    "options": {
+     "A": "A religious practice.",
+     "B": "Thinking peacefully.",
+     "C": "Certain medical treatment.",
+     "D": "Having hot baths regularly."
+    },
+    "a": "B",
+    "quote": "As you concentrate on breathing, repeat the phrase each time you breathe out.",
+    "why": "后面示范了闭眼、关注呼吸、重复一句话的过程，可推知 meditation 是让心思沉静、专注的冥想。",
+    "reject": {
+     "A": "文中没有宗教仪式或信仰的限定。",
+     "C": "这一段描述的是自主放松练习，没有提到医疗处理。",
+     "D": "泡浴是末段另列的方法。"
+    }
+   },
+   {
+    "n": 8,
+    "stem": "How should you deal with the other thoughts when you are distracted by them?",
+    "options": {
+     "A": "Depend upon them.",
+     "B": "Look down upon them.",
+     "C": "Pay no attention to them.",
+     "D": "Attach importance to them."
+    },
+    "a": "C",
+    "quote": "If you get distracted by other thoughts, greatly put them out of your mind and return to your phrase.",
+    "why": "put them out of your mind 是把杂念放下，再把注意力带回选定的短语，符合忽略杂念。",
+    "reject": {
+     "A": "这里要求把注意力移开，不是依赖杂念。",
+     "B": "look down upon 含轻视、鄙视之意，原文没有评价这些念头。",
+     "D": "重视并继续关注杂念会妨碍练习。"
+    }
+   },
+   {
+    "n": 9,
+    "stem": "What is the benefit of a time-travel exercise?",
+    "options": {
+     "A": "Helping you to forget.",
+     "B": "Allowing you to look back on your past.",
+     "C": "Making you feel hopeful about the future.",
+     "D": "Enabling you to view your current trouble better."
+    },
+    "a": "D",
+    "quote": "Chances are that your “leap forward” in time will give you a better viewpoint on what you are going through.",
+    "why": "先回想过去的烦恼，再设想一年后回看眼下的困境，练习的收益是换一个角度看当前的问题。",
+    "reject": {
+     "A": "方法要主动回忆，目的也不是遗忘。",
+     "B": "回顾过去是操作中的一步，题目问最后得到什么。",
+     "C": "想象未来的作用是拉开观察距离，文中没有保证对未来充满希望。"
+    }
+   },
+   {
+    "n": 10,
+    "stem": "What is the author’s attitude towards the fight against stress?",
+    "options": {
+     "A": "Optimistic.",
+     "B": "Doubtful.",
+     "C": "Neutral.",
+     "D": "Ironic."
+    },
+    "a": "A",
+    "quote": "Luckily there are various relaxation techniques to relieve stress.",
+    "why": "Fortunately、Luckily 等用词和随后的具体办法说明作者相信人可以主动缓解压力，态度偏乐观。",
+    "reject": {
+     "B": "作者肯定有可用的办法，没有流露怀疑。",
+     "C": "连续使用带肯定色彩的词，态度并非中立。",
+     "D": "这些建议是认真提出的，没有反讽。"
+    }
+   }
+  ],
+  "topic": "如何缓解压力"
+ },
+ {
+  "id": "r3",
+  "title": "阅读理解",
+  "paragraphs": [
+   "Birds may not be so bird-brained after all. A study of Japanese tits has shown they can “speak in phrases”, an ability previously thought to be unique to humans.",
+   "Displaying talents that may force us to change our traditional concepts of human superiority, Japanese tits could produce a “scan the surroundings for danger” call and add a “come here” sound onto the end and, in effect reading the phrases “come here and scan for danger”.",
+   "Dr. David Wheatcroft, one of the co-authors of the study, said this was the first known example of untrained wild animals using “compositional syntax”, when two calls with independent meaning are combined to create something with a new meaning.",
+   "The study published yesterday in the journal Nature Communications raises further questions about just how superior human language abilities really are.",
+   "Homo sapiens has long been regarded as the only species capable of language, with it’s potential of convey endless variations of meaning, such as fixed alarm calls or a particular learned song.",
+   "However, Dr. Wheatcroft said that scientists were now finding more and more examples of how other animals shared what were once considered unique human language abilities.",
+   "“We used to think that ‘referential communication’ -where words mean certain things- was unique to humans. There in the 1980s we found monkeys have different kinds of alarm calls for different predators.",
+   "“Now it’s been shown in a wide range of species including chickens” -which use different sounds to distinguish between air and ground predators, -and in Japanese tits, which have different calls for “crow” and “snake”. Parrots and dolphins had all been trained to respond to combined phrases, he said, but the wild Japanese tits were the first to have been shown to “use these building blocks of language on their own.”"
+  ],
+  "questions": [
+   {
+    "n": 11,
+    "stem": "Which is the best title of the passage?",
+    "options": {
+     "A": "Birds can create phrase.",
+     "B": "Speaking is unique to humans.",
+     "C": "Animals can be trained to use phrase.",
+     "D": "Scanning for danger is limited to birds."
+    },
+    "a": "A",
+    "quote": "A study of Japanese tits has shown they can “speak in phrases”, an ability previously thought to be unique to humans.",
+    "why": "首段宣布山雀能把叫声组合为有意义的“短语”，后文解释含义怎样组合并和其他动物比较。A 覆盖这一研究发现。",
+    "reject": {
+     "B": "文章在挑战人类独有该能力的旧观点。",
+     "C": "此次发现的重要性是野生山雀无需训练。",
+     "D": "文章介绍组合叫声的能力，没有说只有鸟会观察危险。"
+    }
+   },
+   {
+    "n": 12,
+    "stem": "Which species was first known to produce phrases untrained according to Dr. Wheatcroft?",
+    "options": {
+     "A": "Parrots",
+     "B": "Dolphins",
+     "C": "Monkey",
+     "D": "Tits"
+    },
+    "a": "D",
+    "quote": "Parrots and dolphins had all been trained to respond to combined phrases, he said, but the wild Japanese tits were the first to have been shown to “use these building blocks of language on their own.”",
+    "why": "题干的关键词是 untrained。研究指出，野生日本山雀率先被证实可以自行使用这些组合成分。",
+    "reject": {
+     "A": "鹦鹉是经过训练才会回应组合短语的例子。",
+     "B": "海豚也被归在经过训练的一组。",
+     "C": "猴子的例子指不同的警报声，没有证明它们自行组合短语。"
+    }
+   },
+   {
+    "n": 13,
+    "stem": "Which is closest in meaning to the underlined word “predators” in Para. 7?",
+    "options": {
+     "A": "Followers",
+     "B": "Attackers",
+     "C": "Victims",
+     "D": "Survivors"
+    },
+    "a": "B",
+    "quote": "“Now it’s been shown in a wide range of species including chickens” -which use different sounds to distinguish between air and ground predators, -and in Japanese tits, which have different calls for “crow” and “snake”.",
+    "why": "鸡要区分来自空中或地面的威胁，山雀也会区分乌鸦与蛇。这里的 predators 指捕食、袭击它们的动物。",
+    "reject": {
+     "A": "follower 仅指跟随者，不体现觅食或威胁。",
+     "C": "victim 是被攻击的一方，角色相反。",
+     "D": "survivor 强调幸存，不能解释动物为何发出警报。"
+    }
+   },
+   {
+    "n": 14,
+    "stem": "Which of the following is true of Homo species?",
+    "options": {
+     "A": "It cannot learn a particular song.",
+     "B": "It can produce certain alarm calls.",
+     "C": "It cannot convey variations of meaning.",
+     "D": "It is the only species to master a language."
+    },
+    "a": "B",
+    "quote": "Homo sapiens（智人） has long been regarded as the only species capable of language, with it’s potential of convey endless variations of meaning, such as fixed alarm calls or a particular learned song.",
+    "why": "原文提到智人能够通过语言传递含义，举例时列有固定的警报信号。B 是四项中得到这段文字支持的一项。",
+    "reject": {
+     "A": "该段还列举了学会特定歌曲，没有说人学不会。",
+     "C": "文中肯定了语言表达多种含义的潜力，C 否定这一点。",
+     "D": "“只有智人”是过去长期持有的看法，研究随后举出了动物具有部分相关能力的反例。"
+    }
+   },
+   {
+    "n": 15,
+    "stem": "In what aspect are monkeys, chickens and the Japanese tits similar?",
+    "options": {
+     "A": "They can produce a “scan for danger” call.",
+     "B": "They are trained to respond to combined phrases.",
+     "C": "They can make different alarm calls for different predators.",
+     "D": "They are able to use the building blocks of language on their own."
+    },
+    "a": "C",
+    "quote": "There in the 1980s we found monkeys have different kinds of alarm calls for different predators.",
+    "why": "猴子按捕食者发出不同警报，下一段举鸡区分空中和地面天敌、山雀区分乌鸦和蛇。三者共同点是警报能区分威胁的来源。",
+    "reject": {
+     "A": "“巡视周围有无危险”是前文给山雀的叫声举例。",
+     "B": "受训回应组合短语的例子是鹦鹉和海豚。",
+     "D": "自行组合语言成分是本次研究中山雀的特殊表现。"
+    }
+   }
+  ],
+  "topic": "山雀叫声中的短语"
+ },
+ {
+  "id": "r4",
+  "title": "阅读理解",
+  "paragraphs": [
+   "We may not be wearing them very much at the moment, but the story behind our most glamorous pair of high heels is likely much longer than any of us really realize.",
+   "Here is the tale of how a very male shoe came to become an iconic symbol of powerful femininity.",
+   "Originally dating back to 15\" century Persia, the very first high heels were made of highly practical purpose. An early pioneer of the cowboy boot style, a strong shoe with in-built heeled sole, allowed horsemen to more easily secure their feet in stirrups, creating a much more comfortable ride.",
+   "Owing horses meant wealth, and so owning a pair of proper riding boots was a real symbol of power and influence. As soldiers began to travel on Persian King’s orders to forge a relationship with other influential foreign leaders, word of heeled boots spread across Europe, and they became the desirable look for both sport and leisure.",
+   "By the mid 18\" century, the male interest in heels had wamed, mostly because of their increasing feminization. Though women such as Queen Elizabeth I had first adopted heels in order to imitate some of the authority of male leaders, women’s shoes had become significantly more decorative thanks to the invention of the sewing machine, which allowed for much greater variety in the joining of sole and upper.",
+   "The 18\" century is also when high heels first begin to have “sexy meaning”. In early French postcards from this era, women often wore little except for an elegant pair of heels, promoting the feminine charm that would lead smoothly into the glamour girls of the Second World War."
+  ],
+  "questions": [
+   {
+    "n": 16,
+    "stem": "Which is true of high heels?",
+    "options": {
+     "A": "They used to be a male symbol.",
+     "B": "They have become less feminine.",
+     "C": "They are worn for practical purpose.",
+     "D": "They tended to represent neither gender."
+    },
+    "a": "A",
+    "quote": "Here is the tale of how a very male shoe came to become an iconic symbol of powerful femininity.",
+    "why": "文章追溯这种鞋由男性骑马穿着到成为女性气质象征的转变，A 的 used to 准确限定为过去。",
+    "reject": {
+     "B": "文中描述它逐渐女性化，方向相反。",
+     "C": "实用是最初的设计目的，C 用现在时把这一点泛化。",
+     "D": "文中明确叙述它在不同时期所带有的性别象征。"
+    }
+   },
+   {
+    "n": 17,
+    "stem": "When were high heels is invented?",
+    "options": {
+     "A": "In the 16\" century.",
+     "B": "In the 17\" century.",
+     "C": "In the 18\" century.",
+     "D": "in the 15\" century."
+    },
+    "a": "D",
+    "quote": "Originally dating back to 15\" century Persia, the very first high heels were made of highly practical purpose.",
+    "why": "dating back to 给出最早高跟鞋的时间和地点，即 15 世纪的波斯，所以选 D。",
+    "reject": {
+     "A": "16 世纪晚于文中给出的起点。",
+     "B": "没有把最早出现的时间放在 17 世纪。",
+     "C": "18 世纪说的是男性兴趣减退和女性化的发展。"
+    }
+   },
+   {
+    "n": 18,
+    "stem": "Which is closest in meaning to the underlined word “forge” in para 4?",
+    "options": {
+     "A": "affect",
+     "B": "change",
+     "C": "establish",
+     "D": "destroy"
+    },
+    "a": "C",
+    "quote": "As soldiers began to travel on Persian King’s orders to forge a relationship with other influential foreign leaders, word of heeled boots spread across Europe, and they became the desirable look for both sport and leisure.",
+    "why": "士兵受命前去与其他领导人发展往来，forge 与 a relationship 连用表示建立关系。",
+    "reject": {
+     "A": "affect 是影响已有事物，没有表达建立联系。",
+     "B": "change 意为改变，句中没有已存在的关系供他们改变。",
+     "D": "destroy 是破坏，与外交往来的目的相反。"
+    }
+   },
+   {
+    "n": 19,
+    "stem": "Which can best describe men’s interest in high heels in the mid 18\" century?",
+    "options": {
+     "A": "Became obvious",
+     "B": "Disappeared",
+     "C": "Remained steady",
+     "D": "Decreased"
+    },
+    "a": "D",
+    "quote": "By the mid 18\" century, the male interest in heels had wamed, mostly because of their increasing feminization.",
+    "why": "越来越鲜明的女性化解释了男性兴趣的减弱。由前后文可知这里意思是下降，对应 decreased。",
+    "reject": {
+     "A": "变得明显仅指更容易看出来，未说明兴趣下降。",
+     "B": "减弱不等于完全消失，disappeared 程度过重。",
+     "C": "remained steady 与趋势发生变化不符。"
+    }
+   },
+   {
+    "n": 20,
+    "stem": "What is the main idea of the passage?",
+    "options": {
+     "A": "The design of high heels.",
+     "B": "The history of high heels.",
+     "C": "The meaning of high heels.",
+     "D": "The important of high heels."
+    },
+    "a": "B",
+    "quote": "Here is the tale of how a very male shoe came to become an iconic symbol of powerful femininity.",
+    "why": "从最早的波斯骑靴写起，顺着时间叙述传入欧洲、逐渐女性化及形象变化，文章的组织线索是高跟鞋的历史。",
+    "reject": {
+     "A": "鞋跟和鞋底的设计只在起源部分用来解释骑马用途。",
+     "C": "象征意义在演变，但只讲意义覆盖不了起源与传播。",
+     "D": "作者没有论证这种鞋为何重要。"
+    }
+   }
+  ],
+  "topic": "高跟鞋的历史"
+ },
+ {
+  "id": "gap",
+  "title": "七选五",
+  "topic": "网购时怎样省钱",
+  "paragraphs": [
+   "Nowadays, online sales have boomed. Nearly every famous brand has opened up an online store, attracting customers by offering unique products right to their doorstep.",
+   "This article highlights four tips to help you save money.",
+   "{{21}} The very first thing that you should be doing is to make sure that you plan to buy things on the right day and time. Online shopping is a whole lot different from shopping at stores as the possibilities are endless. You should be on the lookout for holiday sales like the Christmas season or Black Friday as the prices significantly drop during these days owing to heavy sales.",
+   "{{22}} The next most important thing you should do is to look out for cheaper products. Most ecommerce platforms want as many customers as possible and try to retain them in any way they can. You can browse over to https://buykers.com/uk/coupons/feelunique and make use of their ongoing discount on every product in their catalogue.",
+   "{{23}} If you want to make sure that you are not spending more money than you have to, you are going to need to do some research. Before you buy a product, you should compare its price on different websites and find out where you get the best value for your money. {{24}}",
+   "Don’t purchase more than you have to. Where online shopping has its benefits, it also makes users purchase more things than they have to. We are constantly surrounded by ads on social media tempting us to buy products that we don't even need. {{25}} Therefore, before you make a purchase, you should think long and hard about it."
+  ],
+  "options": {
+   "A": "Shop on the right day.",
+   "B": "Leave items in your cart.",
+   "C": "Compare different websites.",
+   "D": "Bargain with customer services.",
+   "E": "Look for discounts and coupons.",
+   "F": "Remember not to make any rash decision.",
+   "G": "You could end up saving a lot of money this way."
+  },
+  "questions": [
+   {
+    "n": 21,
+    "a": "A",
+    "quote": "plan to buy things on the right day and time",
+    "why": "圣诞季和黑色星期五都是选择时间的例子，作者要读者先计划何时下单。A 的 right day 能概括这个段落的全部例子。",
+    "reject": {
+     "B": "B 要求把商品留在购物车里；文章确实建议克制冲动，却没有拿保留购物车作为具体方法。",
+     "C": "C 提出不同网站间比价，正是第 23 空紧接着展开的操作。",
+     "D": "D 要求与客服议价，文中的折扣和比价均不依赖联系人工客服。",
+     "E": "E 针对折扣与优惠券，能够引出第 22 空后的折扣网站。",
+     "F": "F 劝人避免仓促决定，与第 25 空的社交媒体广告诱惑相接。",
+     "G": "G 中 this way 需要能回指刚介绍完的做法，第 24 空前正好讲完了怎样比价。"
+    }
+   },
+   {
+    "n": 22,
+    "a": "E",
+    "quote": "make use of their ongoing discount on every product in their catalogue.",
+    "why": "先说要找更便宜的商品，再用优惠券网站和折扣举例。E 把这两种获得优惠的途径一并点明。",
+    "reject": {
+     "A": "A 概括下单日的选择，圣诞节与黑色星期五是第 21 空的例子。",
+     "B": "B 要求把商品留在购物车里；文章确实建议克制冲动，却没有拿保留购物车作为具体方法。",
+     "C": "C 提出不同网站间比价，正是第 23 空紧接着展开的操作。",
+     "D": "D 要求与客服议价，文中的折扣和比价均不依赖联系人工客服。",
+     "F": "F 劝人避免仓促决定，与第 25 空的社交媒体广告诱惑相接。",
+     "G": "G 中 this way 需要能回指刚介绍完的做法，第 24 空前正好讲完了怎样比价。"
+    }
+   },
+   {
+    "n": 23,
+    "a": "C",
+    "quote": "you should compare its price on different websites",
+    "why": "空在段首，紧跟的操作是在下单前对照不同网站的报价。C 里面的 compare 和 different websites 与这条建议逐一对应。",
+    "reject": {
+     "A": "A 概括下单日的选择，圣诞节与黑色星期五是第 21 空的例子。",
+     "B": "B 要求把商品留在购物车里；文章确实建议克制冲动，却没有拿保留购物车作为具体方法。",
+     "D": "D 要求与客服议价，文中的折扣和比价均不依赖联系人工客服。",
+     "E": "E 针对折扣与优惠券，能够引出第 22 空后的折扣网站。",
+     "F": "F 劝人避免仓促决定，与第 25 空的社交媒体广告诱惑相接。",
+     "G": "G 中 this way 需要能回指刚介绍完的做法，第 24 空前正好讲完了怎样比价。"
+    }
+   },
+   {
+    "n": 24,
+    "a": "G",
+    "quote": "find out where you get the best value for your money.",
+    "why": "这里已经介绍了同一商品在不同网站比价这一步。G 的 this way 指回比价，再说其结果是省钱，刚好为这条建议收尾。",
+    "reject": {
+     "A": "A 概括下单日的选择，圣诞节与黑色星期五是第 21 空的例子。",
+     "B": "B 要求把商品留在购物车里；文章确实建议克制冲动，却没有拿保留购物车作为具体方法。",
+     "C": "C 提出不同网站间比价，正是第 23 空紧接着展开的操作。",
+     "D": "D 要求与客服议价，文中的折扣和比价均不依赖联系人工客服。",
+     "E": "E 针对折扣与优惠券，能够引出第 22 空后的折扣网站。",
+     "F": "F 劝人避免仓促决定，与第 25 空的社交媒体广告诱惑相接。"
+    }
+   },
+   {
+    "n": 25,
+    "a": "F",
+    "quote": "before you make a purchase, you should think long and hard about it.",
+    "why": "前文写广告诱使人购买并不需要的东西，后句用 Therefore 推出付款前应仔细考虑。F 的 rash decision 表示冲动决定，正好解释为什么要停下来想一想。",
+    "reject": {
+     "A": "A 概括下单日的选择，圣诞节与黑色星期五是第 21 空的例子。",
+     "B": "B 要求把商品留在购物车里；文章确实建议克制冲动，却没有拿保留购物车作为具体方法。",
+     "C": "C 提出不同网站间比价，正是第 23 空紧接着展开的操作。",
+     "D": "D 要求与客服议价，文中的折扣和比价均不依赖联系人工客服。",
+     "E": "E 针对折扣与优惠券，能够引出第 22 空后的折扣网站。",
+     "G": "G 中 this way 需要能回指刚介绍完的做法，第 24 空前正好讲完了怎样比价。"
+    }
+   }
+  ]
+ },
+ {
+  "id": "bank",
+  "title": "选词填空",
+  "topic": "乔希的医学求学之路",
+  "paragraphs": [
+   "Aanadibai Joshee, India’s first women physician with a medical degree, was born on March 31, 1865 in Kalyan, Maharashtra. When she was young, Joshee’s father {{26}} her to go to school.",
+   "This investment in Joshee’s education was {{27}} by her husband. They married when Joshee was only twelve.",
+   "By fifteen, {{28}} serious illness herself, she was determined to study medicine, a choice {{29}} influenced by the loss of an infant son. After gaining the {{30}} of her community, Joshee set sail from Calcutta on April 7, 1883. Later that year, Joshee began training at the Woman’s Medical College of Pennsylvania. At WMCP, Joshee studied obstetries and gynaecology, {{31}} to return to India to serve India women. After three years, Joshee graduated with her medical degree and upon graduation, she accepted a(n) {{32}} form the governor minister of kolhapour in India to serve {{33}} “Lady Doctor of Kolhapur”.",
+   "During her studies, Joshee was infected with tuberculosis. When she returned to India in 1886, her health was in {{34}} decline. Before she could {{35}} up her post, she died in February 1887 at the age of twenty-one. Despite her short life, Joshee’s achievements were enough to open the door for other Indian women to quickly follow."
+  ],
+  "options": {
+   "A": "encouraged",
+   "B": "surviving",
+   "C": "support",
+   "D": "as",
+   "E": "continued",
+   "F": "take",
+   "G": "rapid",
+   "H": "hoping",
+   "I": "get",
+   "J": "gentle",
+   "K": "offer",
+   "L": "nearly",
+   "M": "possibly",
+   "N": "for",
+   "O": "progress"
+  },
+  "questions": [
+   {
+    "n": 26,
+    "a": "A",
+    "quote": "When she was young, Joshee’s father encouraged her to go to school.",
+    "why": "Joshee’s father 是主语，her 是宾语，to go to school 为宾语补足语，中间缺过去式谓语。父亲重视她的教育，encouraged her to go 是“鼓励她去上学”。",
+    "reject": {
+     "E": "continued 不能接 her to go 表示鼓励某人做事。"
+    }
+   },
+   {
+    "n": 27,
+    "a": "E",
+    "quote": "This investment in Joshee’s education was continued by her husband.",
+    "why": "主语 This investment 指前文父亲对她教育的投入，was … by her husband 是被动结构。丈夫接着支持她受教育，这份投入得以延续，应填 continued。",
+    "reject": {
+     "A": "encouraged 多用于鼓励人或活动，此处更重要的是由丈夫接续父亲的投入。"
+    }
+   },
+   {
+    "n": 28,
+    "a": "B",
+    "quote": "By fifteen, surviving serious illness herself, she was determined to study medicine, a choice possibly influenced by the loss of an infant son.",
+    "why": "主句 she was determined 表决心，逗号内的短语与 she 共用逻辑主语，空后 serious illness 是宾语。用 surviving 表示她自己从重病中活下来这个经历。",
+    "reject": {
+     "H": "hoping 后不能直接接 serious illness 表示“从重病中幸存”。"
+    }
+   },
+   {
+    "n": 29,
+    "a": "M",
+    "quote": "By fifteen, surviving serious illness herself, she was determined to study medicine, a choice possibly influenced by the loss of an infant son.",
+    "why": "a choice 是前文决定的同位说明，influenced by … 是过去分词短语修饰 choice。空处需副词修饰 influenced；作者推测丧子可能影响她学医，选 possibly。",
+    "reject": {
+     "L": "nearly influenced 会表示“差一点产生影响”，与给出一个可能动机的语气不同。"
+    }
+   },
+   {
+    "n": 30,
+    "a": "C",
+    "quote": "After gaining the support of her community, Joshee set sail from Calcutta on April 7, 1883.",
+    "why": "主句 Joshee set sail，after gaining the … of her community 说明启程前获得什么。the 后用名词，多方支持使她得以出发，gain the support of … 即获得……的支持。",
+    "reject": {
+     "O": "progress 表示进展，通常说 make progress，不能自然地说获得社区的进展。"
+    }
+   },
+   {
+    "n": 31,
+    "a": "H",
+    "quote": "At WMCP, Joshee studied obstetries and gynaecology, hoping to return to India to serve India women.",
+    "why": "主句 Joshee studied …，逗号后的非谓语与 Joshee 共用主语。to return to India 表未来志愿，hoping to return 正好解释她为什么在此学医。",
+    "reject": {
+     "B": "surviving 后不能直接接 to return 表达“希望回国”。"
+    }
+   },
+   {
+    "n": 32,
+    "a": "K",
+    "quote": "After three years, Joshee graduated with her medical degree and upon graduation, she accepted a(n) offer form the governor minister of kolhapour in India to serve as “Lady Doctor of Kolhapur”.",
+    "why": "she 是主语，accepted 作谓语，a(n) 后要单数名词作宾语。下文说出邀约者和具体职位，她接受的是一份邀请或职位提议，填 offer。",
+    "reject": {
+     "C": "support 作“支持”多为不可数，也不能在这里表示一项任职邀请。"
+    }
+   },
+   {
+    "n": 33,
+    "a": "D",
+    "quote": "After three years, Joshee graduated with her medical degree and upon graduation, she accepted a(n) offer form the governor minister of kolhapour in India to serve as “Lady Doctor of Kolhapur”.",
+    "why": "to serve 说明受邀做什么，后面的 Lady Doctor of Kolhapur 是职务名称。这里要表身份的介词，serve as 意为“担任”。",
+    "reject": {
+     "N": "serve for 可说服务多长时间或为了某事，不能直接引出此处的职称。"
+    }
+   },
+   {
+    "n": 34,
+    "a": "G",
+    "quote": "When she returned to India in 1886, her health was in rapid decline.",
+    "why": "her health 是主语，was in … decline 表健康下滑，空处是修饰 decline 的形容词。她回国后很快病逝，rapid decline 才与叙事的速度一致。",
+    "reject": {
+     "J": "gentle 只指轻缓，和未及就职即病逝的转折不合。"
+    }
+   },
+   {
+    "n": 35,
+    "a": "F",
+    "quote": "Before she could take up her post, she died in February 1887 at the age of twenty-one.",
+    "why": "从句 she could … up her post 中，could 后要动词原形。take up a post 是“开始任职”，她去世前还没来得及履新，选 take。",
+    "reject": {
+     "I": "get up 常表示起床或起身，get up her post 不能表示到任。"
+    }
+   }
+  ]
+ },
+ {
+  "id": "cloze",
+  "title": "完形填空",
+  "topic": "亨德尔的脾气与意外康复",
+  "paragraphs": [
+   "George F. Handel is considered one of the greatest composers of the 18th century. He was {{36}} in Germany, and died in London in 1759, {{37}} 74. Handel was a tall, robust man {{38}} enjoyed good food, wine and entertainment. He was nicknamed “The Great Bear” {{39}} to his size, nature and {{40}} of walking. He never married and was known to be a very private person.",
+   "Handel is most famous {{41}} the work Messiah. Here are two interesting facts {{42}} this fascinating man.",
+   "{{43}} a gentle man with a great sense of humor, Handel had quite a {{44}} temper. When a famous singer {{45}} to sing an aria from one of his works {{46}} rehearsal, Handel grabbed her by the waist and threatened he {{47}} throw her out of the window if she didn’t follow his {{48}}. In 1737, Handel suffered a stroke, which {{49}} damage to his right arm and some {{50}} of his mental capabilities, {{51}} him from performing. Nobody expected Handel to perform again, {{52}} his quick recovery was considered a {{53}}. To recover faster, Handel {{54}} to a spa in Germany. There he diligently {{55}} long hot baths, and ended up playing the organ for a surprised audience."
+  ],
+  "questions": [
+   {
+    "n": 36,
+    "options": {
+     "A": "liked",
+     "B": "born",
+     "C": "interested",
+     "D": "popular"
+    },
+    "a": "B",
+    "why": "主语 He，逗号两边的 was … in Germany 与 died in London 交代生卒地点。表示出生用 be born，和后面去世的时间地点呼应。"
+   },
+   {
+    "n": 37,
+    "options": {
+     "A": "age",
+     "B": "aged",
+     "C": "aging",
+     "D": "ages"
+    },
+    "a": "B",
+    "why": "主干 He … died in London in 1759，末尾补充死亡时的年龄。aged 74 可直接作补充说明，意为「享年 74 岁」。"
+   },
+   {
+    "n": 38,
+    "options": {
+     "A": "whose",
+     "B": "whom",
+     "C": "who",
+     "D": "which"
+    },
+    "a": "C",
+    "why": "主句 Handel was a tall, robust man 已经完整。后面的从句 enjoyed … 缺主语，先行词 man 是人，故用关系代词 who。"
+   },
+   {
+    "n": 39,
+    "options": {
+     "A": "due",
+     "B": "contrary",
+     "C": "close",
+     "D": "prior"
+    },
+    "a": "A",
+    "why": "主语 He，was nicknamed 后写绰号，空后接 to 再加身材、性格、走路姿态等原因。due to 相当于「由于」，可引出得到这个绰号的缘由。"
+   },
+   {
+    "n": 40,
+    "options": {
+     "A": "way",
+     "B": "method",
+     "C": "means",
+     "D": "direction"
+    },
+    "a": "A",
+    "why": "his size、nature 和 … of walking 并列，是绰号的三个由来。最后一项指他「走路的样子」，日常用 way of walking；method 更强调有意采用的办法或步骤。"
+   },
+   {
+    "n": 41,
+    "options": {
+     "A": "as",
+     "B": "in",
+     "C": "from",
+     "D": "for"
+    },
+    "a": "D",
+    "why": "主语 Handel，is famous 后面跟使他成名的作品 Messiah。be famous for something 指「因某事物闻名」，as 后才常接身份。"
+   },
+   {
+    "n": 42,
+    "options": {
+     "A": "about",
+     "B": "to",
+     "C": "around",
+     "D": "at"
+    },
+    "a": "A",
+    "why": "倒装句 Here are … 中，真正的主语是 two interesting facts。后面的介词短语说明这些事实讲谁，facts about this man 即「关于这个人的事实」。"
+   },
+   {
+    "n": 43,
+    "options": {
+     "A": "However",
+     "B": "Though",
+     "C": "Whether",
+     "D": "Whatever"
+    },
+    "a": "B",
+    "why": "主句主语 Handel，谓语 had。开头 a gentle man … 与后面的急脾气形成让步关系，可理解为 Though he was a gentle man … 省去 he was，填 Though。"
+   },
+   {
+    "n": 44,
+    "options": {
+     "A": "tough",
+     "B": "fast",
+     "C": "strong",
+     "D": "quick"
+    },
+    "a": "D",
+    "why": "主干是 Handel had … a … temper，空处修饰名词 temper。下文一言不合就威胁歌手，体现脾气来得快，a quick temper 即「急脾气」。"
+   },
+   {
+    "n": 45,
+    "options": {
+     "A": "offered",
+     "B": "wished",
+     "C": "refused",
+     "D": "stopped"
+    },
+    "a": "C",
+    "why": "when 从句主语 a famous singer，空后 to sing。后面亨德尔因她不服从而大发雷霆，可知歌手是拒绝唱这段咏叹调，refused to sing。"
+   },
+   {
+    "n": 46,
+    "options": {
+     "A": "on",
+     "B": "over",
+     "C": "among",
+     "D": "during"
+    },
+    "a": "D",
+    "why": "从句说歌手不肯唱，rehearsal 是这个动作发生的时段。介词 during 后直接接名词，during rehearsal 即「在排练期间」。"
+   },
+   {
+    "n": 47,
+    "options": {
+     "A": "would",
+     "B": "should",
+     "C": "shall",
+     "D": "will"
+    },
+    "a": "A",
+    "why": "主语 Handel，threatened 后的从句转述他当时的威胁。if she didn’t … 是当时设下的条件，对应从过去看未来的 would throw。"
+   },
+   {
+    "n": 48,
+    "options": {
+     "A": "examples",
+     "B": "orders",
+     "C": "models",
+     "D": "leaders"
+    },
+    "a": "B",
+    "why": "从句主语 she，谓语 didn’t follow，his 后要补名词作宾语。他要求演唱指定选段，歌手若不遵从他的命令就会惹恼他，follow his orders 是「听从他的指令」。"
+   },
+   {
+    "n": 49,
+    "options": {
+     "A": "made",
+     "B": "raised",
+     "C": "caused",
+     "D": "carried"
+    },
+    "a": "C",
+    "why": "which 指中风，空处是关系从句的谓语，damage 是宾语。说明疾病「造成」手臂损伤，用 cause damage to，过去式为 caused。"
+   },
+   {
+    "n": 50,
+    "options": {
+     "A": "fall",
+     "B": "defeat",
+     "C": "stop",
+     "D": "loss"
+    },
+    "a": "D",
+    "why": "caused 的第二个宾语是 some … of his mental capabilities。与手臂损伤并列的是部分心智能力的丧失，loss of … 符合这一名词结构。"
+   },
+   {
+    "n": 51,
+    "options": {
+     "A": "preventing",
+     "B": "protecting",
+     "C": "isolating",
+     "D": "separating"
+    },
+    "a": "A",
+    "why": "前面说中风造成手臂和心智能力的损伤，逗号后用现在分词写结果。prevent someone from doing 表示「使某人无法做某事」，与其无法演奏对应。"
+   },
+   {
+    "n": 52,
+    "options": {
+     "A": "but",
+     "B": "so",
+     "C": "for",
+     "D": "or"
+    },
+    "a": "B",
+    "why": "前句主语 Nobody，谓语 expected，表示大家都以为他再不能演奏。正因为预期如此低，他迅速恢复才被视为奇迹，两句间用 so 表示推论。"
+   },
+   {
+    "n": 53,
+    "options": {
+     "A": "miracle",
+     "B": "mistake",
+     "C": "blow",
+     "D": "benefit"
+    },
+    "a": "A",
+    "why": "主语 his quick recovery，was considered 后缺补足语。原以为无法再演出却很快康复，出人意料到被看成一个 miracle，意为「奇迹」。"
+   },
+   {
+    "n": 54,
+    "options": {
+     "A": "left",
+     "B": "travelled",
+     "C": "reached",
+     "D": "arrived"
+    },
+    "a": "B",
+    "why": "主语 Handel，目的状语 To recover faster 表示为了康复。后面是 to a spa in Germany，去某地可以说 travelled to …。汇编 spa 和 in 连写，按「德国的一处温泉疗养地」断开。"
+   },
+   {
+    "n": 55,
+    "options": {
+     "A": "brought",
+     "B": "got",
+     "C": "took",
+     "D": "prepared"
+    },
+    "a": "C",
+    "why": "主语 he，空处是过去时谓语，long hot baths 是宾语。take a bath 表示「洗澡、泡澡」，此处为过去式 took，与上句的疗养场景一致。"
+   }
+  ]
+ },
+ {
+  "id": "short",
+  "title": "简答题",
+  "topic": "锻炼对生活的影响",
+  "paragraphs": [
+   "Whether it’s walking quickly to the shops or cycling 20 miles, the benefits of getting physical are indisputable.",
+   "There’s plenty of research to suggest that working out leads to better sleep, though scientists aren’t sure exactly why. All we know is that it can help you fall asleep faster and stay asleep for longer. This could be because exercise raises temperature.",
+   "About a third of over 65s fall every year, which is why it’s so important to get achieve in order to improve balance, mobility and joint health. French researchers studied 706 women ranging from 75 to 85 and found that those who stuck with a two-year exercise programme to improve their balance cut their risk of being injured in a fall by around 20 percent. Movement exercises such as tai chi and yoga excellent for balance, flexibility and increasing the movement in your joints and muscles.",
+   "Increasingly, experts are making the link between exercise and alertness. In 2014, researchers at Stanford University in the US studied 176 college students and found that walking boosted creative output by an average of 60 percent. Meanwhile, last March, a study in the journal Neurology revealed that older adults who regularly engaged in exercise stayed sharper and showed a slower rate of cognitive decline than those who didn’t.",
+   "Physical exercise is one of the best things you can do manage stress. Even a quick walk in the park can work wonders. In 2014 researchers at the University of Michigan found that group nature walks reduced depression, improved well-being, and lowered stress.",
+   "The positive effects may come from the helpful anti-stress hormones that are released when you get moving. Some studies have indicated that exercise can be as effective as a treatment for depression as drugs."
+  ],
+  "questions": [
+   {
+    "n": 56,
+    "stem": "What is the effect of working out on sleep according to Para. 2?",
+    "answerText": "It helps you fall asleep faster and stay asleep longer.",
+    "quote": "fall asleep faster and stay asleep for longer",
+    "why": "第二段解释 better sleep 的两层含义，分别是入睡更快、睡着的时间更长。"
+   },
+   {
+    "n": 57,
+    "stem": "What exercises are excellent in order to improve your balance and mobility?",
+    "answerText": "Movement exercises such as tai chi and yoga.",
+    "quote": "Movement exercises such as tai chi and yoga",
+    "why": "题目问哪类运动能改善平衡和活动能力，取 such as 后点名的两个例子。"
+   },
+   {
+    "n": 58,
+    "stem": "According to the research at Stanford University, walking helped to promote creativity by an average of ________.",
+    "answerText": "60 percent",
+    "quote": "walking boosted creative output by an average of 60 percent",
+    "why": "locate Stanford University 与 creative output。空前已有 by an average of，只填比例。"
+   },
+   {
+    "n": 59,
+    "stem": "How could older adults slow down their cognitive decline?",
+    "answerText": "By exercising regularly.",
+    "quote": "older adults who regularly engaged in exercise stayed sharper",
+    "why": "问题用 how 询问方法，原文提供的条件是 regularly engaged in exercise。用 by 加动名词概括。"
+   },
+   {
+    "n": 60,
+    "stem": "What may be considered effective in releasing helpful anti-stress hormones?",
+    "answerText": "Physical exercise.",
+    "quote": "anti-stress hormones that are released when you get moving",
+    "why": "when you get moving 说明人在活动时会释放激素，承接上一段讨论的 physical exercise。"
+   }
+  ],
+  "directions": "每题用不超过 10 个英语单词回答问题或补全句子。"
+ },
+ {
+  "id": "c2e",
+  "title": "汉译英",
+  "topic": "日常动作与表达",
+  "paragraphs": [],
+  "questions": [
+   {
+    "n": 61,
+    "stem": "Child as he is, the boy knows how to ________________.（照顾爷爷）",
+    "answerText": "Child as he is, the boy knows how to take care of his grandfather.",
+    "fill": "take care of his grandfather",
+    "why": "题干已有 knows how to，接动词原形。take care of 是“照顾”，of 后面加自己的爷爷。",
+    "mapping": [
+     [
+      "照顾",
+      "take care of",
+      "不定式中的动词短语"
+     ],
+     [
+      "爷爷",
+      "his grandfather",
+      "介词 of 的宾语"
+     ]
+    ]
+   },
+   {
+    "n": 62,
+    "stem": "The teacher walked into the classroom, ________________.（手里拿着书）",
+    "answerText": "The teacher walked into the classroom, with a book in hand.",
+    "fill": "with a book in hand",
+    "why": "The teacher walked 已有主谓，逗号后写伴随状态。with 后放 book，再用 in hand 交代书在哪里。",
+    "mapping": [
+     [
+      "拿着书",
+      "with a book",
+      "with 短语说明伴随情况"
+     ],
+     [
+      "手里",
+      "in hand",
+      "补充说明书的位置"
+     ]
+    ]
+   },
+   {
+    "n": 63,
+    "stem": "I will take an umbrella with me in case ________________.（下雨）",
+    "answerText": "I will take an umbrella with me in case it rains.",
+    "fill": "it rains",
+    "why": "in case 引出可能发生的情况，后接分句。天气用形式主语 it，一般现在时 rains 表示将来可能下雨。",
+    "mapping": [
+     [
+      "下雨",
+      "it rains",
+      "天气句须有主语"
+     ],
+     [
+      "以防",
+      "in case",
+      "连接词已在题干，不重复写"
+     ]
+    ]
+   },
+   {
+    "n": 64,
+    "stem": "Don’t mistake his silence for ________________.（缺少兴趣）",
+    "answerText": "Don’t mistake his silence for a lack of interest.",
+    "fill": "a lack of interest",
+    "why": "mistake A for B 表示把 A 误认为 B，for 后接名词短语。用 a lack of 加不可数名词 interest。",
+    "mapping": [
+     [
+      "缺少",
+      "a lack of",
+      "名词短语中心"
+     ],
+     [
+      "兴趣",
+      "interest",
+      "of 的宾语"
+     ]
+    ]
+   },
+   {
+    "n": 65,
+    "stem": "Please don’t talk so loudly ________________.（他人在工作的时候）",
+    "answerText": "Please don’t talk so loudly while others are working.",
+    "fill": "while others are working",
+    "why": "主句请求说话小声些，从句说明“什么时候”。用 while 搭配进行时强调别人正在工作这段时间。",
+    "mapping": [
+     [
+      "他人",
+      "others",
+      "复数主语"
+     ],
+     [
+      "在工作的时候",
+      "while … are working",
+      "while 引出时间，谓语用进行时"
+     ]
+    ]
+   }
+  ],
+  "directions": "把括号内的中文译成英语，补全句子。"
+ },
+ {
+  "id": "e2c",
+  "title": "英译汉",
+  "topic": "文章中的睡眠话题",
+  "paragraphs": [
+   "Getting a good night’s sleep is essential for functioning well in your daily activities-here are secrets to make sure you’re getting plenty of shut-eye.",
+   "Get your ZZZ’s for better memory A study from Harvard Medical School sleep researchers has found that 66. the amount and quality of your sleep affects your memory greatly, particularly the type of memory that helps you remember facts and events in time.",
+   "Calm your restless legs with a bar of soap A common cause of sleeplessness: you go to bed, tired and ready to get a solid eight hours. Just as you’re drifting off, however, your legs jerk. 67. They continue to do this throughout the night, keeping you from falling asleep or waking you up. While there is now a treatment for restless legs syndrome, it has some side effects. 68. We have a better solution to this problem: slip a bar of soap under your legs and the restlessness should disappear in about three to five minutes, says Dr. Schlachter. The high magnesium content of the soap helps, she says.",
+   "Take a vitamin for better sleep If your restless legs are keeping you awake, try the bar of soap recommended above. But also pop a vitamin B. In one study, researchers found that women with restless legs syndrome were deficient in folic acid, which is required for proper brain and nerve function. 69. Taking this vitamin can improve things.",
+   "Exercise at the right time It has been shown that even mild exercise, like a half-hour of walking, can help you sleep better. But when you exercise is also important. Exercise is stimulating; it’s not something to do just before bedtime. 70. Instead, plan your exercise for early evening -about four to six hours before bedtime. This is the time it takes for your body’s metabolism and temperature to drop after exercise, which prepares your body for sleep."
+  ],
+  "questions": [
+   {
+    "n": 66,
+    "stem": "the amount and quality of your sleep affects your memory greatly",
+    "answerText": "睡眠的时长和质量对你的记忆有很大影响。",
+    "why": "amount 在睡眠语境中指睡了多久，quality 指睡得怎样。把 affect … greatly 译成“对……有很大影响”。汇编使用 affects，按并列中心词的通常写法可用 affect。",
+    "mapping": [
+     [
+      "the amount and quality of your sleep",
+      "你睡眠的时长和质量",
+      "主语"
+     ],
+     [
+      "affects your memory greatly",
+      "对你的记忆有很大影响",
+      "谓语、宾语和程度"
+     ]
+    ]
+   },
+   {
+    "n": 67,
+    "stem": "They continue to do this throughout the night, keeping you from falling asleep or waking you up.",
+    "answerText": "你的双腿会整夜这样抽动，使你无法入睡，或把你弄醒。",
+    "why": "They 指上文双腿，do this 指抽动。keeping 和 waking 表示这种动作造成的两种结果。采用正文下划线里的 waking，题后重复摘句那处 walking 不合此处语义。",
+    "mapping": [
+     [
+      "They continue to do this throughout the night",
+      "双腿会整夜这样抽动",
+      "回指前句并交代时间"
+     ],
+     [
+      "keeping you from falling asleep",
+      "使你无法入睡",
+      "结果一"
+     ],
+     [
+      "or waking you up",
+      "或把你弄醒",
+      "结果二"
+     ]
+    ]
+   },
+   {
+    "n": 68,
+    "stem": "We have a better solution to this problem",
+    "answerText": "我们有一个更好的办法来解决这个问题。",
+    "why": "主干是 We have a better solution，to this problem 跟在 solution 后说明它解决什么。按中文动宾习惯可译为“解决这个问题的办法”。",
+    "mapping": [
+     [
+      "We have",
+      "我们有",
+      "主谓"
+     ],
+     [
+      "a better solution",
+      "一个更好的办法",
+      "宾语"
+     ],
+     [
+      "to this problem",
+      "用来解决这个问题",
+      "介词短语修饰 solution"
+     ]
+    ]
+   },
+   {
+    "n": 69,
+    "stem": "Taking this vitamin can improve things.",
+    "answerText": "服用这种维生素可能会使情况好转。",
+    "why": "Taking this vitamin 是动名词短语，整体充当主语。things 指上文讨论的情形，can 表示可能达到的效果。",
+    "mapping": [
+     [
+      "Taking this vitamin",
+      "服用这种维生素",
+      "主语"
+     ],
+     [
+      "can improve things",
+      "可能会使情况好转",
+      "谓语与宾语"
+     ]
+    ]
+   },
+   {
+    "n": 70,
+    "stem": "Instead, plan your exercise for early evening -about four to six hours before bedtime.",
+    "answerText": "可以改为把锻炼安排在傍晚，大约在睡前四到六个小时。",
+    "why": "Instead 承接前面不宜紧挨就寝时间的说法。祈使句 plan … for … 表示把活动安排在某时，破折号后给出具体范围。",
+    "mapping": [
+     [
+      "Instead",
+      "可以改为",
+      "承接上文"
+     ],
+     [
+      "plan your exercise for early evening",
+      "把锻炼安排在傍晚",
+      "祈使句主干"
+     ],
+     [
+      "about four to six hours before bedtime",
+      "大约在睡前四到六个小时",
+      "补充时间范围"
+     ]
+    ]
+   }
+  ],
+  "directions": "结合文章上下文，将第 66—70 题对应的英文译成中文。"
+ },
+ {
+  "id": "writing",
+  "title": "写作",
+  "topic": "我最喜欢的应用软件",
+  "essayTitle": "The App I Like Best",
+  "prompt": [
+   "Directions: For this part, you are allowed 30 minutes to write a composition on the topic “The App I Like Best”. You should write at least 120 words following the Chinese outline given below:",
+   "（1）介绍一种你最喜爱的应用软件（APP）。",
+   "（2）陈述你的理由。"
+  ],
+  "plan": [
+   {
+    "title": "用功能介绍软件",
+    "body": "不用罗列很多软件。范文只写手机的录音应用，并把“按一次就开始录音”这个功能和下文的使用场景接起来。"
+   },
+   {
+    "title": "用前后两次录音说明好处",
+    "body": "先录下自己的朗读，听出吞掉词尾的问题，再重录、比较两段。读者就能看到这个软件怎样帮人学习英语。"
+   },
+   {
+    "title": "照顾字数和内容",
+    "body": "原题要求至少 120 词。主体解释学习用途，结尾补一个记录家人声音的用途，能自然充实内容。"
+   }
+  ],
+  "model": [
+   [
+    {
+     "en": "The app I like best is the voice recorder that came with my phone.",
+     "zh": "我最喜欢的应用是手机自带的录音软件。",
+     "analysis": "The app 是主语，I like best 是定语从句。系动词 is 后是 the voice recorder，that came with my phone 修饰它。"
+    },
+    {
+     "en": "I only have to touch one button to save a sound that I might otherwise forget.",
+     "zh": "我只需要按一个键，就能留住一段原本可能会忘记的声音。",
+     "analysis": "主干是 I have to touch one button，to save ... 表目的。that 引导定语从句，otherwise 即“要不然”。"
+    }
+   ],
+   [
+    {
+     "en": "I first found it useful when I was preparing to read a story aloud in English.",
+     "zh": "我第一次发现它有用，是在准备大声朗读一篇英语故事的时候。",
+     "analysis": "I found it useful 中 it 指应用，useful 是宾语补足语。when 从句交代发现其用途的场景。"
+    },
+    {
+     "en": "When I played back my recording, I noticed that I kept dropping the last sound in several words.",
+     "zh": "回放录音时，我发现自己总是漏读好几个单词的最后一个音。",
+     "analysis": "主句是 I noticed，that 从句说明发现什么。keep doing 表示反复发生，drop the last sound 指漏掉词尾音。"
+    },
+    {
+     "en": "After a little practice, I recorded the passage again and compared the two recordings with my teacher.",
+     "zh": "练习了一会儿，我又录了一遍，并和老师一起比较了两段录音。",
+     "analysis": "I 后的 recorded 和 compared 是并列谓语。with my teacher 表示老师参与比较，two recordings 是比较的对象。"
+    },
+    {
+     "en": "Hearing the difference made me willing to try another page.",
+     "zh": "听出两次录音的差别后，我愿意再试着读一页。",
+     "analysis": "动名词短语 Hearing the difference 作主语。made me willing 是“使我愿意”，willing 后用 to try。"
+    }
+   ],
+   [
+    {
+     "en": "I also use the app when my grandfather tells stories about his childhood.",
+     "zh": "爷爷讲起他的童年时，我也会用这个软件。",
+     "analysis": "I also use the app 是主干，when 引出使用时机。about his childhood 修饰 stories。"
+    },
+    {
+     "en": "Long after a visit ends, I can still hear the laugh that always comes before his favorite story.",
+     "zh": "探望爷爷很久以后，我仍能听到他讲最喜欢的故事前总会发出的那声笑。",
+     "analysis": "Long after 引出时间从句。主句的宾语是 the laugh，that 从句解释这笑声与故事的关系。"
+    }
+   ]
+  ]
+ }
+]

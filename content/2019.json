@@ -1,0 +1,1243 @@
+[
+ {
+  "id": "r1",
+  "title": "阅读理解",
+  "paragraphs": [
+   "I was raised on a farm during the boom years after World War II. I was the third eldest in a family of six boys—no girls. We were all expected to help out around the farm with whatever needed to be done. My mom was no exception as she worked at any job necessary, while raising us six boys.",
+   "In my thirteenth year, an event occurred that in hindsight would dramatically alter how I viewed my mom.",
+   "It was a hot summer day. My dad, two of my elder brothers and I were busy in the field baling hay for our horses and cows for the winter. Mom remained at home looking after my three youngsters brothers. She was also there, however, to help offload the full hay rack as quickly as possible to help keep everything running smoothly.",
+   "About 8 p.m., we headed home after a hard day’s work. Mom busily prepared a big supper for all of us at the house. After supper, we boys all took turns having a bath—the annual 4-H day at the Swan River Fair was the following day and three of my brothers and I were all exhausted and ready to get to bed.",
+   "About I a.m., I awoke to use the bathroom. As I staggered through the kitchen on my way there, I was bewildered to see that the lights were still on. To my utter amazement, there was Mom with her back to me busily ironing. On the table were four neat piles of clothes, including marching uniforms for the parade.",
+   "It was several years more before I fully realized the significance of what I had witnessed that night. Mom had demonstrated more clearly than any words could have what the love of a mother means."
+  ],
+  "questions": [
+   {
+    "n": 1,
+    "stem": "What were the boys supposed to do on the farm?",
+    "options": {
+     "A": "To do the dishes.",
+     "B": "To prepare dinner.",
+     "C": "To look after the cattle.",
+     "D": "To help with farm work"
+    },
+    "a": "D",
+    "quote": "We were all expected to help out around the farm with whatever needed to be done.",
+    "why": "help out around the farm with whatever needed to be done 表示农场上需要做什么，他们就帮忙做什么。D 能概括这种总体责任。",
+    "reject": {
+     "A": "没有限定为洗餐具。",
+     "B": "为大家准备晚饭的是母亲。",
+     "C": "只照看牲畜不能概括 whatever needed to be done。"
+    }
+   },
+   {
+    "n": 2,
+    "stem": "How many people are there in the author’s family?",
+    "options": {
+     "A": "3",
+     "B": "4",
+     "C": "6",
+     "D": "8"
+    },
+    "a": "D",
+    "quote": "I was the third eldest in a family of six boys—no girls. My mom was no exception as she worked at any job necessary, while raising us six boys. My dad, two of my elder brothers and I were busy in the field baling hay for our horses and cows for the winter.",
+    "why": "six boys 指兄弟六人，作者已包含在内。再把文中出现的父亲和母亲算上，共八人。",
+    "reject": {
+     "A": "third eldest 指排行第三，不能当作家庭总人数。",
+     "B": "四个参加活动的男孩子只占家庭一部分。",
+     "C": "六是孩子的人数，尚未计算父母。"
+    }
+   },
+   {
+    "n": 3,
+    "stem": "When did the author go to the bathroom?",
+    "options": {
+     "A": "At 1 a.m.",
+     "B": "At 10 a.m",
+     "C": "At 8 a.m.",
+     "D": "At 10 p.m"
+    },
+    "a": "A",
+    "quote": "About I a.m., I awoke to use the bathroom.",
+    "why": "awoke to use the bathroom 的时间就在句首。汇编写作 I a.m.，结合时间格式和选项可读为凌晨一点。",
+    "reject": {
+     "B": "原文给出凌晨一点，未提上午十点。",
+     "C": "晚上八点左右是他们干完活回家的时候。",
+     "D": "没有说晚上十点起床上洗手间。"
+    }
+   },
+   {
+    "n": 4,
+    "stem": "Mom ironed clothes for the four boys late in the middle of the night because. _.",
+    "options": {
+     "A": "the clothes were dirty after a day’s work",
+     "B": "the clothes were spilt over by the supper soup",
+     "C": "the four boys were wearing them for the parade",
+     "D": "the boys were too exhausted to do it themselves"
+    },
+    "a": "C",
+    "quote": "After supper, we boys all took turns having a bath—the annual 4-H day at the Swan River Fair was the following day and three of my brothers and I were all exhausted and ready to get to bed. To my utter amazement, there was Mom with her back to me busily ironing. On the table were four neat piles of clothes, including marching uniforms for the parade.",
+    "why": "第二天是集市活动，桌上整齐的四摞衣服里有游行制服。由此可知，母亲在为四个孩子参加游行准备衣装。",
+    "reject": {
+     "A": "文中没有说制服劳动后弄脏了。",
+     "B": "没有晚餐汤汁泼到衣服上的情节。",
+     "D": "疲惫解释孩子们为什么想睡，但游行制服才直接解释为什么需要熨衣服。"
+    }
+   },
+   {
+    "n": 5,
+    "stem": "What is the theme of this passage?",
+    "options": {
+     "A": "The love of a mother.",
+     "B": "The hardship of farm life.",
+     "C": "Boys are naughtier than girls.",
+     "D": "Action speaks louder than words."
+    },
+    "a": "A",
+    "quote": "It was several years more before I fully realized the significance of what I had witnessed that night. Mom had demonstrated more clearly than any words could have what the love of a mother means.",
+    "why": "末句写明 what the love of a mother means，深夜熨衣是让作者理解母爱的具体事件。",
+    "reject": {
+     "B": "农场的艰辛是背景，结尾落在母亲身上。",
+     "C": "文中没有男女孩子淘气程度的比较。",
+     "D": "行动的确比言语更能说明问题，但本篇说明的具体主题是母爱。"
+    }
+   }
+  ],
+  "topic": "深夜熨衣的母亲"
+ },
+ {
+  "id": "r2",
+  "title": "阅读理解",
+  "paragraphs": [
+   "This week, the governor of Connecticut proposed a statewide tax on sugar-sweetened drinks. Several cities have already enacted such soda taxes to raise money and fight obesity. And there’s new evidence suggesting that these taxes do work—although sometimes not as well as hoped.",
+   "Kris Madsen, an associate professor of public health at the University of California, Berkeley, is one of the researchers who has been studying soda taxes, in part because she’s convinced that sugary drinks are a threat to society, a direct cause of obesity.",
+   "“It’s a pretty high bar for public health to be able to say that something is causing a major epidemic, ” she says. “We can do that for sugar-sweetened beverages.”",
+   "Berkeley was the first U.S.city to tax those drinks, making them more expensive, and Madsen is leading a team of researchers that’s trying to see how the tax is working.",
+   "“We've been going out to the same neighborhoods every year for the last five years, and we've been asking people the same questions, ” she says. Researchers interview people on the street, primarily in low-income neighborhoods.",
+   "They started doing this before the soda tax went into effect four years ago, and they’ve continued every year since.",
+   "“We saw a 52 percent decline in consumption over the first three years” since the tax went into effect, she says, “this has a huge impact. ” Madsen’s study was published online this week by The American Journal of Public Health.",
+   "Mexico, in fact, put in place a tax on sugar-sweetened beverages in 2014. That tax is smaller than the soda taxes in the U.S., and its effect on consumption also has been smaller. According to one study, consumption of sugary drinks fell on average by about 8 percent as a result of the tax."
+  ],
+  "questions": [
+   {
+    "n": 6,
+    "stem": "A statewide tax on sugary drinks was placed in__ this week.",
+    "options": {
+     "A": "California",
+     "B": "Connecticut",
+     "C": "Berkeley",
+     "D": "Mexico"
+    },
+    "a": "B",
+    "quote": "This week, the governor of Connecticut proposed a statewide tax on sugar-sweetened drinks.",
+    "why": "首句把 statewide 与 Connecticut 连在一起，另外三项都不是本周提出全州税收计划的地点。注意原文用 proposed，题干 placed 把“提议”写成了“征收”。",
+    "reject": {
+     "A": "加州是研究者所在大学的州。",
+     "C": "伯克利是实行此税的城市，题干问全州。",
+     "D": "墨西哥于 2014 年引入此税，与 this week 不符。"
+    }
+   },
+   {
+    "n": 7,
+    "stem": "What is one of the reasons why the government put a tax on sugar-sweetened drinks?",
+    "options": {
+     "A": "To collect money.",
+     "B": "To help poor people.",
+     "C": "To cut the consumption of alcohol.",
+     "D": "To support research on public health."
+    },
+    "a": "A",
+    "quote": "Several cities have already enacted such soda taxes to raise money and fight obesity.",
+    "why": "to raise money and fight obesity 并列给出两个征税目的，collect money 对应 raise money，符合 one of the reasons。",
+    "reject": {
+     "B": "低收入社区是访问地点，没有说税款专门用于扶贫。",
+     "C": "课税对象是含糖饮料，未说要降低酒精消费。",
+     "D": "研究者在评估税收成效，未说为研究筹款是目的。"
+    }
+   },
+   {
+    "n": 8,
+    "stem": "We can infer from the passage that Kris Madsen believes that__.",
+    "options": {
+     "A": "soda taxes cause inflation",
+     "B": "soda taxes are harmful to society",
+     "C": "rich people don’t drink sugar-sweetened beverages",
+     "D": "sugar-sweetened drinks are harmful to public health"
+    },
+    "a": "D",
+    "quote": "Kris Madsen, an associate professor of public health at the University of California, Berkeley, is one of the researchers who has been studying soda taxes, in part because she’s convinced that sugary drinks are a threat to society, a direct cause of obesity.",
+    "why": "Madsen 认为含糖饮料对社会构成威胁，并将其与肥胖直接联系。这支持“有害公共健康”。",
+    "reject": {
+     "A": "价格因税上升不能推出她认为此税造成通货膨胀。",
+     "B": "她说有害的是含糖饮料，选项偷换成了饮料税。",
+     "C": "在低收入社区访谈不能推出富人从不喝含糖饮料。"
+    }
+   },
+   {
+    "n": 9,
+    "stem": "The tax on sugar-sweetened drinks is less effective in Mexico than in the U.S. because ________",
+    "options": {
+     "A": "it’s enforced earlier",
+     "B": "its tax rate is lower",
+     "C": "Mexicans drink tea sodas",
+     "D": "Mexico is a small country"
+    },
+    "a": "B",
+    "quote": "Mexico, in fact, put in place a tax on sugar-sweetened beverages in 2014. That tax is smaller than the soda taxes in the U.S., and its effect on consumption also has been smaller. According to one study, consumption of sugary drinks fell on average by about 8 percent as a result of the tax.",
+    "why": "文章紧邻比较墨西哥较低的税和较小的消费影响，lower tax rate 正对应 That tax is smaller。",
+    "reject": {
+     "A": "2014 是实施年份，未被用来解释效果大小。",
+     "C": "tea sodas 在文中没有依据。",
+     "D": "两国面积不在原文的比较中。"
+    }
+   },
+   {
+    "n": 10,
+    "stem": "What is the theme of this passage?",
+    "options": {
+     "A": "The effect of soda taxes.",
+     "B": "The harm of sugary drinks.",
+     "C": "The greed of the government.",
+     "D": "The life of a university teacher."
+    },
+    "a": "A",
+    "quote": "And there’s new evidence suggesting that these taxes do work—although sometimes not as well as hoped. “We saw a 52 percent decline in consumption over the first three years” since the tax went into effect, she says, “this has a huge impact. That tax is smaller than the soda taxes in the U.S., and its effect on consumption also has been smaller.",
+    "why": "作者先提出“这些税到底有没有用”，再用伯克利和墨西哥消费量下降的数据作比较。贯穿全文的是税收成效。",
+    "reject": {
+     "B": "含糖饮料的健康影响是征税的背景。",
+     "C": "没有对政府贪婪作评价。",
+     "D": "大学教师是提供研究结果的人，并非传记主角。"
+    }
+   }
+  ],
+  "topic": "含糖饮料税的效果"
+ },
+ {
+  "id": "r3",
+  "title": "阅读理解",
+  "paragraphs": [
+   "FABIO SCHVARTSMAN, a well-respected businessman, may now be the most detested man in Brazil. As chief executive of Vale, a giant miner and the world’s largest producer of iron ore, it was Mr Schvartsman who had to face the public after the collapse of a company tailings dam in the town of Brumadinho on January 25th. 186 people are now confirmed as dead, with 122 still missing.",
+   "So it was not a shock when, on March 2nd, Vale said that Mr Schvartsman would step down. Tailings dams contain tonnes of waste material from mining operations. The design used at Brumadinho was known to be the least expensive and most risky. After a flood of waste burst from the Brumadinbo dam, ripping through a perilously located staff canteen and submerging a valley in mud, the company tried to respond quickly. Its board suspended share buybacks, dividends and bonuses for executives. It has made payments of 100,000 reais ($26,000) to 266 families.",
+   "Eduardo de Salles Bartolomeo, a Vale veteran, has been named interim chief executive. He faces mounting problems. A crucial question is if Mr Schvartsman or other executives knew about problems with the dam. The firm maintains that they didn’t. Procurator declare that Vale make a secret deal to hide that the dam is in danger.",
+   "Despite all these difficulties the firm may prove resilient. That is partly because of Mr Schvartsman’s changes since he took over, in May 2017. He reduced Vale’s debt and cut capital spending, notes Carlos De Alba of Morgan Stanley. With healthy free cashflow and low debt, Vale’s balance sheet can probably withstand even hefty government fines. The fundamentals in metals markets are also helping. In the 2020s, demand is expected to rise for iron ore in emerging markets and for nickel (another of Vale’s key commodities) in electric cars. That increases the odds of Vale surviving the disaster, even as victims remain missing, buried in mud."
+  ],
+  "questions": [
+   {
+    "n": 11,
+    "stem": "What does the underlined word “detest”in paragraph I mean?",
+    "options": {
+     "A": "Ignore.",
+     "B": "Adore.",
+     "C": "Hate",
+     "D": "Respect."
+    },
+    "a": "C",
+    "quote": "FABIO SCHVARTSMAN, a well-respected businessman, may now be the most detested man in Brazil. As chief executive of Vale, a giant miner and the world’s largest producer of iron ore, it was Mr Schvartsman who had to face the public after the collapse of a company tailings dam in the town of Brumadinho on January 25th.",
+    "why": "well-respected 与 may now be the most detested 形成今昔反差。事故让这位负责人面对强烈的不满，detest 指十分厌恶。",
+    "reject": {
+     "A": "ignore 是不理会，感情色彩过弱。",
+     "B": "adore 表示爱慕，与此处负面评价相反。",
+     "D": "respect 正是句首对他过去的评价。"
+    }
+   },
+   {
+    "n": 12,
+    "stem": "Why was it Fabio Schvartsman who had to face the public after the disaster?",
+    "options": {
+     "A": "Because Vale is a giant miner.",
+     "B": "Because he was the chief executive.",
+     "C": "Because he used to be well-respected.",
+     "D": "Because the accident killed many people."
+    },
+    "a": "B",
+    "quote": "As chief executive of Vale, a giant miner and the world’s largest producer of iron ore, it was Mr Schvartsman who had to face the public after the collapse of a company tailings dam in the town of Brumadinho on January 25th.",
+    "why": "句首 As chief executive of Vale 点出必须由他面对公众的身份依据。他代表涉事企业承担管理层的沟通责任。",
+    "reject": {
+     "A": "公司规模不能说明为什么由这个人出面。",
+     "C": "过去受人尊敬是背景，不能决定要代表公司。",
+     "D": "伤亡解释事件的严重性，不能确定发言人的身份。"
+    }
+   },
+   {
+    "n": 13,
+    "stem": "What is the biggest problem that Eduardo de Salles Bartolomeo faces after he has been appointed interim chief executive?",
+    "options": {
+     "A": "The dismissal of Mr Schvartsman.",
+     "B": "Legal charges against the executive.",
+     "C": "The suspension of benefits for executive.",
+     "D": "Payments of 100,000 raise to 266 families."
+    },
+    "a": "B",
+    "quote": "Eduardo de Salles Bartolomeo, a Vale veteran, has been named interim chief executive. He faces mounting problems. A crucial question is if Mr Schvartsman or other executives knew about problems with the dam. Procurator declare that Vale make a secret deal to hide that the dam is in danger.",
+    "why": "新任临时负责人上任后，文中把高管是否事先知情称为 crucial question，还提到检方指称隐瞒危险。四项中最接近的是针对高管的法律追责；原文没有说罪名已成立。",
+    "reject": {
+     "A": "前任卸任构成接任背景，并非紧接着展开的主要问题。",
+     "C": "暂停管理层部分奖金已经是公司采取的措施。",
+     "D": "已付给家属的款项同样属于此前的善后措施。"
+    }
+   },
+   {
+    "n": 14,
+    "stem": "What may help Vale survive the disaster?",
+    "options": {
+     "A": "Increasing Vale’s debt.",
+     "B": "Heavy fines from government.",
+     "C": "Putting Mr Schvartsman in jail.",
+     "D": "Rising demand for Vale’s commodities."
+    },
+    "a": "D",
+    "quote": "The fundamentals in metals markets are also helping. In the 2020s, demand is expected to rise for iron ore in emerging markets and for nickel (another of Vale’s key commodities) in electric cars. That increases the odds of Vale surviving the disaster, even as victims remain missing, buried in mud.",
+    "why": "作者先写金属市场也在提供帮助，再说新兴市场的铁矿石需求和电动车的镍需求预计增加。这会提高公司渡过危机的机会。",
+    "reject": {
+     "A": "公司此前减少了债务，增加债务与文意相反。",
+     "B": "公司可能经得起高额罚款，不代表罚款对它有帮助。",
+     "C": "文章未说前任入狱，更没有把它列为有利条件。"
+    }
+   },
+   {
+    "n": 15,
+    "stem": "Why did the company’s tailings dam in Brumadinho collapse?",
+    "options": {
+     "A": "Because Mr Schvartsman cut Vale’s capital spending in May 2017.",
+     "B": "Because there were tonnes of waste material from mining operations.",
+     "C": "Because the design of the dam was the least expensive and most risky.",
+     "D": "Because the executives of the company knew the risk of a dam breach"
+    },
+    "a": "C",
+    "quote": "Tailings dams contain tonnes of waste material from mining operations. The design used at Brumadinho was known to be the least expensive and most risky.",
+    "why": "关于事故坝体本身，作者指出它采用成本最低、风险最高的设计。C 最有文本依据；这句话说明风险，尚不足以独立证明事故的完整成因。",
+    "reject": {
+     "A": "文中提削减资本支出时解释的是公司财务状况，未证明它引发溃坝。",
+     "B": "容纳废料是所有尾矿坝的作用，不能区分这座坝的特殊风险。",
+     "D": "高管是否知情是被调查的问题，知情本身也不是坝体毁坏的物理原因。"
+    }
+   }
+  ],
+  "topic": "矿坝事故后的淡水河谷"
+ },
+ {
+  "id": "r4",
+  "title": "阅读理解",
+  "paragraphs": [
+   "Most people don't think about backing up their computer until they experience the dread of a hard drive crash. It's only then that the sad reality of a life’s worth of photos, music, spreadsheets, contacts, and other files disappearing in an instant truly sinks in.",
+   "Denis Gorbachev of Cloudberry Lab recommends the “3-2-1 backup strategy in which you keep three copies of each important file: two of them an different external hard drives, stored in different locations, and one in the cloud.”",
+   "Here' a real- life example of how often you need to back up your computer from Jimmy, a wedding photographer at Pixelicious. He uses the 3-2-1 strategy to ensure his client’s special memories are both in the cloud and on external hard drives so that they never get lost. “Before leaving a wedding reception, I immediately pull one of the two memory cards from my camera store it in my wallet. A backup of the images will [ literally] follow me wherever I go!” says Jimmy.“Then, as soon as I get home, a copy of the files will be transferred to my desktop so that before the sun rises again, I already have thee copies of my client's images.” After editing, copies of the final images are immediately uploaded onto his cloud storage, while duplicate sets are transferred to external hard drives, one of which is stored in a bank’s safety deposit box. Having multiple backups provides peace of mind.",
+   "Your first computer back up may be a tedious affair as all of your downloaded music, photos, and files get copied onto external hard drives and up to a cloud. But, that initial time and effort will save you from the dread of losing it all in a crash. From there, the ongoing back up process will become streamlined as additional files get copied to drives and backed up through automated methods."
+  ],
+  "questions": [
+   {
+    "n": 16,
+    "stem": "According to the \"3-2-1 backup Strategy\", we need to keep altogether ________ copies of our important files.",
+    "options": {
+     "A": "l",
+     "B": "2",
+     "C": "3",
+     "D": "6"
+    },
+    "a": "C",
+    "quote": "Denis Gorbachev of Cloudberry Lab recommends the “3-2-1 backup strategy in which you keep three copies of each important file: two of them an different external hard drives, stored in different locations, and one in the cloud.”",
+    "why": "定位 three copies of each important file。两个分别存在异地硬盘，另一个在云端，合计三份。",
+    "reject": {
+     "A": "一份只对应云端那一份。",
+     "B": "两份只对应两个硬盘里的副本。",
+     "D": "不能把策略名称中的 3、2、1 相加；后文给出了副本总数。"
+    }
+   },
+   {
+    "n": 17,
+    "stem": "What do we know about Jimmy?",
+    "options": {
+     "A": "He is a photographer.",
+     "B": "He is a wedding planner.",
+     "C": "He is one of Denis’ _ friends.",
+     "D": "He works for Cloudberry Lab."
+    },
+    "a": "A",
+    "quote": "Here' a real- life example of how often you need to back up your computer from Jimmy, a wedding photographer at Pixelicious.",
+    "why": "Jimmy 后的同位语 a wedding photographer at Pixelicious 直接指出他是婚礼摄影师。",
+    "reject": {
+     "B": "负责婚礼摄影不等于筹划整场婚礼。",
+     "C": "文中引入 Jimmy 的做法作例，未写他与 Denis 是朋友。",
+     "D": "Cloudberry Lab 是 Denis 所在单位。"
+    }
+   },
+   {
+    "n": 18,
+    "stem": "Where does Jimmy keep his clients images after editing them?",
+    "options": {
+     "A": "In the memory cards of his camera.",
+     "B": "In the memory cards in his wallet.",
+     "C": "In his desktop computer.",
+     "D": "In his cloud storage."
+    },
+    "a": "D",
+    "quote": "“Before leaving a wedding reception, I immediately pull one of the two memory cards from my camera store it in my wallet. A backup of the images will [ literally] follow me wherever I go!” says Jimmy.“Then, as soon as I get home, a copy of the files will be transferred to my desktop so that before the sun rises again, I already have thee copies of my client's images.” After editing, copies of the final images are immediately uploaded onto his cloud storage, while duplicate sets are transferred to external hard drives, one of which is stored in a bank’s safety deposit box.",
+    "why": "after editing 限定了阶段。编辑完成后，最终图片立即上传到他的云存储，另外还有硬盘副本。",
+    "reject": {
+     "A": "相机存储卡属于拍摄当日较早阶段。",
+     "B": "钱包里的卡是在离开婚礼现场前留下的。",
+     "C": "把文件传到台式机发生在刚到家时。"
+    }
+   },
+   {
+    "n": 19,
+    "stem": "What might people feel when they back up their files for the first time?",
+    "options": {
+     "A": "Peaceful.",
+     "B": "Fearful.",
+     "C": "Bored.",
+     "D": "Confident."
+    },
+    "a": "C",
+    "quote": "Your first computer back up may be a tedious affair as all of your downloaded music, photos, and files get copied onto external hard drives and up to a cloud. But, that initial time and effort will save you from the dread of losing it all in a crash.",
+    "why": "first … may be a tedious affair 中的 tedious 形容首次备份复制许多文件很乏味，对应该过程中的 bored。",
+    "reject": {
+     "A": "peace of mind 指有多份备份后获得安心。",
+     "B": "dread 指对数据全部丢失的恐惧。",
+     "D": "文中没有以自信形容第一次操作的体验。"
+    }
+   },
+   {
+    "n": 20,
+    "stem": "What can we infer from the passage?",
+    "options": {
+     "A": "Hard drives crash frequently.",
+     "B": "Few people back up their computers regularly.",
+     "C": "The cloud is an unsafe place for your important files.",
+     "D": "Internal hard drives are safer than external hard drives."
+    },
+    "a": "B",
+    "quote": "Most people don't think about backing up their computer until they experience the dread of a hard drive crash. It's only then that the sad reality of a life’s worth of photos, music, spreadsheets, contacts, and other files disappearing in an instant truly sinks in.",
+    "why": "开头说大多数人在硬盘出故障前不曾想到备份，由此可推断定期主动备份的人不多。",
+    "reject": {
+     "A": "原文强调损失严重，未统计故障频率。",
+     "C": "云端被列为推荐的存储地之一。",
+     "D": "文中没有比较内置和外置硬盘哪一种更安全。"
+    }
+   }
+  ],
+  "topic": "婚礼摄影师怎样备份照片"
+ },
+ {
+  "id": "gap",
+  "title": "七选五",
+  "topic": "冬季寒冷天气的益处",
+  "paragraphs": [
+   "We think of winter as cold and flu season, but the chilly temperatures have powerful biological upsides too. Here are some ways cold weather helps your body.",
+   "{{21}}.",
+   "Colder temperatures can help you think more clearly. Studies have found that people perform some cognitive tasks better when the temperature is colder. Research has also shown that people are less inclined to tackle complex tasks in summer than in winter. The brain requires glucose to function, but the body uses more of it in warmer temperatures to keep the body cool. That leaves less available fuel for reasoning and recall tasks.",
+   "{{22}}.",
+   "We know accumulating too much ordinary fat can endanger our health. But adults also have small amounts of beneficial “brown” fat that can help burn more calories—and cold temperatures can activate this brown fat. One study showed that participants who lowered their body temperatures simply by placing one foot in cold water did increase their brown fat cells.",
+   "{{23}}.",
+   "If spring and summer make you sneeze, winter might be your new favorite season. Pollen counts are virtually nonexistent in cold weather. Indoor allergies, however, can be worst during the winter. To ease indoor allergies, use a dehumidifier to maintain the humidity at home below 50 percent.",
+   "{{24}}.",
+   "You body’s core temperature drops when you’re trying to sleep. This process can take up to two hours in summer, but it’s much faster in winter. Plus, with darker mornings, you naturally sleep later.",
+   "{{25}}.",
+   "Yes, you might get more colds during the winter. However, studies have shown that the immune system can be activated by colder temperatures, which enhances our ability to fight infections. That said, the flu virus thrives in cold, dry air, and time spent indoors increases your chance of infection. To reduce risk, get your annual flu shot, wash your hands frequently, and go outside."
+  ],
+  "options": {
+   "A": "Eases allergies",
+   "B": "Kills flu viruses",
+   "C": "Fights infections",
+   "D": "Uses less glucose",
+   "E": "Boosts your brain",
+   "F": "Activates healthy fat",
+   "G": "Encourages better sleep"
+  },
+  "questions": [
+   {
+    "n": 21,
+    "a": "E",
+    "quote": "Colder temperatures can help you think more clearly.",
+    "why": "本段依次提到认知任务、推理和回忆能力。葡萄糖只是用来解释这种现象的机制；把几处信息合起来，E 概括的是思维表现受益。",
+    "reject": {
+     "A": "A 指过敏缓解，能概括第 23 空的花粉与室内过敏。",
+     "B": "B 断言寒冷会杀死流感病毒，原文却说流感病毒适于在冷而干燥的空气中繁殖。",
+     "C": "C 讲对抗感染，依赖第 25 空下文关于免疫系统的说明。",
+     "D": "D 仅提到使用较少的葡萄糖，是解释思维表现的一条机制，范围不足以概括整段。",
+     "F": "F 针对有益的脂肪，需要第 22 空的 brown fat 和冷水实验。",
+     "G": "G 说改善睡眠，需要第 24 空的入睡过程和清晨情况作支撑。"
+    }
+   },
+   {
+    "n": 22,
+    "a": "F",
+    "quote": "cold temperatures can activate this brown fat.",
+    "why": "普通脂肪与有益的棕色脂肪形成对照，低温能激活后者，冷水实验接着提供例子。抓住 brown fat 的作用就可选 F。",
+    "reject": {
+     "A": "A 指过敏缓解，能概括第 23 空的花粉与室内过敏。",
+     "B": "B 断言寒冷会杀死流感病毒，原文却说流感病毒适于在冷而干燥的空气中繁殖。",
+     "C": "C 讲对抗感染，依赖第 25 空下文关于免疫系统的说明。",
+     "D": "D 仅提到使用较少的葡萄糖，是解释思维表现的一条机制，范围不足以概括整段。",
+     "E": "E 说思维表现改善，正对第 21 空的 cognitive tasks、reasoning 和 recall。",
+     "G": "G 说改善睡眠，需要第 24 空的入睡过程和清晨情况作支撑。"
+    }
+   },
+   {
+    "n": 23,
+    "a": "A",
+    "quote": "Pollen counts are virtually nonexistent in cold weather.",
+    "why": "花粉少，季节性过敏的人在冬天可能更舒服。后文提醒室内过敏仍需处理，是对这个益处的限定。A 概括了本段主题。",
+    "reject": {
+     "B": "B 断言寒冷会杀死流感病毒，原文却说流感病毒适于在冷而干燥的空气中繁殖。",
+     "C": "C 讲对抗感染，依赖第 25 空下文关于免疫系统的说明。",
+     "D": "D 仅提到使用较少的葡萄糖，是解释思维表现的一条机制，范围不足以概括整段。",
+     "E": "E 说思维表现改善，正对第 21 空的 cognitive tasks、reasoning 和 recall。",
+     "F": "F 针对有益的脂肪，需要第 22 空的 brown fat 和冷水实验。",
+     "G": "G 说改善睡眠，需要第 24 空的入睡过程和清晨情况作支撑。"
+    }
+   },
+   {
+    "n": 24,
+    "a": "G",
+    "quote": "This process can take up to two hours in summer, but it’s much faster in winter.",
+    "why": "this process 指入睡时核心体温下降。冬季这一过程更快，加上早晨更暗，两条细节都和睡眠有关，选 G。",
+    "reject": {
+     "A": "A 指过敏缓解，能概括第 23 空的花粉与室内过敏。",
+     "B": "B 断言寒冷会杀死流感病毒，原文却说流感病毒适于在冷而干燥的空气中繁殖。",
+     "C": "C 讲对抗感染，依赖第 25 空下文关于免疫系统的说明。",
+     "D": "D 仅提到使用较少的葡萄糖，是解释思维表现的一条机制，范围不足以概括整段。",
+     "E": "E 说思维表现改善，正对第 21 空的 cognitive tasks、reasoning 和 recall。",
+     "F": "F 针对有益的脂肪，需要第 22 空的 brown fat 和冷水实验。"
+    }
+   },
+   {
+    "n": 25,
+    "a": "C",
+    "quote": "the immune system can be activated by colder temperatures, which enhances our ability to fight infections.",
+    "why": "空后强调抵抗感染能力可能增强，同时指出流感病毒也能在寒冷干燥的空气中繁殖。C 说的是人的抵抗力，符合原意；不能据此断言严寒能杀死流感病毒。",
+    "reject": {
+     "A": "A 指过敏缓解，能概括第 23 空的花粉与室内过敏。",
+     "B": "B 断言寒冷会杀死流感病毒，原文却说流感病毒适于在冷而干燥的空气中繁殖。",
+     "D": "D 仅提到使用较少的葡萄糖，是解释思维表现的一条机制，范围不足以概括整段。",
+     "E": "E 说思维表现改善，正对第 21 空的 cognitive tasks、reasoning 和 recall。",
+     "F": "F 针对有益的脂肪，需要第 22 空的 brown fat 和冷水实验。",
+     "G": "G 说改善睡眠，需要第 24 空的入睡过程和清晨情况作支撑。"
+    }
+   }
+  ]
+ },
+ {
+  "id": "bank",
+  "title": "选词填空",
+  "topic": "重拾童心的博物馆之夜",
+  "paragraphs": [
+   "Until Friday, I’d never been to the Strong National Museum of Play, and I am a senior. I went for College Night, which is composed {{26}} college students to enjoy.",
+   "As I walked to the museum I wondered {{27}} I was doing this. That changed when I got {{28}} —just circling around the perimeter revealed a picturesque scene.",
+   "The line at the entrance was daunting, thanks to the discount for students {{29}} college IDs. When I managed to finally enter, a flood of nostalgia and {{30}} memories hit me.",
+   "The museum isn’t tailored for {{31}}, but it seemed like everyone who came was having fun relieving their childhood. Since the environment encouraged foolishness, I couldn’t {{32}} letting my own childhood spirit loose.",
+   "There were several play {{33}}, with themes such as “Sesame Street” and “American Comic Book Heroes”. A computer allowed {{34}} to see what they would like as a superhero.",
+   "To end the night, I visited the shopping center and bought a few souvenirs. Unnecessary purchases, {{35}}, like the rest of the night, totally worth it."
+  ],
+  "options": {
+   "A": "how",
+   "B": "why",
+   "C": "with",
+   "D": "and",
+   "E": "for",
+   "F": "keep",
+   "G": "resist",
+   "H": "here",
+   "I": "there",
+   "J": "but",
+   "K": "childhood",
+   "L": "adults",
+   "M": "exhibits",
+   "N": "people",
+   "O": "brotherhood"
+  },
+  "questions": [
+   {
+    "n": 26,
+    "a": "E",
+    "quote": "I went for College Night, which is composed for college students to enjoy.",
+    "why": "主句 I went for College Night，which 引出的从句补充活动安排。college students 是 to enjoy 的逻辑主语，for college students to enjoy 表示“供大学生享受”，故选 for。",
+    "reject": {
+     "C": "with 只表示带有或伴随，不能标记这里不定式的受益者兼动作执行者。"
+    }
+   },
+   {
+    "n": 27,
+    "a": "B",
+    "quote": "As I walked to the museum I wondered why I was doing this.",
+    "why": "I 作主语，wondered 后需用间接问句作宾语。走向博物馆时还在问自己“我为什么要来”，到达后才改观，填表示原因的 why。",
+    "reject": {
+     "A": "how 问的是怎样做，文章没有写自己不明白前往博物馆的方法。"
+    }
+   },
+   {
+    "n": 28,
+    "a": "I",
+    "quote": "That changed when I got there —just circling around the perimeter revealed a picturesque scene.",
+    "why": "从句中 I 是主语，got 在此表示“到达”，后接地点副词。作者回忆当时走到博物馆，指叙述中的那个地点，got there 最自然。",
+    "reject": {
+     "H": "here 指说话人当前所在地点；文中在回顾当晚“到那里”后的变化。"
+    }
+   },
+   {
+    "n": 29,
+    "a": "C",
+    "quote": "The line at the entrance was daunting, thanks to the discount for students with college IDs.",
+    "why": "主句主语 The line 后接 was daunting，thanks to 交代排队原因。students 后的短语作后置定语，要说持学生证者能享受折扣，with 表示“持有”。",
+    "reject": {
+     "E": "for 会说成“为了学生证的学生”，不能表达入场优惠所需的证件。"
+    }
+   },
+   {
+    "n": 30,
+    "a": "K",
+    "quote": "When I managed to finally enter, a flood of nostalgia and childhood memories hit me.",
+    "why": "主语 a flood of nostalgia and … memories 后接 hit me，空修饰 memories。玩具馆唤起作者儿时的记忆，下文又出现 childhood spirit，故选作名词定语的 childhood。",
+    "reject": {
+     "O": "brotherhood 指兄弟情谊，作者没有回忆兄弟或结拜伙伴。"
+    }
+   },
+   {
+    "n": 31,
+    "a": "L",
+    "quote": "The museum isn’t tailored for adults, but it seemed like everyone who came was having fun relieving their childhood.",
+    "why": "The museum 是主语，isn't tailored for … 是被动结构，for 的宾语应指群体。后面说参观者重温童年，所以即使它并非专为成年人设计，大家仍觉得有趣。",
+    "reject": {
+     "N": "people 范围包括儿童和成人，“博物馆并非为人设计”与开门迎接访客的场景不合。"
+    }
+   },
+   {
+    "n": 32,
+    "a": "G",
+    "quote": "Since the environment encouraged foolishness, I couldn’t resist letting my own childhood spirit loose.",
+    "why": "I 作主语，couldn't 后需要动词原形，letting … loose 作其宾语。作者忍不住释放自己的童心，固定说法是 couldn’t resist doing。",
+    "reject": {
+     "F": "keep doing 表示一直做，couldn’t keep doing 意思会变成“无法继续”，与这里顺势投入相反。"
+    }
+   },
+   {
+    "n": 33,
+    "a": "M",
+    "quote": "There were several play exhibits, with themes such as “Sesame Street” and “American Comic Book Heroes”.",
+    "why": "there were 构成存在句，several 后接复数可数名词，play 在这里修饰展项。Sesame Street 等是不同主题的展览，故用 exhibits。",
+    "reject": {
+     "L": "adults 可跟 several，但成年人不可能以 Sesame Street 等不同主题设置。"
+    }
+   },
+   {
+    "n": 34,
+    "a": "N",
+    "quote": "A computer allowed people to see what they would like as a superhero.",
+    "why": "A computer 作主语，allowed 后接“人＋to see”作宾语与宾补。这个装置让参观的人看自己扮成超级英雄的样子，用通称 people。",
+    "reject": {
+     "L": "adults 会把使用者额外限制为成人，文中没有这样的年龄要求。"
+    }
+   },
+   {
+    "n": 35,
+    "a": "J",
+    "quote": "Unnecessary purchases, but, like the rest of the night, totally worth it.",
+    "why": "这是省略式评价，前面说 souvenirs 属于不必要的购买，后面说 totally worth it，前否后肯。空中用转折连词 but，把两种看似矛盾的看法连起来。",
+    "reject": {
+     "D": "and 只表并列，写不出“虽不必要却很值得”的语气。"
+    }
+   }
+  ]
+ },
+ {
+  "id": "cloze",
+  "title": "完形填空",
+  "topic": "为夜校毕业的朋友策划一场惊喜",
+  "paragraphs": [
+   "My close childhood friend spent the last eight years attending night school to get his bachelor’s degree while working a full-time job. Last month, after {{36}} of late nights and weekends of {{37}} course work and studying, he finally {{38}}.",
+   "He remained in our hometown after {{39}} school, but most of his friends, myself included, left our {{40}} long ago to other states for university and employment. Over time, newfound responsibilities, families, and other engagements have made it {{41}} that we’re back in our hometown at the same time.",
+   "One of our mutual friends {{42}} a wonderful idea of kindness: plan a weekend that we'd all be {{43}} to fly back to our hometown to {{44}} him and celebrate his accomplishment.",
+   "It was so much fun {{45}} the behind-the-scenes! The bait: His mom told {{46}} that he was going to have {{47}} with just his grandparents to celebrate. Little did he {{48}} that the dinner would turn into a 20-person {{49}} with friends present from both coasts! I got to order this non-dairy cake {{50}} everyone attending could enjoy it. I asked his mom for tips {{51}} a flavor he would like.",
+   "{{52}} the guest of honor arrived to “dinner with the {{53}} ”, was thoroughly surprised and told us how much {{54}} meant to him that we all flew in to make him feel special, the kindness mission was {{55}}."
+  ],
+  "questions": [
+   {
+    "n": 36,
+    "options": {
+     "A": "weeks",
+     "B": "months",
+     "C": "years",
+     "D": "decades"
+    },
+    "a": "C",
+    "why": "主干是 he finally …，after 后面是持续时长。首句明说他一边全职工作，一边上了八年夜校，所以这些深夜和周末一共跨越多年，选 years。"
+   },
+   {
+    "n": 37,
+    "options": {
+     "A": "findings",
+     "B": "doing",
+     "C": "starting",
+     "D": "getting"
+    },
+    "a": "B",
+    "why": "weekends of … course work and studying 中，of 的宾语需要名词或 -ing 形式。完成课业用 do course work，故为 doing，与 studying 一起说明他如何度过周末。"
+   },
+   {
+    "n": 38,
+    "options": {
+     "A": "arrived",
+     "B": "stopped",
+     "C": "enrolled",
+     "D": "graduated"
+    },
+    "a": "D",
+    "why": "主语 he，finally 后缺过去时谓语。他利用八年夜晚修学位，后面朋友要庆祝他的成就，说明他最终毕业，选 graduated。"
+   },
+   {
+    "n": 39,
+    "options": {
+     "A": "high",
+     "B": "primary",
+     "C": "medical",
+     "D": "business"
+    },
+    "a": "A",
+    "why": "主语 He，remained in our hometown 是谓语。后面说大多数朋友离开家乡去外州读大学，因此共同的分界点是高中毕业后，high school 符合这条时间线。"
+   },
+   {
+    "n": 40,
+    "options": {
+     "A": "school",
+     "B": "country",
+     "C": "village",
+     "D": "hometown"
+    },
+    "a": "D",
+    "why": "主语 most of his friends，谓语 left。but 对比「他留在我们的家乡」与「朋友们离开了同一个地方」，所以用上文原词 hometown。"
+   },
+   {
+    "n": 41,
+    "options": {
+     "A": "possible",
+     "B": "rare",
+     "C": "silly",
+     "D": "sad"
+    },
+    "a": "B",
+    "why": "主语 responsibilities、families 等，谓语 have made，it 为形式宾语，空处作宾补。朋友们在不同地方生活又各自忙碌，很少能同时回乡，所以用 rare。"
+   },
+   {
+    "n": 42,
+    "options": {
+     "A": "welcomed",
+     "B": "tested",
+     "C": "hatched",
+     "D": "stole"
+    },
+    "a": "C",
+    "why": "主语 One of our mutual friends，宾语 a wonderful idea。冒号后是这位朋友想出来的计划，hatch an idea 在此表示「想出一个主意」。"
+   },
+   {
+    "n": 43,
+    "options": {
+     "A": "eager",
+     "B": "free",
+     "C": "hesitant",
+     "D": "obliged"
+    },
+    "a": "B",
+    "why": "that 从句说明要选一个怎样的周末。朋友们平常很难同时回来，首先得挑一个大家都有空搭飞机的日子，be free to do 表示「有空做」。"
+   },
+   {
+    "n": 44,
+    "options": {
+     "A": "surprise",
+     "B": "shock",
+     "C": "frighten",
+     "D": "discourage"
+    },
+    "a": "A",
+    "why": "不定式 to … him and celebrate … 写返乡的两个目的。大家瞒着他筹备，在用餐时突然现身，要给他令人愉快的惊喜，选 surprise。"
+   },
+   {
+    "n": 45,
+    "options": {
+     "A": "financing",
+     "B": "staging",
+     "C": "overheating",
+     "D": "planning"
+    },
+    "a": "D",
+    "why": "It was so much fun … 写筹备过程的感受。后面说找妈妈做掩护、订蛋糕、挑口味，这些都是在幕后策划，planning 符合这些具体动作。"
+   },
+   {
+    "n": 46,
+    "options": {
+     "A": "her",
+     "B": "them",
+     "C": "him",
+     "D": "it"
+    },
+    "a": "C",
+    "why": "主语 His mom，谓语 told，后面先接听话的人作宾语，再接 that 从句。这次母亲哄的是那位刚毕业的男性朋友，需宾格代词 him。"
+   },
+   {
+    "n": 47,
+    "options": {
+     "A": "quarrels",
+     "B": "words",
+     "C": "breakfast",
+     "D": "dinner"
+    },
+    "a": "D",
+    "why": "主语 he，was going to have … with just his grandparents。下一句把这顿饭明确称为 the dinner，所以这里是与祖父母一起吃晚餐，填 dinner。"
+   },
+   {
+    "n": 48,
+    "options": {
+     "A": "know",
+     "B": "hear",
+     "C": "see",
+     "D": "feel"
+    },
+    "a": "A",
+    "why": "Little 放句首使句子部分倒装，did he 后接动词原形。主角以为只有祖父母在场，事先一点也不知道还藏着聚会。Little did he know 正合此意。"
+   },
+   {
+    "n": 49,
+    "options": {
+     "A": "seminar",
+     "B": "accident",
+     "C": "affair",
+     "D": "team"
+    },
+    "a": "C",
+    "why": "主语 the dinner，would turn into … 表示「将变成」。20-person 后的名词应指聚会、活动，affair 有此义，也与 friends present 对应。"
+   },
+   {
+    "n": 50,
+    "options": {
+     "A": "so that",
+     "B": "in that",
+     "C": "in case",
+     "D": "as if"
+    },
+    "a": "A",
+    "why": "前半句说订的是不含乳制品的蛋糕，后半句 everyone … could enjoy it 说明这样选择的目的。so that 意为「以便让每位来宾都能吃」。"
+   },
+   {
+    "n": 51,
+    "options": {
+     "A": "in",
+     "B": "at",
+     "C": "with",
+     "D": "on"
+    },
+    "a": "D",
+    "why": "主语 I，谓语 asked his mom for tips。a flavor 是请教的主题，tips on … 表示「关于……的建议」，这里具体指选择哪种口味。"
+   },
+   {
+    "n": 52,
+    "options": {
+     "A": "if",
+     "B": "when",
+     "C": "whether",
+     "D": "before"
+    },
+    "a": "B",
+    "why": "主句是 the kindness mission was …，此前较长的一段交代任务完成的时刻。用 When 引出「当主角到场、惊喜地表达感谢时」。"
+   },
+   {
+    "n": 53,
+    "options": {
+     "A": "grandparents",
+     "B": "friends",
+     "C": "parents",
+     "D": "host"
+    },
+    "a": "A",
+    "why": "arrived to “dinner with the …” 中的引号是在重提事先告诉主角的安排。母亲原本说只有他和 grandparents 共进晚餐，填同一个词。"
+   },
+   {
+    "n": 54,
+    "options": {
+     "A": "that",
+     "B": "this",
+     "C": "it",
+     "D": "we"
+    },
+    "a": "C",
+    "why": "主干是 he told us，后接 how much … meant to him。that we all flew in … 才是真正使他感动的事情，先用形式主语 it，与后置的 that 从句相应。"
+   },
+   {
+    "n": 55,
+    "options": {
+     "A": "undertaken",
+     "B": "accomplished",
+     "C": "abandoned",
+     "D": "given"
+    },
+    "a": "B",
+    "why": "主语是 the kindness mission，was 后接过去分词。朋友们成功制造惊喜，任务在故事结尾已经完成，mission was accomplished 表示「任务达成」。"
+   }
+  ]
+ },
+ {
+  "id": "short",
+  "title": "简答题",
+  "topic": "王室的巴尔莫勒尔城堡",
+  "paragraphs": [
+   "It’s no secret that Queen Elizabeth II spends a lot of time in some very luxurious places. From Buckingham Palace, with its 775 rooms (one of the must-see attractions in London),to Windsor Castle, where she usually spends her weekends, Her Majesty's haunts are some of the most impressive dwellings in the world. But the place where she’s happiest is not one of the places people might most commonly associate with her. In fact, it’s not even in England. It’s Balmoral Castle, the Queen’s holiday home located in Royal Deeside, Aberdeen shire, Scotland.",
+   "Balmoral Castle is a stately Scottish Baronial mansion situated on a 50,000-acre estate. It’s pretty unique among royal residences in that it’s actually owned by the royal family, rather than being the property of the Crown Estate. The only other royal dwelling that’s like this is Sandringham House in Norfolk.",
+   "The royal family’s connection with Balmoral dates back to the 19th century. Queen Victoria and Prince Albert purchased a house there in 1852 and then promptly oversaw constructions of an even more bigger house. Upon its completion in 1856,the smaller castle was torn down, leaving the castle that mysterious today.",
+   "Fast-forward to present today, and the current monarch summers there every year. While still, of course, Balmoral is considerably smaller than Buckingham or Windsor, and the royals use their time there to unwind and take a break from some of the pressures of royal life. Queen Elizabeth II has been photographed there doing everything from horseback riding to taking joyriders in a Flange Hover."
+  ],
+  "questions": [
+   {
+    "n": 56,
+    "stem": "Where does Queen Elizabeth II usually spend her weekends?",
+    "answerText": "At Windsor Castle.",
+    "quote": "to Windsor Castle, where she usually spends her weekends",
+    "why": "weekends 对应温莎城堡。后文介绍的巴尔莫勒尔是度假和避暑的地方，题目问周末。"
+   },
+   {
+    "n": 57,
+    "stem": "Is Balmoral Castle a property of the Crown Estate?",
+    "answerText": "No, it is owned by the royal family.",
+    "quote": "owned by the royal family, rather than being the property of the Crown Estate",
+    "why": "第二段区分王室家庭所有与王室地产所有，先以 No 作答，再说明所有权。"
+   },
+   {
+    "n": 58,
+    "stem": "When was the construction of the current Balmoral Castle completed?",
+    "answerText": "In 1856.",
+    "quote": "Upon its completion in 1856",
+    "why": "1852 是购入原屋的年份。问题问现存城堡何时建成，对应 completion 后面的年份。"
+   },
+   {
+    "n": 59,
+    "stem": "Balmoral Castle is a place where the royals release __________ of royal life.",
+    "answerText": "some of the pressures",
+    "quote": "take a break from some of the pressures of royal life",
+    "why": "题干改用了 release。把原文表示王室生活压力的名词短语补在它后面，并与题干末尾的 of royal life 相接。"
+   },
+   {
+    "n": 60,
+    "stem": "Is the underlined word “summers” in the last paragraph a noun or a verb?",
+    "answerText": "A verb.",
+    "quote": "the current monarch summers there every year",
+    "why": "主语 the current monarch 为单数，summers 带第三人称单数词尾。there 和 every year 分别说明度假的地点和频率。"
+   }
+  ],
+  "directions": "每题用不超过 10 个英语单词回答问题或补全句子。"
+ },
+ {
+  "id": "c2e",
+  "title": "汉译英",
+  "topic": "浙江地理与技术发展",
+  "paragraphs": [],
+  "questions": [
+   {
+    "n": 61,
+    "stem": "The word ZheJiang (crooked river) was the old name of the Qiantang River, which passes ________________.（穿过省会杭州）",
+    "answerText": "The word ZheJiang (crooked river) was the old name of the Qiantang River, which passes through Hangzhou, the provincial capital.",
+    "fill": "through Hangzhou, the provincial capital",
+    "why": "passes 已给出，再用 through 表示河流穿过城市。杭州与省会指同一处，后者可作同位语。",
+    "mapping": [
+     [
+      "穿过",
+      "through",
+      "接在 passes 后"
+     ],
+     [
+      "杭州",
+      "Hangzhou",
+      "介词宾语"
+     ],
+     [
+      "省会",
+      "the provincial capital",
+      "同位语"
+     ]
+    ]
+   },
+   {
+    "n": 62,
+    "stem": "Ancient Waterfront Towns are mainly distributed ________________（在中国东南部）. Among the famous Zhouzhuang, Lujiao and Tongli in Jiangsu and Xitang, Wuzhen, and Nanxun is Zhejiang.",
+    "answerText": "Ancient waterfront towns are mainly distributed in southeastern China.",
+    "fill": "in southeastern China",
+    "why": "谓语 are mainly distributed 已完整，补地点状语。southeastern 作方位形容词修饰 China。空格在第一句，后面的地名列举只提供语境。",
+    "mapping": [
+     [
+      "在",
+      "in",
+      "地点介词"
+     ],
+     [
+      "中国东南部",
+      "southeastern China",
+      "地点名词短语"
+     ]
+    ]
+   },
+   {
+    "n": 63,
+    "stem": "Technical English differs form everyday English because of the specialized contexts in which it is used and because of the specialized interests of ________________（科学家和工程师）",
+    "answerText": "Technical English differs from everyday English because of the specialized contexts in which it is used and because of the specialized interests of scientists and engineers.",
+    "fill": "scientists and engineers",
+    "why": "题干到 the specialized interests of 为止，介词后缺所属者。两类职业都用复数，表示泛指。原题 differs form 是拼写倒置，应读作 differs from。",
+    "mapping": [
+     [
+      "科学家",
+      "scientists",
+      "of 的宾语"
+     ],
+     [
+      "和工程师",
+      "and engineers",
+      "第二个并列名词"
+     ]
+    ]
+   },
+   {
+    "n": 64,
+    "stem": "Technological advances in everything from product design software to digital video cameras are breaking down the cost barriers that once ________________（将业余选手与职业选手分开）",
+    "answerText": "Technological advances in everything from product design software to digital video cameras are breaking down the cost barriers that once separated amateurs from professionals.",
+    "fill": "separated amateurs from professionals",
+    "why": "关系词 that 指代先行词 barriers，作从句主语，故空内从谓语写起。once 表示过去，separate A from B 表示把两者分开。",
+    "mapping": [
+     [
+      "曾将……分开",
+      "separated … from …",
+      "过去时谓语及固定介词"
+     ],
+     [
+      "业余选手",
+      "amateurs",
+      "直接宾语"
+     ],
+     [
+      "职业选手",
+      "professionals",
+      "from 的宾语"
+     ]
+    ]
+   },
+   {
+    "n": 65,
+    "stem": "Railway Ministry personnel presented that this network construction is a part of ________________（全国铁路电信改造工程）",
+    "answerText": "Railway Ministry personnel presented that this network construction is a part of the national railway telecommunications modernization project.",
+    "fill": "the national railway telecommunications modernization project",
+    "why": "a part of 后需要完整名词短语。先找中心 project，再用 national、railway、telecommunications、modernization 依次限定规模、领域和用途。",
+    "mapping": [
+     [
+      "全国",
+      "national",
+      "限定工程的范围"
+     ],
+     [
+      "铁路电信",
+      "railway telecommunications",
+      "说明工程所属系统"
+     ],
+     [
+      "改造工程",
+      "modernization project",
+      "名词中心为 project"
+     ]
+    ]
+   }
+  ],
+  "directions": "把括号内的中文译成英语，补全句子。"
+ },
+ {
+  "id": "e2c",
+  "title": "英译汉",
+  "topic": "归属感与自我认同",
+  "paragraphs": [
+   "Their words seemed to confirm what growing up as a woman and a person of color already taught me: that I belonged in margins and spaces, valid only as a minor character in their lives and stories.",
+   "66. Their words confirmed what I had heard my whole life: that I was “other, ” that I didn’t belong, that I wasn’t good enough, simply because I wasn’t like them. And that feeling, I realize now, was, and is, shame, a shame for the things that made me different, a shame for the culture from which I came from. 67. And to me, the most disappointing thing was that I felt it at all. Because the same society that taught some people they were heroes taught me I existed only in the background of their stories and waiting for them to rescue me.",
+   "And for a long time, I had been brainwashed into believing that my existence was limited to the boundaries of another person’s approval. I had been tricked into thinking that I was beautiful only if someone else believed it, regardless of my own opinion.",
+   "Yes, I have been lied to. We all have. 68. And it was in this realization that I felt a different shame—a shame for the world I grew up in. And a shame for how that world treats anyone who is different.",
+   "69. I am not the first person to have grown up this way. This is what it is to grow up as a person of color in a white-dominated world. This is the world I grew up in, but not the world I want to leave behind.",
+   "I want to live in a world where people of all races and gender identities are seen as what they are always been: human being.",
+   "70. And this is the world that I will continue to work toward."
+  ],
+  "questions": [
+   {
+    "n": 66,
+    "stem": "Their words confirmed what I had heard my whole life",
+    "answerText": "他们的话印证了我这一辈子听到的说法。",
+    "why": "主干 Their words confirmed 后缺宾语，what I had heard 整体表示听到的内容。my whole life 表示这一经历延续了多久。",
+    "mapping": [
+     [
+      "Their words confirmed",
+      "他们的话印证了",
+      "主语和谓语"
+     ],
+     [
+      "what I had heard",
+      "我听到的那些说法",
+      "宾语从句"
+     ],
+     [
+      "my whole life",
+      "这一辈子",
+      "时间"
+     ]
+    ]
+   },
+   {
+    "n": 67,
+    "stem": "And to me, the most disappointing thing was that I felt it at all.",
+    "answerText": "而对我来说，最令人失望的，是我竟然真的有过那种羞耻感。",
+    "why": "主语是 the most disappointing thing，that 从句作表语。it 回指上文 shame，at all 在这里强调居然产生了这种感受。",
+    "mapping": [
+     [
+      "And to me",
+      "而对我来说",
+      "评价视角"
+     ],
+     [
+      "the most disappointing thing was",
+      "最令人失望的是",
+      "主系部分"
+     ],
+     [
+      "that I felt it at all",
+      "我竟然有过那种羞耻感",
+      "表语从句"
+     ]
+    ]
+   },
+   {
+    "n": 68,
+    "stem": "And it was in this realization that I felt a different shame",
+    "answerText": "正是在意识到这一点时，我感到了一种不同的羞耻。",
+    "why": "去掉 It was … that 的外壳，主干是 I felt a different shame。英语强调的是 in this realization，中文用“正是在……时”对应。",
+    "mapping": [
+     [
+      "it was in this realization that",
+      "正是在意识到这一点时",
+      "强调的状语"
+     ],
+     [
+      "I felt",
+      "我感到",
+      "主谓"
+     ],
+     [
+      "a different shame",
+      "一种不同的羞耻",
+      "宾语"
+     ]
+    ]
+   },
+   {
+    "n": 69,
+    "stem": "I am not the first person to have grown up this way.",
+    "answerText": "我并不是第一个这样长大的人。",
+    "why": "先译主系表 I am not the first person。to have grown up 修饰 first person，完成式表明成长已发生。",
+    "mapping": [
+     [
+      "I am not the first person",
+      "我并不是第一个人",
+      "主干"
+     ],
+     [
+      "to have grown up this way",
+      "这样长大的",
+      "后置定语前移"
+     ]
+    ]
+   },
+   {
+    "n": 70,
+    "stem": "And this is the world that I will continue to work toward.",
+    "answerText": "这也是我将继续努力去实现的世界。",
+    "why": "this is the world 构成主干，that 在定语从句中作 toward 的宾语。把“不断努力去实现”放在“世界”前。",
+    "mapping": [
+     [
+      "And this is the world",
+      "这也是……的世界",
+      "主句"
+     ],
+     [
+      "that I will continue to work toward",
+      "我将继续努力去实现的",
+      "定语从句"
+     ]
+    ]
+   }
+  ],
+  "directions": "结合文章上下文，将第 66—70 题对应的英文译成中文。"
+ },
+ {
+  "id": "writing",
+  "title": "写作",
+  "topic": "出国留学与学成归国",
+  "essayTitle": "Chinese Students Studying Abroad and Returning",
+  "prompt": [
+   "Directions: For this part, you are allowed 30 minutes to write a composition on the topic Chinese Students Studying Abroad and Returning. You should write about 120 words based on the increasing figure and the outline given below. Please write your composition on The Answer sheet.",
+   "1）根据图表简述中国学生赴国外学习及学成归国的总体情况。",
+   "2）分析原因（中国经济发展、全球化等）。",
+   "3）探究大量中国学生学成归国对中国的影响（行业发展、人才储备、国际交流等）。"
+  ],
+  "plan": [
+   {
+    "title": "从两条曲线提取趋势",
+    "body": "实线是出国人数，虚线是归国人数。可写两者总体增长、2000 年以后增势更明显。实线在部分年份回落，避免把总体上升写成每年都上涨。"
+   },
+   {
+    "title": "原因分成出国与回国",
+    "body": "先解释为什么更多家庭有条件承担留学费用，再解释国内发展为什么吸引学生回来。用 may have 或 can 表明这是根据图表提出的解释。"
+   },
+   {
+    "title": "把影响落到具体工作",
+    "body": "设想归国毕业生向同事展示不同的操作方法，又能帮助国外合作方看懂中文报告，以一个工作场景写清知识和国际交流两种作用。"
+   }
+  ],
+  "model": [
+   [
+    {
+     "en": "Both lines in the chart rise overall, with much faster growth after 2000.",
+     "zh": "图中的两条线总体都在上升，2000 年以后增长明显加快。",
+     "analysis": "主语 Both lines，谓语 rise，overall 指整段时期的总体趋势。with 后面的名词短语补充增长较快的阶段。"
+    },
+    {
+     "en": "By 2010, more than 350,000 Chinese students were going abroad each year, and the number returning home was also climbing.",
+     "zh": "到 2010 年，每年出国留学的中国学生已超过 35 万人，学成归国的人数也在上升。",
+     "analysis": "and 连接两个有各自主谓的分句。returning home 是现在分词，修饰这里正在统计的人群。By 2010 说明读取的是图上的时间点。"
+    }
+   ],
+   [
+    {
+     "en": "As family incomes rose, studying abroad became a realistic choice for more young people.",
+     "zh": "随着家庭收入提高，出国留学对更多年轻人来说成了可行的选择。",
+     "analysis": "As 引出随时间变化的背景。主句的主语是动名词短语 studying abroad，became 之后用名词短语作表语。"
+    },
+    {
+     "en": "Closer links between universities may also have made it easier to find a suitable course overseas.",
+     "zh": "大学之间更紧密的联系可能也让人更容易找到合适的海外课程。",
+     "analysis": "主语 Closer links，may have made 表示对过去原因的推测。it 暂代后面的 to find a suitable course overseas。"
+    },
+    {
+     "en": "Meanwhile, new jobs in China gave graduates a reason to bring their skills home.",
+     "zh": "与此同时，中国出现的新岗位让毕业生有理由把学到的技能带回国内。",
+     "analysis": "new jobs 作主语，gave 接 graduates 和 a reason 两个宾语。to bring ... 解释是什么理由。"
+    }
+   ],
+   [
+    {
+     "en": "A returning engineer, for example, can show colleagues a different way to test a product.",
+     "zh": "例如，一位归国工程师可以向同事展示检验产品的另一种方法。",
+     "analysis": "A returning engineer 是主语，show 后接 colleagues 和 a different way。to test a product 作后置定语，具体说明方法。"
+    },
+    {
+     "en": "Someone who has studied in two languages can also explain a local team's findings to partners overseas.",
+     "zh": "用过两种语言学习的人也能把国内团队的研究结果讲给海外伙伴听。",
+     "analysis": "who 从句修饰 Someone。主干是 Someone can explain the findings to partners，注意 explain something to somebody 的顺序。"
+    },
+    {
+     "en": "Such graduates can help ideas travel in both directions.",
+     "zh": "这样的毕业生能让想法在国内外双向流动。",
+     "analysis": "Such graduates 回指前两种例子，help ideas travel 是“帮助某物做某事”。in both directions 点出国际交流的双向性。"
+    }
+   ]
+  ],
+  "figure": {
+   "src": "study-abroad-2019.png",
+   "alt": "中国学生留学与归国人数变化。实线表示出国人数，虚线表示归国人数，两者在 2000 年后总体增长。"
+  }
+ }
+]

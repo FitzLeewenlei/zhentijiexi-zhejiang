@@ -1,0 +1,1238 @@
+[
+ {
+  "id": "r1",
+  "title": "阅读理解",
+  "paragraphs": [
+   "Have you ever wondered where the first doughnut was made? Who thought up the idea of a fried cake with a hole in the center?",
+   "No one knows for sure who made the first doughnut. Some people think that doughnut probably began in the 1800s as Dutch “ olykoeks ” or “oily cakes.” In those days, a cook would not want to waste any scraps of food. Leftover pieces of bread dough were put into hot oil and fried. Olykoeks were tasty on the outside, but soft and uncooked in the center.",
+   "Some people say that the mother of a New England sea captain invented the first real doughnut. Her name was Elizabeth Gregory. She replaced the soft center with spices and nuts. But, Elizabeth’s son, Captain Gregory, did not like nuts. He punched out the center, and the consequence was the first hole in a doughnut.",
+   "Others say the real story is that Captain Gregory had difficulty steering his ship while trying to eat doughnut. He asked the ship’s cook to make his doughnuts with holes so he could hang them on the steering wheel! Others think that Captain Gregory saw holed cakes in Europe and brought the idea back to America with him.",
+   "During world war I, homesick American soldiers in Europe were served doughnuts by the Salvation Army. These brave women volunteering for the job were called “Doughnut Girls.” They often worked in dangerous conditions near the soldiers, so the Doughnut Girls wore helmets and uniforms. The women made doughnut cutters out of a large can with a smaller can inside it to cut out the hole. They could set up a kettle of hot oil to fry the dough almost anywhere.",
+   "In the 1920s, doughnut machines were invented. Doughnuts were produced faster and easier than ever before. Still, many people preferred to make their favorite doughnuts at home."
+  ],
+  "questions": [
+   {
+    "n": 1,
+    "stem": "The passage is mainly about ________",
+    "options": {
+     "A": "the popularity of doughnuts",
+     "B": "the history of doughnuts",
+     "C": "the inventors of doughnuts",
+     "D": "the types of doughnuts"
+    },
+    "a": "B",
+    "quote": "No one knows for sure who made the first doughnut.",
+    "why": "从最早的油炸面团、圆孔起源的几种说法，到一战时现场制作、二十年代机器生产，全文按历史展开。",
+    "reject": {
+     "A": "流行程度不足以涵盖制作方法的演变。",
+     "C": "发明者只在开头几段讨论。",
+     "D": "文章并未按甜甜圈品种分类。"
+    }
+   },
+   {
+    "n": 2,
+    "stem": "The first Dutch “ olykoek ” came into being probably because ________.",
+    "options": {
+     "A": "people did not like to eat fried food",
+     "B": "cooks did not like to waste leftover food",
+     "C": "Dutchmen liked oil cakes very much",
+     "D": "cooks liked the soft center of cakes"
+    },
+    "a": "B",
+    "quote": "a cook would not want to waste any scraps of food",
+    "why": "面包剩下的生面团随即被放进油里炸。这一动作说明厨师为充分利用剩料发明了这种食品。",
+    "reject": {
+     "A": "把生面团油炸不能说明人们讨厌炸物。",
+     "C": "喜爱程度在这里不是制作的起因。",
+     "D": "中间未熟正是后来要解决的问题。"
+    }
+   },
+   {
+    "n": 3,
+    "stem": "What was used to replace the uncooked center to improve doughnuts?",
+    "options": {
+     "A": "Scraps of food",
+     "B": "Jelly filling",
+     "C": "Spices and nuts",
+     "D": "Leftover bread dough"
+    },
+    "a": "C",
+    "quote": "She replaced the soft center with spices and nuts.",
+    "why": "replace A with B 指“用 B 替换 A”，故替换进去的是香料和坚果。",
+    "reject": {
+     "A": "剩料说明最初面团的来源。",
+     "B": "文中未出现果酱馅。",
+     "D": "剩余面团是原料，未被放到中心作替代物。"
+    }
+   },
+   {
+    "n": 4,
+    "stem": "In paragraph 3, the word “consequence” probably means ________.",
+    "options": {
+     "A": "action",
+     "B": "damage",
+     "C": "problem",
+     "D": "result"
+    },
+    "a": "D",
+    "quote": "He punched out the center, and the consequence was the first hole in a doughnut.",
+    "why": "打掉中心是动作，随之出现的第一个孔是它产生的结果，因此 consequence 与 result 意义相同。",
+    "reject": {
+     "A": "action 对应前半句 punched out。",
+     "B": "这里没有说圆孔造成了损害。",
+     "C": "圆孔是做法产生的效果，文中没有称之为问题。"
+    }
+   },
+   {
+    "n": 5,
+    "stem": "What can be inferred about the Doughnut Girls during world war I?",
+    "options": {
+     "A": "They worked aboard a ship.",
+     "B": "They worked near battlefields",
+     "C": "They used untested machines",
+     "D": "They used helmets to cook doughnuts"
+    },
+    "a": "B",
+    "quote": "They often worked in dangerous conditions near the soldiers, so the Doughnut Girls wore helmets and uniforms.",
+    "why": "near the soldiers 加上危险环境和头盔，让人推断她们是在离战场很近的地方为士兵服务。",
+    "reject": {
+     "A": "在船上讲的是 Gregory 的故事。",
+     "C": "机器在接下来的二十年代才出现。",
+     "D": "头盔用于防护，炸面团用的是热油锅。"
+    }
+   }
+  ],
+  "topic": "甜甜圈的由来"
+ },
+ {
+  "id": "r2",
+  "title": "阅读理解",
+  "paragraphs": [
+   "It is a blow for the Ugly Bettys and Plain Janes —— research shows that good looks lead to better pay. A study of 4,000 young men and women found that beauty boosted pay checks more than intelligence. Those judged to be the more attractive earned up to 10 percent more than their less attractive friends and colleagues. Applied to the average salary of £ 25,000 a year, the “ plainness penalty” would make a difference of £2,500 a year —— or around £ 50 a week.",
+   "It is unclear what is behind the phenomenon but it may be that beauty creates confidence. The self-confident may appear to be doing better than they are and will not hesitate about asking for a pay rise.",
+   "Researcher Jason Fletcher, of Yale University in the U.S., rated the attractiveness of the 4,000 men and women. Just over half were judged average, while 7 percent were felt to be very attractive and 8 percent were judged unattractive or very unattractive. The volunteers also sat an IQ test and reported their salary. It became clear that pay scales were far from fair. For instance, a 14-point increase on the IQ score was associated with a 3 to 6 percent increase in wage. But being of above-average looks increased pay by 5 to 10 percent.",
+   "For a plain person to be paid the same as a very attractive one, they would have to be 40 percent brighter, the journal Economics Letters reports.",
+   "Dr Fletcher said: “The results do show that people’s looks have an impact on their wages and it can be very important.”"
+  ],
+  "questions": [
+   {
+    "n": 6,
+    "stem": "What is the “plainness penalty”?",
+    "options": {
+     "A": "To be paid less for being ordinarily-looking.",
+     "B": "To be laughed at for being ordinarily-looking.",
+     "C": "To be fired for being ordinarily-looking.",
+     "D": "To be questioned for being ordinarily-looking."
+    },
+    "a": "A",
+    "quote": "Those judged to be the more attractive earned up to 10 percent more than their less attractive friends and colleagues.",
+    "why": "同样谈工资，外貌普通的人相对少拿钱，这种收入上的差额被形容成 penalty。",
+    "reject": {
+     "B": "文中没有说被嘲笑。",
+     "C": "收入较低不能推出被解雇。",
+     "D": "话题是薪酬差距，非受到质疑。"
+    }
+   },
+   {
+    "n": 7,
+    "stem": "What’s the average annual salary of a good-looking person?",
+    "options": {
+     "A": "£2,500",
+     "B": "£25,000",
+     "C": "£22,500",
+     "D": "£27,500"
+    },
+    "a": "D",
+    "quote": "Applied to the average salary of £ 25,000 a year, the “ plainness penalty（处罚）” would make a difference of £2,500 a year",
+    "why": "按题目意图，用 25,000 英镑作比较基数，加上 10% 的 2,500 英镑得 27,500。原文说 up to，算出的是按举例上限推算的数额。",
+    "reject": {
+     "A": "2,500 是工资差额。",
+     "B": "25,000 是计算所用的基数。",
+     "C": "22,500 是从基数扣除差额，与外貌较佳者多拿薪水的方向相反。"
+    }
+   },
+   {
+    "n": 8,
+    "stem": "Good-looking people are usually paid more probably because.",
+    "options": {
+     "A": "they look smarter",
+     "B": "they have higher degrees",
+     "C": "they are better at pleasing others",
+     "D": "they are more confident"
+    },
+    "a": "D",
+    "quote": "it may be that beauty creates confidence",
+    "why": "may be 表示推测。下一句说明自信者更敢要求加薪，正好给出了可能的原因。",
+    "reject": {
+     "A": "文章区分外表和智力，没有说看上去更聪明。",
+     "B": "研究没有把较高学历作为解释。",
+     "C": "原文没有讨论取悦他人。"
+    }
+   },
+   {
+    "n": 9,
+    "stem": "How many people were rated as very attractive in Jason Fletcher’s study?",
+    "options": {
+     "A": "About 280",
+     "B": "About 4,000",
+     "C": "About 2,000",
+     "D": "About 320"
+    },
+    "a": "A",
+    "quote": "7 percent were felt to be very attractive",
+    "why": "总样本为 4,000，题干问 very attractive 这一组，因此算 4,000 × 7% = 280 人。",
+    "reject": {
+     "B": "4,000 是所有被评定者。",
+     "C": "约一半的人被评为普通。",
+     "D": "320 对应的是 8%，即被评为缺乏吸引力的人。"
+    }
+   },
+   {
+    "n": 10,
+    "stem": "Which of the following best summarizes the main idea of the passage?",
+    "options": {
+     "A": "IQ is less important than appearance.",
+     "B": "Confidence makes people prettier.",
+     "C": "Good looks earn an extra penny.",
+     "D": "How Plain Janes get a higher salary."
+    },
+    "a": "C",
+    "quote": "The results do show that people’s looks have an impact on their wages",
+    "why": "首末段都谈较好的外貌与较高工资的关系。earn an extra penny 用形象的说法概括额外收入。",
+    "reject": {
+     "A": "只把比较限定在本文薪资调查才成立，不能泛指智力不重要。",
+     "B": "把文中“外貌带来自信”的方向颠倒了。",
+     "D": "文章报道现象，并未提供给外貌普通者的加薪指南。"
+    }
+   }
+  ],
+  "topic": "外貌与薪酬"
+ },
+ {
+  "id": "r3",
+  "title": "阅读理解",
+  "paragraphs": [
+   "Were you constantly bored as a child? Maybe that helped you to develop your ability to be creative.",
+   "Boredom can be a good thing for children, according to Dr Teresa Belton, researcher at the University of East Anglia’s School of Education and Lifelong Learning. After interviewing authors, artists and scientists in Britain, she’s reached the conclusion that cultural expectations that children should be constantly active could block the development of their imagination.",
+   "British actress and writer Meera Syal grew up in a small mining village with few distractions. The researcher said: “Lack of things to do urged her to talk to people she wouldn’t otherwise have engaged with and try activities she wouldn’t, under other circumstances, have experienced, such as talking to elderly neighbors and learning to bake cakes.”",
+   "Belton added: “Boredom made her write. Meera Syal kept a diary from a young age, filling it with observations, short stories, poems. ” The researcher didn’t ignore the old saying the devil finds work for idle hands, though. Belton pointed out that young people who don’t have the interior resources to deal with boredom creatively may end up smashing up bus shelters or taking cars out for a joyride.",
+   "How about watching TV and videos on the computer? The researcher believes that nothing replaces standing and staring at things and observing your surroundings.",
+   "It’s the sort of thing that stimulates the imagination, she said, while the screen “tends to short circuit that process and the development of creative capacity.”",
+   "Dr Belton concluded: “For the sake of creativity, perhaps we need to slow down and stay offline from time to time.”"
+  ],
+  "questions": [
+   {
+    "n": 11,
+    "stem": "Dr Teresa Belton did her researchby__",
+    "options": {
+     "A": "studying cultural differences",
+     "B": "interviewing professionals",
+     "C": "keeping a diary",
+     "D": "observing the surroundings"
+    },
+    "a": "B",
+    "quote": "After interviewing authors, artists and scientists in Britain",
+    "why": "interviewing 明示方法；作家、艺术家和科学家属于不同领域的专业人士。",
+    "reject": {
+     "A": "cultural expectations 是研究讨论的内容。",
+     "C": "记日记的人是受访者 Syal。",
+     "D": "观察周围是研究者给孩子的建议。"
+    }
+   },
+   {
+    "n": 12,
+    "stem": "Which of the following best describes the village where Meera Syal grew up?",
+    "options": {
+     "A": "Modern and open",
+     "B": "Tiny and unexciting",
+     "C": "Poor and underdevelopment",
+     "D": "Remote and violent"
+    },
+    "a": "B",
+    "quote": "a small mining village with few distractions",
+    "why": "small 对应 tiny，few distractions 表示缺少消遣，因此选 unexciting。",
+    "reject": {
+     "A": "没有描述现代或开放。",
+     "C": "采矿村并不必然贫穷，原文未评价经济发展程度。",
+     "D": "原文既未谈地理偏远，也未描写暴力。"
+    }
+   },
+   {
+    "n": 13,
+    "stem": "The expression “the devil finds work for idle hands” probably means that people are more likely to ________?",
+    "options": {
+     "A": "do what they should not do if they meet devils.",
+     "B": "achieve nothing if they work with devils",
+     "C": "do more work if they didn’t work hard when they were young.",
+     "D": "get involved in trouble if they have nothing to do with their time."
+    },
+    "a": "D",
+    "quote": "young people who don’t have the interior resources to deal with boredom creatively may end up smashing up bus shelters",
+    "why": "谚语紧接着用破坏候车亭、偷开汽车举例。idle hands 指无所事事，后果是容易惹麻烦。",
+    "reject": {
+     "A": "devil 是谚语的形象表达，非真的遇见魔鬼。",
+     "B": "原意着眼于惹事，没有说与魔鬼共事会一无所成。",
+     "C": "谚语与年轻时是否努力无关。"
+    }
+   },
+   {
+    "n": 14,
+    "stem": "What is Dr Belton’s advice for youngsters?",
+    "options": {
+     "A": "Observe the world around them.",
+     "B": "Get information online from time to time.",
+     "C": "Remain constantly active.",
+     "D": "Read as many books as possible."
+    },
+    "a": "A",
+    "quote": "nothing replaces standing and staring at things and observing your surroundings",
+    "why": "nothing replaces 表明亲眼观察四周不可替代。研究者建议放慢节奏，让注意力停留在现实生活上。",
+    "reject": {
+     "B": "结尾建议偶尔离线。",
+     "C": "让孩子一直忙碌正是她质疑的期待。",
+     "D": "文中没有要求最大化阅读量。"
+    }
+   },
+   {
+    "n": 15,
+    "stem": "Which of the following is the best title for the passage?",
+    "options": {
+     "A": "Deal with boredom wisely.",
+     "B": "Learn from a young age.",
+     "C": "Enjoy village life.",
+     "D": "Forget old sayings."
+    },
+    "a": "A",
+    "quote": "Boredom can be a good thing for children",
+    "why": "全文既介绍无聊可以激发写作和观察，也提醒无所事事有时会导致惹事。A 保留了“如何处理无聊”的中心。",
+    "reject": {
+     "B": "幼时学习各项技能不是主线。",
+     "C": "村庄只是 Syal 的成长背景。",
+     "D": "谚语用来提醒另一种后果，作者没有要求忘掉它。"
+    }
+   }
+  ],
+  "topic": "无聊与创造力"
+ },
+ {
+  "id": "r4",
+  "title": "阅读理解",
+  "paragraphs": [
+   "During her junior year of high school, Candice Backus’s teacher handed her a sheet and instructed the 17-year-old to map out her future financial life. Backus pretended to buy a car, rent an apartment, and apply for a credit card. Then, she and her classmates played the “stock market game, ” investing the hypothetical earnings from their hypothetical jobs in the market in the fateful fall of 2008. “Our pretend investments crashed, *Backus says, still horrified. “We felt what actual shareholders were feeling.”",
+   "That pain of earning and losing money is a feeling that public school increasingly want to teach. Forty states now offer some types of financial instruction at the elementary or high-school level, including lessons in balancing checkbooks and buying stock in math and social-studies classes. The interest in personal-finance classes has risen since 2007 when bank failures became a regular occurrence. Rather than teach investment strategies, these courses offer a basic approach to handling money: Don’t spent what you don’t have. Put part of your monthly salary into a saving account, and invest in the stock market for the long-term rather than short-term gains. For Backus, this means dividing her earnings from her part-time job at a fast-food restaurant into separate envelopes for paying bills, spending, and saving. “Money is so hard to make but so easy to spend, she says one weekday after school.",
+   "After Backus finished her financial classes, she opened up a savings account at her local bank and started to think more about how she and her family would pay for college. “She just has a better understanding of money and how it affects the world,” says her mother, Darleen. All of this talk of money can make Backus worry, she says, but luckily, she feels prepared to face it."
+  ],
+  "questions": [
+   {
+    "n": 16,
+    "stem": "The purpose of the high school class’s “stock market game” is to",
+    "options": {
+     "A": "introduce a new course",
+     "B": "encourage personal savings",
+     "C": "learn about investment",
+     "D": "teach credit card hazards"
+    },
+    "a": "C",
+    "quote": "she and her classmates played the “stock market game, ” investing the hypothetical（假设的） earnings from their hypothetical jobs in the market",
+    "why": "把假想的收入投入股市，再经历投资损失，可以亲身理解投资及其风险。",
+    "reject": {
+     "A": "题目问活动的学习目的，并非开设新课这一行为。",
+     "B": "存钱是后文个人理财的一项内容，此活动模拟买股票。",
+     "D": "申请信用卡是前一个环节。"
+    }
+   },
+   {
+    "n": 17,
+    "stem": "Student interest in taking classes on finance has increased because of",
+    "options": {
+     "A": "the state of the economy",
+     "B": "the need for employment",
+     "C": "the rate of graduation",
+     "D": "the desire to purchase cars"
+    },
+    "a": "A",
+    "quote": "The interest in personal-finance classes has risen since 2007 when bank failures became a regular occurrence.",
+    "why": "when 引出银行频频倒闭这一经济背景，说明学生更关注理财与当时经济形势有关。",
+    "reject": {
+     "B": "文中没有说学生因求职而报班。",
+     "C": "文章没有讨论毕业率。",
+     "D": "购买汽车只是课堂模拟活动。"
+    }
+   },
+   {
+    "n": 18,
+    "stem": "According to the passage, taking money management courses will help to",
+    "options": {
+     "A": "get accepted by colleges",
+     "B": "become very wealthy",
+     "C": "take more vacations",
+     "D": "prevent from going into debt"
+    },
+    "a": "D",
+    "quote": "Don’t spent what you don’t have.",
+    "why": "原文这句意在告诫学生量入为出。控制支出、预留储蓄有助于减少负债风险。",
+    "reject": {
+     "A": "规划大学费用不能确保录取。",
+     "B": "基础理财没有许诺致富。",
+     "C": "文章没有把增加度假当作学习目标。"
+    }
+   },
+   {
+    "n": 19,
+    "stem": "After Candice Backus completed the class about money, she ________.",
+    "options": {
+     "A": "is debt free",
+     "B": "manages the family income",
+     "C": "will graduate early",
+     "D": "feels more competent"
+    },
+    "a": "D",
+    "quote": "she feels prepared to face it.",
+    "why": "她开立储蓄账户，也开始规划上大学的费用。对未来更有准备，对应 feels more competent。",
+    "reject": {
+     "A": "开户不等于原有债务全部还清。",
+     "B": "她学习管理自己的收入，没有接管全家收入。",
+     "C": "没有提到提前毕业。"
+    }
+   },
+   {
+    "n": 20,
+    "stem": "The author’s attitude toward financial classes in public school is",
+    "options": {
+     "A": "positive",
+     "B": "critical",
+     "C": "objective",
+     "D": "worried"
+    },
+    "a": "A",
+    "quote": "she feels prepared to face it.",
+    "why": "作者通过她把课堂知识用于生活的经历，并以“已经做好准备”结尾，传达对理财课作用的肯定。",
+    "reject": {
+     "B": "作者没有批评这种课程。",
+     "C": "虽引入数据和访谈，材料的选择和结尾突出课程的正面成果。",
+     "D": "会担心金钱的是学生，末句随即转向她更有准备。"
+    }
+   }
+  ],
+  "topic": "中学生的理财课"
+ },
+ {
+  "id": "gap",
+  "title": "七选五",
+  "topic": "怎样选择防晒产品",
+  "paragraphs": [
+   "Now put on sunscreen Some sunscreens prevent sunburn but not other types of skin damage. Make sure yours offers a broad range of protection.",
+   "{{21}} Anything higher than SPF 50+ can tempt you to stay in the sun too long. Even if you don’t burn, your skin may be damaged. Stick to SPFs between 15 and 50+. Pick a product based on your own skin color, time outside, shade and cloud cover.",
+   "News about vitamin A. Eating vitamin A-rich vegetables is good for you, but spreading vitamin A on your skin may not be. Government data shows. that cancers develop sooner on skin coated with creams with vitamin A. {{22}} Pick a good sunscreen. EWG’s sunscreen database rates the safety and effect of about 1,400 SPF-rated products, including about 750 sunscreens for beaches and sports use. We give high ratings to brands that provide broad-range, long-lasting protection with ingredients that pose fewer health concerns when absorbed by the body.",
+   "{{23}} Cream, because sprays cloud the air with tiny particles that may not be safe to breathe. Reapply cream often. Sunscreen chemicals sometimes degrade in the sun, wash off or rub off on towels and clothing.",
+   "{{24}} The FAD treats powdered sunscreens as unapproved new drugs and may take enforcement action against companies that sell them-except for small businesses, which can sell powders until December 2013.",
+   "{{25}} Wear sunscreen. In 2009, nearly twice as many American men died form skin cancers as women. Surveys show that 34 percent of men wear sunscreens, compared to 78 percent of women.",
+   "Got your vitamin D? Many people don’t get enough vitamin D, a hormone manufactured by the skin in the presence of sunlight. Your doctor can test your level and recommend supplements if you are low in this vital nutrient."
+  ],
+  "options": {
+   "A": "No powder!",
+   "B": "Avoid midday sun.",
+   "C": "Message for men:",
+   "D": "Cream or spray?",
+   "E": "Don’t fall for high SPF labels.",
+   "F": "Take special precautions with infants and children.",
+   "G": "Avoid any sun product whose label says vitamin A."
+  },
+  "questions": [
+   {
+    "n": 21,
+    "a": "E",
+    "quote": "Anything higher than SPF 50+ can tempt you to stay in the sun too long.",
+    "why": "本段反复出现 SPF，先说高数值可能令人误以为可以久晒，再给出选择范围。E 中 high SPF labels 正好概括这一提醒。",
+    "reject": {
+     "A": "A 只涉及粉状产品，powdered sunscreens 出现在第 24 空之后。",
+     "B": "B 让人在中午避晒，段落没有讨论正午这一时间点。",
+     "C": "C 以 men 引出针对特定人群的提醒，男女调查数据在第 25 空后。",
+     "D": "D 是在乳霜和喷雾之间二选一，对应第 23 空后单独作答的 Cream。",
+     "F": "F 讨论婴幼儿使用防晒品的特别注意事项，文中没有一段专论儿童。",
+     "G": "G 针对维生素 A 的成分标签，与第 22 空前关于外涂 vitamin A 的说明相接。"
+    }
+   },
+   {
+    "n": 22,
+    "a": "G",
+    "quote": "Eating vitamin A-rich vegetables is good for you, but spreading vitamin A on your skin may not be.",
+    "why": "作者先区分吃进维生素 A 和把它涂在皮肤上，再说含这种成分的乳霜。空中应接选购建议，G 指向瓶身成分标签，与段内 vitamin A 相扣。",
+    "reject": {
+     "A": "A 只涉及粉状产品，powdered sunscreens 出现在第 24 空之后。",
+     "B": "B 让人在中午避晒，段落没有讨论正午这一时间点。",
+     "C": "C 以 men 引出针对特定人群的提醒，男女调查数据在第 25 空后。",
+     "D": "D 是在乳霜和喷雾之间二选一，对应第 23 空后单独作答的 Cream。",
+     "E": "E 概括防晒系数标签的问题，SPF 数值集中出现在第 21 空后。",
+     "F": "F 讨论婴幼儿使用防晒品的特别注意事项，文中没有一段专论儿童。"
+    }
+   },
+   {
+    "n": 23,
+    "a": "D",
+    "quote": "Cream, because sprays cloud the air with tiny particles that may not be safe to breathe.",
+    "why": "后句直接回答 Cream，接着用 because 解释不选喷雾的原因。先问该选乳霜还是喷雾，这个只有一个词的回答才自然。",
+    "reject": {
+     "A": "A 只涉及粉状产品，powdered sunscreens 出现在第 24 空之后。",
+     "B": "B 让人在中午避晒，段落没有讨论正午这一时间点。",
+     "C": "C 以 men 引出针对特定人群的提醒，男女调查数据在第 25 空后。",
+     "E": "E 概括防晒系数标签的问题，SPF 数值集中出现在第 21 空后。",
+     "F": "F 讨论婴幼儿使用防晒品的特别注意事项，文中没有一段专论儿童。",
+     "G": "G 针对维生素 A 的成分标签，与第 22 空前关于外涂 vitamin A 的说明相接。"
+    }
+   },
+   {
+    "n": 24,
+    "a": "A",
+    "quote": "The FAD treats powdered sunscreens as unapproved new drugs",
+    "why": "powdered sunscreens 和下文 sell powders 都在说粉状防晒用品。段首的小标题应概括对这种剂型的态度，选 A。",
+    "reject": {
+     "B": "B 让人在中午避晒，段落没有讨论正午这一时间点。",
+     "C": "C 以 men 引出针对特定人群的提醒，男女调查数据在第 25 空后。",
+     "D": "D 是在乳霜和喷雾之间二选一，对应第 23 空后单独作答的 Cream。",
+     "E": "E 概括防晒系数标签的问题，SPF 数值集中出现在第 21 空后。",
+     "F": "F 讨论婴幼儿使用防晒品的特别注意事项，文中没有一段专论儿童。",
+     "G": "G 针对维生素 A 的成分标签，与第 22 空前关于外涂 vitamin A 的说明相接。"
+    }
+   },
+   {
+    "n": 25,
+    "a": "C",
+    "quote": "Surveys show that 34 percent of men wear sunscreens, compared to 78 percent of women.",
+    "why": "空后先发出 Wear sunscreen 的呼吁，再比较男女使用防晒用品的比例。男士使用比例更低，C 点出了这段话特别想提醒的对象。",
+    "reject": {
+     "A": "A 只涉及粉状产品，powdered sunscreens 出现在第 24 空之后。",
+     "B": "B 让人在中午避晒，段落没有讨论正午这一时间点。",
+     "D": "D 是在乳霜和喷雾之间二选一，对应第 23 空后单独作答的 Cream。",
+     "E": "E 概括防晒系数标签的问题，SPF 数值集中出现在第 21 空后。",
+     "F": "F 讨论婴幼儿使用防晒品的特别注意事项，文中没有一段专论儿童。",
+     "G": "G 针对维生素 A 的成分标签，与第 22 空前关于外涂 vitamin A 的说明相接。"
+    }
+   }
+  ]
+ },
+ {
+  "id": "bank",
+  "title": "选词填空",
+  "topic": "孩子怎么看待自己的外表",
+  "paragraphs": [
+   "A survey of English schoolchildren shows boys and girls are worrying about the way they look. The {{26}} found that over half of male schoolchildren lacked confidence because of their body {{27}}.The figure for girls was slightly {{28}}, at 59 percent. Researchers questioned 693 teachers about how their students {{29}} about their bodies. All the children had taken lessons on body image and self-esteem. Teachers said many children were very {{30}} if others said bad things about their appearances. Around 55 percent of teachers reported that girls were extremely sensitive to comment {{31}} their looks; the figure for boys being easily hurt by teasing was 27 percent.",
+   "Teachers gave a number of {{32}} why children as young as four years old were stressing out about their shapes. Over 90 percent of teachers {{33}} the Internet and television. Children see images of “perfect” bodies every day and they feel they have to look that way too. Many children are on diets to make themselves {{34}} to the opposite sex. One elementary school teacher said < “I work with four to five-year-olds and some say things like, ‘I can’t eat cheese, it will make me {{35}} ”, A teachers’ spokeswoman warned that children trying to look like “celebrities in the media only lead to misery”."
+  ],
+  "options": {
+   "A": "about",
+   "B": "attractive",
+   "C": "blame",
+   "D": "complete",
+   "E": "discover",
+   "F": "fat",
+   "G": "felt",
+   "H": "for",
+   "I": "higher",
+   "J": "lazy",
+   "K": "questions",
+   "L": "reasons",
+   "M": "shape",
+   "N": "study",
+   "O": "upset"
+  },
+  "questions": [
+   {
+    "n": 26,
+    "a": "N",
+    "quote": "The study found that over half of male schoolchildren lacked confidence because of their body shape.The figure for girls was slightly higher, at 59 percent.",
+    "why": "主语缺中心名词，谓语 found 后面的 that 从句才是调查所得。首句已经出现 A survey，这里的 The study 回指同一项研究。",
+    "reject": {
+     "K": "questions 是问题本身，不能作调查数据的发现者。"
+    }
+   },
+   {
+    "n": 27,
+    "a": "M",
+    "quote": "The study found that over half of male schoolchildren lacked confidence because of their body shape.The figure for girls was slightly higher, at 59 percent.",
+    "why": "that 从句的主语是 over half of male schoolchildren，谓语 lacked，because of 引出原因。body 后需名词构成“体形”，body shape 对应后文外貌与身材的讨论。",
+    "reject": {
+     "F": "fat 构成 body fat 会把题意缩到体脂含量，调查问的是孩子对整体体形的感受。"
+    }
+   },
+   {
+    "n": 28,
+    "a": "I",
+    "quote": "The study found that over half of male schoolchildren lacked confidence because of their body shape.The figure for girls was slightly higher, at 59 percent.",
+    "why": "The figure for girls 是主语，was 是系动词，slightly 后须接表比较的形容词。前面是男生超过一半，女生为 59%，结合比较语气选 higher。",
+    "reject": {
+     "D": "complete 指完整程度，不能说明两个百分比的高低。"
+    }
+   },
+   {
+    "n": 29,
+    "a": "G",
+    "quote": "Researchers questioned 693 teachers about how their students felt about their bodies.",
+    "why": "how 引导的间接问句中，their students 是主语，about their bodies 前缺谓语。研究者问学生对身体“感觉如何”，搭配是 feel about，随过去背景用 felt。",
+    "reject": {
+     "E": "discover 后常直接接被发现的事，不能用 discover about 表示对身材的感受。"
+    }
+   },
+   {
+    "n": 30,
+    "a": "O",
+    "quote": "Teachers said many children were very upset if others said bad things about their appearances.",
+    "why": "宾语从句内 many children 是主语，were 是系动词，very 后要形容词作表语。别人批评外表会令人难过，upset 对应下文 easily hurt。",
+    "reject": {
+     "J": "lazy 描写懒惰，无法表达受到嘲弄时的情绪。"
+    }
+   },
+   {
+    "n": 31,
+    "a": "A",
+    "quote": "Around 55 percent of teachers reported that girls were extremely sensitive to comment about their looks; the figure for boys being easily hurt by teasing was 27 percent.",
+    "why": "girls 是从句主语，were … sensitive 是系表结构。to 后的 comment 是名词，空后 their looks 是评论的内容，comment about their looks 即“关于她们外表的评论”。",
+    "reject": {
+     "H": "for 不表示评论所涉及的话题，本句可用 about，常见另一搭配是 comment on。"
+    }
+   },
+   {
+    "n": 32,
+    "a": "L",
+    "quote": "Teachers gave a number of reasons why children as young as four years old were stressing out about their shapes.",
+    "why": "Teachers 作主语，gave 作谓语。a number of 后要复数名词，后面 why 从句解释儿童焦虑的原因，正是 give reasons why …。",
+    "reject": {
+     "K": "questions why 在这里不能表达教师列举“为什么”的原因。"
+    }
+   },
+   {
+    "n": 33,
+    "a": "C",
+    "quote": "Over 90 percent of teachers blame the Internet and television.",
+    "why": "Over 90 percent of teachers 是复数主语，后面 the Internet and television 是被归责的对象。空中用能直接带宾语的谓语 blame，下一句的“完美”身材图像解释了为什么归责于媒体。",
+    "reject": {
+     "E": "discover 是发现，电视与网络本身早已存在，作者讨论的是它们在孩子焦虑中的责任。"
+    }
+   },
+   {
+    "n": 34,
+    "a": "B",
+    "quote": "Many children are on diets to make themselves attractive to the opposite sex.",
+    "why": "Many children 是主语，are on diets 说他们在节食；to make themselves … 表目的。make 的宾语后缺形容词作补语，attractive to the opposite sex 是“对异性有吸引力”。",
+    "reject": {
+     "F": "fat 和靠节食来达到的目的相反，也不能解释后面的 to the opposite sex。"
+    }
+   },
+   {
+    "n": 35,
+    "a": "F",
+    "quote": "One elementary school teacher said < “I work with four to five-year-olds and some say things like, ‘I can’t eat cheese, it will make me fat ”, A teachers’ spokeswoman warned that children trying to look like “celebrities in the media only lead to misery”.",
+    "why": "孩子引语中 it 作主语，will make 作谓语，me 后缺形容词作宾语补足语。因怕吃了奶酪会发胖才说不能吃，故为 make me fat。",
+    "reject": {
+     "J": "lazy 说的是懒惰，段落讨论吃东西和体形焦虑。"
+    }
+   }
+  ]
+ },
+ {
+  "id": "cloze",
+  "title": "完形填空",
+  "topic": "各国大学入学与毕业的变化",
+  "paragraphs": [
+   "To stay economically competitive on a global scale, the United States needs 8 million more college graduates {{36}} 2020. That may sound impossible, {{37}} according to Education at a Glance 2013, the {{38}} international report on the state of education {{39}} Tuesday by the Organization for Economic Cooperation and Development (OECD), the {{40}} is still the world leader in producing college graduates. {{41}}, OECD data {{42}} that almost half of the world’s university graduates come from three countries—the United States, China and Japan. {{43}} the 34 OECD countries, {{44}} 26 percent of the total 255 million college-educated {{45}} between the ages of 25 and 64 come from the United States. China comes in a distant second at 12.1 percent and Japan is a {{46}} third at 11.4 percent.",
+   "Global prosperity won’t increase if only three nations {{47}} higher education output, so it’s exciting to see that the number of students {{48}} to college increased 25 percent across all OECD countries {{49}} 1995 and 2012. If that {{50}} continues, 59 percent of young adults in those countries will go on to college, {{51}} 19 percent will enter vocational programs over their lifetimes.",
+   "The number of students who actually graduate {{52}} college has increased as well. In 2012, an average of 39 percent of students in OECD nations {{53}} college, up from 20 percent in 1995. Since college dropouts {{54}} the U.S. economy billions of dollars every year, an international increase in graduation {{55}} is good news for the entire planet."
+  ],
+  "questions": [
+   {
+    "n": 36,
+    "options": {
+     "A": "at",
+     "B": "since",
+     "C": "from",
+     "D": "by"
+    },
+    "a": "D",
+    "why": "主语 the United States，谓语 needs，2020 是需求必须满足的时间界限。by 加年份表示「到……为止」，所以是到 2020 年前还需要八百万名大学毕业生。"
+   },
+   {
+    "n": 37,
+    "options": {
+     "A": "if",
+     "B": "so",
+     "C": "but",
+     "D": "for"
+    },
+    "a": "C",
+    "why": "前一分句主干是 That may sound impossible，后一分句讲美国仍然是培养大学毕业生最多的国家。由「听来不可能」转为「其实有基础」，用 but。"
+   },
+   {
+    "n": 38,
+    "options": {
+     "A": "annual",
+     "B": "average",
+     "C": "advanced",
+     "D": "available"
+    },
+    "a": "A",
+    "why": "according to 的宾语是报告名，后面同位语的中心词是 report，空处需形容词。书名后的 2013 标出年度，annual international report 是「年度国际报告」。"
+   },
+   {
+    "n": 39,
+    "options": {
+     "A": "recovered",
+     "B": "released",
+     "C": "recommended",
+     "D": "required"
+    },
+    "a": "B",
+    "why": "report 后已经有发布机构 by the Organization …，这里缺后置定语。报告与「发布」是被动关系，过去分词 released 既能修饰 report 又能接 Tuesday 说明发布时间。"
+   },
+   {
+    "n": 40,
+    "options": {
+     "A": "university",
+     "B": "organization",
+     "C": "nation",
+     "D": "continent"
+    },
+    "a": "C",
+    "why": "插入的报告说明结束后，主句是 the … is still the world leader。篇首谈 the United States，后文又会与中国、日本比较，因此用 nation 指这个国家。"
+   },
+   {
+    "n": 41,
+    "options": {
+     "A": "However",
+     "B": "Otherwise",
+     "C": "In fact",
+     "D": "By the way"
+    },
+    "a": "C",
+    "why": "后句以 OECD data 为依据，列出美中日三国共有接近全球一半毕业生的事实。In fact 放在句首引出证据，承接前文关于美国的排名。"
+   },
+   {
+    "n": 42,
+    "options": {
+     "A": "appeals",
+     "B": "exposes",
+     "C": "emerges",
+     "D": "shows"
+    },
+    "a": "D",
+    "why": "主语是 OECD data，that 后跟数据所揭示的事实，空处要选可以接 that 从句的谓语。四项中 shows 最合适，此处把 data 作为集合性资料理解。"
+   },
+   {
+    "n": 43,
+    "options": {
+     "A": "Above",
+     "B": "Among",
+     "C": "Beyond",
+     "D": "Beneath"
+    },
+    "a": "B",
+    "why": "主句说 26% 来自美国，开头的介词短语限定统计范围。34 个成员国构成一个群体，表示「在这些国家之中」用 Among。"
+   },
+   {
+    "n": 44,
+    "options": {
+     "A": "nearly",
+     "B": "really",
+     "C": "rarely",
+     "D": "necessarily"
+    },
+    "a": "A",
+    "why": "主语中 26 percent 是数量，空处需修饰百分比的副词。nearly 26 percent 即「接近百分之二十六」，可以用来概述调查数值。"
+   },
+   {
+    "n": 45,
+    "options": {
+     "A": "objects",
+     "B": "individuals",
+     "C": "subjects",
+     "D": "targets"
+    },
+    "a": "B",
+    "why": "主语是 26 percent of …，谓语为 come from。受过大学教育且年龄在 25 到 64 岁之间的是人，选复数名词 individuals。"
+   },
+   {
+    "n": 46,
+    "options": {
+     "A": "close",
+     "B": "counter",
+     "C": "further",
+     "D": "forward"
+    },
+    "a": "A",
+    "why": "主语 Japan，谓语 is，a … third 表示排名第三且与前一名的距离如何。日本 11.4% 只比中国 12.1% 少 0.7 个百分点，因此是紧随其后的第三位，选 close。"
+   },
+   {
+    "n": 47,
+    "options": {
+     "A": "demonstrate",
+     "B": "occupy",
+     "C": "dominate",
+     "D": "reach"
+    },
+    "a": "C",
+    "why": "if 从句的主语是 only three nations，空处为谓语，宾语是 higher education output。作者担心少数国家主导人才培养，用 dominate 表示「支配、占主导地位」。"
+   },
+   {
+    "n": 48,
+    "options": {
+     "A": "confronting",
+     "B": "encountering",
+     "C": "longing",
+     "D": "heading"
+    },
+    "a": "D",
+    "why": "主句的主语是 the number of students，谓语是 increased，空处不能再放独立谓语。heading to college 是现在分词短语作定语，描述即将上大学的学生。"
+   },
+   {
+    "n": 49,
+    "options": {
+     "A": "including",
+     "B": "between",
+     "C": "excluding",
+     "D": "toward"
+    },
+    "a": "B",
+    "why": "主干是 the number … increased 25 percent，两年标出增长发生的区间。后面是 1995 and 2012，所以前面要填与 and 搭配的 between。"
+   },
+   {
+    "n": 50,
+    "options": {
+     "A": "trend",
+     "B": "currency",
+     "C": "direction",
+     "D": "distinction"
+    },
+    "a": "A",
+    "why": "if 从句中 that … 是主语，continues 是谓语。that 回指前句上大学人数的增势，能继续下去的正是这一 trend，即趋势。"
+   },
+   {
+    "n": 51,
+    "options": {
+     "A": "so",
+     "B": "while",
+     "C": "before",
+     "D": "because"
+    },
+    "a": "B",
+    "why": "一个分句说 59% 将上大学，另一个说 19% 将进入职业教育，两类去向并列比较。while 在此表示「而」，用来连接这两个有自己谓语的分句。"
+   },
+   {
+    "n": 52,
+    "options": {
+     "A": "for",
+     "B": "against",
+     "C": "from",
+     "D": "in"
+    },
+    "a": "C",
+    "why": "主句谓语是 has increased，who 引导的定语从句里 graduate 需要接毕业院校。graduate from college 即「大学毕业」，介词选 from。"
+   },
+   {
+    "n": 53,
+    "options": {
+     "A": "tried",
+     "B": "hunted",
+     "C": "left",
+     "D": "completed"
+    },
+    "a": "D",
+    "why": "主语是 39 percent of students，college 作宾语。前句已经把主题从入学转为毕业，数据统计的是完成大学学业的人，用 completed。"
+   },
+   {
+    "n": 54,
+    "options": {
+     "A": "give",
+     "B": "cost",
+     "C": "bring",
+     "D": "plan"
+    },
+    "a": "B",
+    "why": "since 从句主语是 college dropouts，其后依次是 the U.S. economy 和 billions of dollars。cost 后可接「承受者＋损失额」，表达大学辍学给经济造成的代价。"
+   },
+   {
+    "n": 55,
+    "options": {
+     "A": "fee",
+     "B": "benefits",
+     "C": "rates",
+     "D": "advantages"
+    },
+    "a": "C",
+    "why": "主干是 an international increase … is good news。上文将毕业学生的占比从 20% 与 39% 作对照，因此 increase in graduation rates 指毕业率的提高。"
+   }
+  ]
+ },
+ {
+  "id": "short",
+  "title": "简答题",
+  "topic": "明星收到的粉丝来信",
+  "paragraphs": [
+   "How would you feel if the letter you penned carefully and posted to your favorite star ended up in the recycling bin? That’s where unopened fan mail sent to singer Taylor Swift was found.",
+   "Swift’s management said it was an accident, but dealing with piles of letters is a burden for most public figures. According to the BBC reporter Jon Kelly, at the height of his fame, Johnny Depp was said to receive up to 10,000 letters a week.",
+   "Some celebrities don’t want letters. In 2008, Beatles drummer Ringo Starr announced openly that he would throw them out because he was too busy. Others do attempt to get through it themselves. Robert Pattinson, star of the Twilight films, claims that he reads “tones and tones” of letters from fans.",
+   "Many artists, however, outsource the tasks of opening, reading and replying. Sylvia Taylor, 58, has run a service in California that does just that since 1987. She and her staff deal with up to 20,000 items of mail a month on behalf of 26 celebrities.",
+   "Most letters are simply declarations of affection and admiration, she says. A few ask for money. A small number contain threats which require her to contact the celebrity’s security team and the police.",
+   "The biggest problem for Taylor is working out how to deal with the correspondence. Presents such as soft toys are sent to local hospitals, and the letters: most of them just get recycled.",
+   "Typically, correspondence is acknowledged by a photo with a printed “autograph”. For some, this is enough, according to Lynn Zubernis, an expert at West Chester University. She says that the relationship between fans and celebrity may exist only in the mind of the former but it comes from a deeply-rooted human need for community."
+  ],
+  "questions": [
+   {
+    "n": 56,
+    "stem": "Where were the unopened letters to singer Taylor Swift found?",
+    "answerText": "In a recycling bin.",
+    "quote": "ended up in the recycling bin",
+    "why": "Where 问地点。第二句的 That’s where 指回第一句的回收箱。"
+   },
+   {
+    "n": 57,
+    "stem": "Who told fans not to send any letters?",
+    "answerText": "Ringo Starr.",
+    "quote": "Ringo Starr announced openly that he would throw them out",
+    "why": "Ringo Starr 公开表示自己太忙，会扔掉来信。不要把受访的代办人 Sylvia Taylor 填进来。"
+   },
+   {
+    "n": 58,
+    "stem": "What will Sylvia Taylor do if fans are threatening her celebrity clients?",
+    "answerText": "Contact the celebrity’s security team and the police.",
+    "quote": "contact the celebrity’s security team and the police",
+    "why": "threatening 对应原文 threats。遇到威胁时她会联系安保团队和警方，两方都要保留。"
+   },
+   {
+    "n": 59,
+    "stem": "Which word in the passage is the closest in meaning to “public figure”?",
+    "answerText": "Celebrity.",
+    "quote": "the relationship between fans and celebrity",
+    "why": "public figure 指公众人物，文中用 celebrity 指这些为大众熟知的人。题目要求一个词。"
+   },
+   {
+    "n": 60,
+    "stem": "What do fans usually get in return if they write letters to celebrities?",
+    "answerText": "A photo with a printed autograph.",
+    "quote": "a photo with a printed “autograph",
+    "why": "Typically 与 usually 对应。回寄物是一张照片，照片上是印制的签名。"
+   }
+  ],
+  "directions": "每题用不超过 10 个英语单词回答问题或补全句子。"
+ },
+ {
+  "id": "c2e",
+  "title": "汉译英",
+  "topic": "比较、搭配与语序",
+  "paragraphs": [],
+  "questions": [
+   {
+    "n": 61,
+    "stem": "Compared with people lacking relationships, those who can name several intimate friends are ________________（更健康、不容易早逝、更加快乐）.",
+    "answerText": "Compared with people lacking relationships, those who can name several intimate friends are healthier, less likely to die early and happier.",
+    "fill": "healthier, less likely to die early and happier",
+    "why": "已有 are，后面填三个描述 these people 的表语。开头的 Compared with 给出比较对象，三处都要保留比较意义。",
+    "mapping": [
+     [
+      "更健康",
+      "healthier",
+      "比较级表语"
+     ],
+     [
+      "不容易早逝",
+      "less likely to die early",
+      "用 less 表示可能性较低"
+     ],
+     [
+      "更加快乐",
+      "happier",
+      "与 healthier 并列"
+     ]
+    ]
+   },
+   {
+    "n": 62,
+    "stem": "I understand the two factors that contributed to my downfall: ________________（缺乏职业目标和缺乏自信）.",
+    "answerText": "I understand the two factors that contributed to my downfall: a lack of career goals and a lack of self-confidence.",
+    "fill": "a lack of career goals and a lack of self-confidence",
+    "why": "冒号后具体列出 the two factors，两个名词短语并列。lack 作名词，后面的 of 分别接缺少的东西。",
+    "mapping": [
+     [
+      "缺乏职业目标",
+      "a lack of career goals",
+      "第一个因素"
+     ],
+     [
+      "和缺乏自信",
+      "and a lack of self-confidence",
+      "and 引出第二个因素"
+     ]
+    ]
+   },
+   {
+    "n": 63,
+    "stem": "My parents taught me not to take what’s not mine. I’ve always tried to ________________（教育我的子女同样的价值观）.",
+    "answerText": "My parents taught me not to take what’s not mine. I’ve always tried to teach my children the same values.",
+    "fill": "teach my children the same values",
+    "why": "已有 tried to，应从动词原形 teach 开始。按“教某人某事”的顺序先放子女，再放价值观。",
+    "mapping": [
+     [
+      "教育",
+      "teach",
+      "不定式的动词原形"
+     ],
+     [
+      "我的子女",
+      "my children",
+      "接受教育的人"
+     ],
+     [
+      "同样的价值观",
+      "the same values",
+      "传授的内容"
+     ]
+    ]
+   },
+   {
+    "n": 64,
+    "stem": "I don’t know why you’re so concerned. ________________（这毕竟不是你的问题）.",
+    "answerText": "I don’t know why you’re so concerned. After all, it isn’t your problem.",
+    "fill": "After all, it isn’t your problem",
+    "why": "这是一句独立的话。用 it 指代对方担心的事，isn’t 作否定谓语，after all 在句首点明说话理由。",
+    "mapping": [
+     [
+      "毕竟",
+      "After all",
+      "评注整句话"
+     ],
+     [
+      "这不是你的问题",
+      "it isn’t your problem",
+      "主语、系动词、表语"
+     ]
+    ]
+   },
+   {
+    "n": 65,
+    "stem": "For such a big house the price is fairly low. But you’ve got to ________________（考虑维修所需要的钱）.",
+    "answerText": "For such a big house the price is fairly low. But you’ve got to take into account the money needed for repairs.",
+    "fill": "take into account the money needed for repairs",
+    "why": "got to 后用动词原形。take into account 表示“考虑到”，needed 后置修饰 money，表示修理所需的款项。",
+    "mapping": [
+     [
+      "考虑",
+      "take into account",
+      "与 got to 衔接"
+     ],
+     [
+      "所需要的钱",
+      "the money needed",
+      "过去分词修饰 money"
+     ],
+     [
+      "维修",
+      "for repairs",
+      "交代钱的用途"
+     ]
+    ]
+   }
+  ],
+  "directions": "把括号内的中文译成英语，补全句子。"
+ },
+ {
+  "id": "e2c",
+  "title": "英译汉",
+  "topic": "拍电影和电视直播",
+  "paragraphs": [
+   "Mary was very fond of television, so when she met a young man who worked for a television company, she was very interested and asked him a lot of questions. She discovered that he had also worked for a film company, 66. so she asked him whether there was any difference between film work and television work.",
+   "“Well,” answered the young man, “there is one very big difference. 67. If someone makes a mistake while a film is being made, it is possible to stop and do the scene again. In fact, one can do it over and over again a lot of times. Mistakes waste time, money and film, but the audience who see the film when it is finished don’t know that anything went wrong. In a live television show, on the other hand, the audience can see any mistakes that are made.”",
+   "“I can tell you a story about that, 68. One day, a live television show was going on, and one of the actors was supposed to have been shot. He fell to the ground, and the camera moved somewhere else to allow time for me to run out with a bottle of tomato sauce to pour on to him to look like blood. But unfortunately the cameras turned back to him before I had finished, 69. and the people saw me pouring the sauce on to the man.”",
+   "“Oh, how terrible!” Mary said. “And what did you do?”",
+   "“Well”, answered the young man, “our television director is a very strict man. 70. If anyone makes a mistake, he fires him at once. So I just had to pretend that this was part of the story and eat the man.”"
+  ],
+  "questions": [
+   {
+    "n": 66,
+    "stem": "so she asked him whether there was any difference between film work and television work.",
+    "answerText": "于是，她问他，拍电影和做电视节目有什么不同。",
+    "why": "so 承接她得知对方曾在电影公司工作的上文。whether 引导 ask 后的间接问句，用中文自然的询问口吻承接。",
+    "mapping": [
+     [
+      "so she asked him",
+      "于是她问他",
+      "结果与主句"
+     ],
+     [
+      "whether there was any difference",
+      "有没有不同",
+      "间接问句"
+     ],
+     [
+      "between film work and television work",
+      "拍电影和做电视节目之间",
+      "比较双方"
+     ]
+    ]
+   },
+   {
+    "n": 67,
+    "stem": "If someone makes a mistake while a film is being made, it is possible to stop and do the scene again.",
+    "answerText": "如果有人在拍电影时出了错，就可以停下来把这场戏再拍一遍。",
+    "why": "先安放 while 引出的拍摄背景，再说明犯错这一条件。it 是形式主语，真正可行的事是停拍和重拍。",
+    "mapping": [
+     [
+      "while a film is being made",
+      "在拍电影时",
+      "进行时被动转主动说法"
+     ],
+     [
+      "If someone makes a mistake",
+      "如果有人出了错",
+      "条件"
+     ],
+     [
+      "it is possible to stop and do the scene again",
+      "就可以停下来把这场戏再拍一遍",
+      "两个并列动作"
+     ]
+    ]
+   },
+   {
+    "n": 68,
+    "stem": "One day, a live television show was going on, and one of the actors was supposed to have been shot.",
+    "answerText": "有一天，一场电视直播正在进行。按剧情，其中一名演员这时应该已经中枪了。",
+    "why": "前半句交代直播背景。was supposed to have been shot 表示按剧本此时应已中枪，用“按剧情”交代 supposed 的语境含义。",
+    "mapping": [
+     [
+      "One day, a live television show was going on",
+      "有一天，一场电视直播正在进行",
+      "时间加背景"
+     ],
+     [
+      "one of the actors",
+      "其中一名演员",
+      "第二个分句主语"
+     ],
+     [
+      "was supposed to have been shot",
+      "按剧情应该已经中枪了",
+      "不定式完成被动"
+     ]
+    ]
+   },
+   {
+    "n": 69,
+    "stem": "and the people saw me pouring the sauce on to the man.",
+    "answerText": "结果观众看到我正往那个男人身上倒番茄酱。",
+    "why": "people 指看直播的观众。see somebody doing 着眼于亲眼看见正在发生的动作。sauce 指上文提到的 tomato sauce。",
+    "mapping": [
+     [
+      "and the people saw me",
+      "结果观众看到我",
+      "接续前面镜头转回的情节"
+     ],
+     [
+      "pouring the sauce",
+      "正倒番茄酱",
+      "分词说明 me 在做什么"
+     ],
+     [
+      "on to the man",
+      "往那个男人身上",
+      "动作去向"
+     ]
+    ]
+   },
+   {
+    "n": 70,
+    "stem": "If anyone makes a mistake, he fires him at once.",
+    "answerText": "如果有人犯了错，他就会立刻把那个人解雇。",
+    "why": "if 在前给出条件，he 指导演，him 指犯错的人。电影行业语境中 fire somebody 指辞退某人。",
+    "mapping": [
+     [
+      "If anyone makes a mistake",
+      "如果有人犯错",
+      "条件从句"
+     ],
+     [
+      "he fires him",
+      "导演就把那个人解雇",
+      "区分两个代词所指"
+     ],
+     [
+      "at once",
+      "立刻",
+      "时间状语"
+     ]
+    ]
+   }
+  ],
+  "directions": "结合文章上下文，将第 66—70 题对应的英文译成中文。"
+ },
+ {
+  "id": "writing",
+  "title": "写作",
+  "topic": "谁对年轻人的影响更大",
+  "essayTitle": "The Most Important Influence on Young Adults",
+  "prompt": [
+   "Directions: For this part, you are allowed 30 minutes to write a composition on the topic The Most Important Influence on Young Adults. You should write about 120 words following the Chinese outline given below.",
+   "（1）有些人认为父母对年轻人的影响较大，也有些人认为朋友对年轻人的影响较大",
+   "（2）我的看法"
+  ],
+  "plan": [
+   {
+    "title": "确定比较对象",
+    "body": "把父母与朋友放在同一个判断标准下。范文选“作日常决定时，谁的做法更容易影响我”作为标准，再明确自己的答案。"
+   },
+   {
+    "title": "用一件事呈现影响",
+    "body": "以课堂上答错题为起点，写朋友怎样主动求教，自己如何跟着改变。故事的重点是行为发生了什么变化。"
+   },
+   {
+    "title": "收束自己的立场",
+    "body": "简短交代父母在价值观上的作用，最后点明年轻人常与朋友共同面对眼前的问题，呼应标题中的 important。"
+   }
+  ],
+  "model": [
+   [
+    {
+     "en": "Parents help children decide what is right from an early age, and those lessons can last for years.",
+     "zh": "父母从孩子很小时就帮助他们分辨是非，这些教导可以影响他们许多年。",
+     "analysis": "Parents help children decide 是“帮助某人做某事”。what is right 作 decide 的宾语。and 连接第二个主句，those lessons 指父母的教导。"
+    },
+    {
+     "en": "Yet when young adults make everyday choices, I think their friends often have the stronger influence.",
+     "zh": "不过，年轻人在作日常选择时，我认为朋友的影响往往更大。",
+     "analysis": "先读主句 I think。其后省略 that 的宾语从句中，their friends 是主语。when 从句限定这里讨论的选择场景。"
+    }
+   ],
+   [
+    {
+     "en": "I once got a question wrong in class and decided to keep quiet for the rest of the week.",
+     "zh": "有一次我在课堂上答错问题，决定那一周剩下的时间都不再开口。",
+     "analysis": "I 后接并列谓语 got 和 decided。get a question wrong 指答错题，for the rest of the week 表示持续时间。"
+    },
+    {
+     "en": "My friend made a similar mistake, but she went straight to the teacher after class.",
+     "zh": "我的朋友也犯了类似的错，但她一下课就直接去找老师。",
+     "analysis": "but 连接两个主句，对照两个人的反应。straight 在 went 后作副词，意为“径直”。"
+    },
+    {
+     "en": "The next time I was confused, I followed her example and finally understood the lesson.",
+     "zh": "下一次我感到困惑时，我照着她的做法去问，终于弄懂了那堂课。",
+     "analysis": "The next time 引出时间从句。主句 I followed ... and finally understood ... 用两个动作写出改变和结果。"
+    }
+   ],
+   [
+    {
+     "en": "My parents had always told me to ask for help.",
+     "zh": "父母以前一直告诉我，有困难就要开口求助。",
+     "analysis": "My parents 是主语，had told 是过去完成时，表示嘱咐早于这次课堂经历。tell somebody to do 表示让某人做某事。"
+    },
+    {
+     "en": "Seeing someone my age do it gave me the courage to act on their advice.",
+     "zh": "看到同龄人真的这么做，我才有了勇气，把父母的建议付诸行动。",
+     "analysis": "Seeing someone my age do it 整体作主语，谓语是 gave。see somebody do 表示见到某人做某事，their advice 指父母的建议。"
+    },
+    {
+     "en": "That is why I put friends first when it comes to the decisions we make each day.",
+     "zh": "所以，谈到每天具体要作的决定，我把朋友的影响排在第一位。",
+     "analysis": "That is why ... 由例子引出结论。when it comes to 后接名词短语 decisions，we make each day 是省略关系词的定语从句。"
+    }
+   ]
+  ]
+ }
+]

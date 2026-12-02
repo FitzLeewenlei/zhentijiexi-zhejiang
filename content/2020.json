@@ -1,0 +1,1225 @@
+[
+ {
+  "id": "r1",
+  "title": "阅读理解",
+  "paragraphs": [
+   "Three billion people, around 40% of the world’s population, use online social media and are spending an average of two hours every day sharing, liking, tweeting and updating on these platforms, according to some reports. That breaks down to around half a million tweets and Snapchat photos shared every minute. With social media playing such a big part in our lives, could we be sacrificing our mental health and well-being as well as our time? Since social media is relatively new to us, conclusive findings are limited. Actually, this is a fast-growing area of research, and clues are beginning to appear. Here are some of the findings:",
+   "MOOD",
+   "A good or bad mood may spread between people on social media, according to researchers from the University of California.",
+   "ANXIETY",
+   "Researchers have looked at general anxiety caused by social media, such as feelings of restlessness and worry, and trouble sleeping and concentrating. A study published in the journal Computers and Human Behavior found that people who report using seven or more social media platforms were more than three times as likely as people using less than two platforms to have high levels of anxiety. However, it’s unclear how social media causes anxiety.",
+   "SLEEP",
+   "Humans used to spend their evenings in darkness, but now we’re surrounded by artificial lighting all day and night. Research has found that this can reduce the body’s production of the hormone melatonin which helps sleep.",
+   "ADDICTION",
+   "A few researchers point out that social media addiction may be harder to resist than cigarettes and alcohol.",
+   "It’s clear that in many areas, not enough is known yet to draw many strong conclusions. However, the evidence does point one way: social media affects people differently, depending on pre-existing conditions and personality traits."
+  ],
+  "questions": [
+   {
+    "n": 1,
+    "stem": "How many hours do people spend online on average?",
+    "options": {
+     "A": "Two.",
+     "B": "Three.",
+     "C": "Four.",
+     "D": "Five."
+    },
+    "a": "A",
+    "quote": "Three billion people, around 40% of the world’s population, use online social media and are spending an average of two hours every day sharing, liking, tweeting（发推文） and updating on these platforms, according to some reports.",
+    "why": "题干问每天平均上网几小时，an average of 后面的 two hours 是时长。",
+    "reject": {
+     "B": "three billion 是使用人数，不是小时数。",
+     "C": "40% 是这些人占全球人口的比例。",
+     "D": "原文没有说平均每天五小时。"
+    }
+   },
+   {
+    "n": 2,
+    "stem": "What does the study in Computers and Human Behavior find about people using more social media?",
+    "options": {
+     "A": "They suffer more from anxiety.",
+     "B": "They become more absent-minded.",
+     "C": "They suffer less from troubled sleep.",
+     "D": "They become more friendly to others."
+    },
+    "a": "A",
+    "quote": "A study published in the journal Computers and Human Behavior found that people who report using seven or more social media platforms were more than three times as likely as people using less than two platforms to have high levels of anxiety.",
+    "why": "研究把使用七个以上平台的人与使用不到两个平台的人作比较。前一组出现高度焦虑的可能性更高，正对应 suffer more from anxiety。",
+    "reject": {
+     "B": "注意力难集中属于前面举的一般症状，特定研究比较的是焦虑水平。",
+     "C": "原文没有得出平台越多，睡眠问题越少的结论。",
+     "D": "研究没有衡量人们是否更友善。"
+    }
+   },
+   {
+    "n": 3,
+    "stem": "The underlined word “this” in Paragraph Four probably refers to ________.",
+    "options": {
+     "A": "daylight",
+     "B": "artificial lighting",
+     "C": "melatonin",
+     "D": "social media"
+    },
+    "a": "B",
+    "quote": "Humans used to spend their evenings in darkness, but now we’re surrounded by artificial lighting all day and night.",
+    "why": "先说现在日夜都有人造光，再说 this 会减少有助入睡的褪黑素。代词承接的是前一句的人造光照。",
+    "reject": {
+     "A": "上一句说的是夜间生活环境的改变，没有把原因归于日光。",
+     "C": "褪黑素是产量减少的物质，不能同时充当这里的原因。",
+     "D": "社交媒体是全文话题，这两句直接谈到的因素是人工光照。"
+    }
+   },
+   {
+    "n": 4,
+    "stem": "Social media affects people differently, depending on ________.",
+    "options": {
+     "A": "understanding of social media",
+     "B": "the social media platforms used",
+     "C": "the time spent on social media",
+     "D": "pre-conditions and characters"
+    },
+    "a": "D",
+    "quote": "However, the evidence does point one way: social media affects people differently, depending on pre-existing conditions and personality traits.",
+    "why": "depending on 后面直接列出两项条件。pre-existing conditions 对应 pre-conditions，personality traits 对应 characters。",
+    "reject": {
+     "A": "句中没有提到了解社交媒体的深浅。",
+     "B": "平台数是前面单项焦虑研究的变量，末段没有说是哪种平台决定整体影响。",
+     "C": "时长出现于开头的使用统计，不是此处列出的个体差异。"
+    }
+   },
+   {
+    "n": 5,
+    "stem": "What is the theme of this passage?",
+    "options": {
+     "A": "Why people go online.",
+     "B": "Who uses social platforms.",
+     "C": "How many people go online every day.",
+     "D": "How online activities affect mental health."
+    },
+    "a": "D",
+    "quote": "With social media playing such a big part in our lives, could we be sacrificing our mental health and well-being as well as our time?",
+    "why": "开头提出心理健康问题，随后从情绪、焦虑、睡眠和成瘾四方面举证。这些内容共同回答网络活动怎样影响心理健康。",
+    "reject": {
+     "A": "没有解释人们为什么开始上网。",
+     "B": "使用者人数用于引入话题，后文没有按人群介绍平台用户。",
+     "C": "数量只是开头背景，不能覆盖四项研究结果。"
+    }
+   }
+  ],
+  "topic": "社交媒体与心理健康"
+ },
+ {
+  "id": "r2",
+  "title": "阅读理解",
+  "paragraphs": [
+   "Antibiotics are one of the miracles of modern medicine. They have saved countless lives. But there’s another side to them. The bacteria that live in our body have learned how to outwit many of our most powerful antibiotics. These drug-resistant bacteria are called superbugs.",
+   "Here’s how a bug becomes a superbug. When you take in antibiotic, there could be some bacteria that know how to resist that antibiotic. Those smart bacteria are the ones that survive antibiotics and they flourish. And that’s when you get a sharp increase of superbugs. And the more we take antibiotics, the more chances the bacteria have to become resistant to them.",
+   "So, in the words of the latest CDC (Center for Disease Control) report, some miracle drugs no longer perform miracles, but it did come with some good news. The report says the number of deaths and infections caused by germs that resist antibiotics is decreasing. It dropped 18 percent between 2013 and now. And the number of infections caught in hospitals is down.",
+   "The bad news, according to the CDC, is that there are still too many germs that resist antibiotics, and that they can be caught anywhere in the community. The report says the answer isn’t in developing more powerful antibiotics, but in using them less often. The CDC estimates that as many as one-third of the antibiotic prescriptions given in emergency rooms and doctors’ offices aren’t needed. But it doesn’t entirely blame doctors for this, because it can be hard for them to tell when someone has a bacterial infection, or which antibiotics could be good."
+  ],
+  "questions": [
+   {
+    "n": 6,
+    "stem": "According to the passage, what have saved many lives?",
+    "options": {
+     "A": "Operations.",
+     "B": "Miracles.",
+     "C": "Antibiotics.",
+     "D": "Germs."
+    },
+    "a": "C",
+    "quote": "They have saved countless lives.",
+    "why": "They 承接前一句的 Antibiotics，问“什么挽救了许多生命”，把代词还原即可。",
+    "reject": {
+     "A": "首段没有提到手术。",
+     "B": "miracles 是对抗生素的赞誉，并非另一个救命的东西。",
+     "D": "细菌是治疗对象，文中未说它们救人。"
+    }
+   },
+   {
+    "n": 7,
+    "stem": "The underlined word“flourish” in Paragraph Two probably means ________.",
+    "options": {
+     "A": "develop quickly",
+     "B": "decrease sharply",
+     "C": "die suddenly",
+     "D": "run slowly"
+    },
+    "a": "A",
+    "quote": "Those smart bacteria are the ones that survive antibiotics and they flourish.",
+    "why": "前半句说耐药菌能存活，下一句说超级细菌数量急增。中间的 flourish 就是存活后迅速繁殖、壮大。",
+    "reject": {
+     "B": "decrease 与后面的 sharp increase 方向相反。",
+     "C": "能 survive 排除了突然死亡。",
+     "D": "句意谈数量，不涉及运动或奔跑速度。"
+    }
+   },
+   {
+    "n": 8,
+    "stem": "The number of deaths and infections caused by germs that resist antibiotics dropped ________",
+    "options": {
+     "A": "one third",
+     "B": "one half",
+     "C": "18 percent",
+     "D": "81 percent"
+    },
+    "a": "C",
+    "quote": "It dropped 18 percent between 2013 and now.",
+    "why": "It 指前一句的耐药菌所致死亡和感染数量，报告给出的下降幅度是 18%。",
+    "reject": {
+     "A": "三分之一是下文估算的不必要抗生素处方比例。",
+     "B": "文中没有给这项变化一半的幅度。",
+     "D": "81% 把 18 的数位颠倒了。"
+    }
+   },
+   {
+    "n": 9,
+    "stem": "According to the CDC report, how should we deal with the antibiotics—resistant germs?",
+    "options": {
+     "A": "Giving better prescriptions.",
+     "B": "Using antibiotics less often.",
+     "C": "Catching germs in the community.",
+     "D": "Developing more powerful antibiotics."
+    },
+    "a": "B",
+    "quote": "The report says the answer isn’t in developing more powerful antibiotics, but in using them less often.",
+    "why": "报告把应对重点放在 using them less often，即减少抗生素的使用频率。",
+    "reject": {
+     "A": "处方问题是报告随后举的例子，选项没有说出报告明确提出的减少用药。",
+     "C": "catch germs 在段中指社区里也会染上病菌，并非应对措施。",
+     "D": "文中明确排除了依靠开发更强抗生素的办法。"
+    }
+   },
+   {
+    "n": 10,
+    "stem": "What is the main idea of this passage?",
+    "options": {
+     "A": "We should use as many antibiotics as possible.",
+     "B": "Antibiotics are effective despite drug-resistant germs.",
+     "C": "Antibiotics are the greatest invention in human history.",
+     "D": "Antibiotics have more positive aspects than negative effects."
+    },
+    "a": "B",
+    "quote": "So, in the words of the latest CDC (Center for Disease Control) report, some miracle drugs no longer perform miracles, but it did come with some good news.",
+    "why": "先肯定救命作用，再说明耐药性让部分药物失去效力，最后主张减少不必要的使用。四项中 B 最能兼顾药效和耐药问题，effective 不表示所有药对所有菌都有效。",
+    "reject": {
+     "A": "大量用药会给耐药菌更多生存机会，与建议相反。",
+     "C": "文章没有把它与人类历史上的其他发明作最高级比较。",
+     "D": "文章没有衡量利弊孰多，下文重在耐药与合理用药。"
+    }
+   }
+  ],
+  "topic": "抗生素与耐药菌"
+ },
+ {
+  "id": "r3",
+  "title": "阅读理解",
+  "paragraphs": [
+   "New research suggests that planting trees and other plants near factories could reduce pollution by almost one-third. The addition of plant life may even cost less and be more effective than technology designed to cut pollution, a new study found. The findings were reported in the publication Environmental Science Technology. The lead author of the study was Bhavik Bakshi, a professor at Ohio State University.",
+   "Bakshi and other researchers collected data about air pollution and plant life in 48 of the 50 American states. They studied public records from every state other than Alaska and Hawaii. The study attempted to show how the vegetation could reduce the most common pollutants from industrial areas, including the production of energy from coal, oil and gas.",
+   "The researches found that restoring vegetation to land cover could cut air pollution levels an average of 27 percent in the areas studied. They also found that in 75 percent of the areas, it would cost less to use plants and trees to reduce air pollution than to add new air cleaning technology.",
+   "Bakshi said that nature-based methods could result in “win-win” solutions that save money and are better for the environment. It found that only one piece of equipment was estimated to be more cost-effective than trees and plants. The device is an industrial boiler.",
+   "The study did not identify which kinds of trees or plants would be best at reducing air pollution. But Barshi said the kind of vegetation likely would make a difference in air quality and that further study is needed.",
+   "The researchers predicted that the addition of trees and plants could help lower air pollution levels in both cities and rural area. However, success rates would differ widely depending on how much land was available and current air quality levels."
+  ],
+  "questions": [
+   {
+    "n": 11,
+    "stem": "How did the researchers conduct the research?",
+    "options": {
+     "A": "They gave up the out-dated public records",
+     "B": "They gathered information on pollution and plants.",
+     "C": "They did experiments in the Ohio State University.",
+     "D": "They studied data on technology in science journals"
+    },
+    "a": "B",
+    "quote": "Bakshi and other researchers collected data about air pollution and plant life in 48 of the 50 American states.",
+    "why": "问研究方法。collected data 就是 gathered information，收集的两类数据分别为空气污染和植物。",
+    "reject": {
+     "A": "他们查阅了各州公开记录，文中没有说放弃旧资料。",
+     "C": "大学是主要作者的任职单位，未说在大学做实验。",
+     "D": "期刊发表研究结果；文中指明数据来自各州的公开记录。"
+    }
+   },
+   {
+    "n": 12,
+    "stem": "________ could cut air pollutant levels.",
+    "options": {
+     "A": "Expanding rural areas",
+     "B": "Developing Alaska and Hawaii",
+     "C": "Producing more coal, oil and gas",
+     "D": "Bringing back vegetation to land cover"
+    },
+    "a": "D",
+    "quote": "The researches found that restoring vegetation to land cover could cut air pollution levels an average of 27 percent in the areas studied.",
+    "why": "谓语 could cut 的主语就是 restoring vegetation to land cover，即恢复地表植被。",
+    "reject": {
+     "A": "文中说城市和农村都可能受益，没有建议扩大农村面积。",
+     "B": "阿拉斯加和夏威夷恰好未被纳入该项研究。",
+     "C": "煤、石油和天然气生产是可能的污染来源。"
+    }
+   },
+   {
+    "n": 13,
+    "stem": "What is more cost-effective than trees and plants?",
+    "options": {
+     "A": "New energy",
+     "B": "An industrial boiler",
+     "C": "The nature—based method",
+     "D": "New cleaning technology"
+    },
+    "a": "B",
+    "quote": "The device is an industrial boiler.",
+    "why": "上一句把比较范围缩到一件设备，the device 随即指明是 industrial boiler。",
+    "reject": {
+     "A": "文中没有把新能源列作这件设备。",
+     "C": "基于自然的办法包含利用树木，本句问的是与树木相比的设备。",
+     "D": "笼统的清洁技术范围过大，文中只点出一个例外。"
+    }
+   },
+   {
+    "n": 14,
+    "stem": "The underlined phrase “make a difference” in Paragraph Five probably means ________",
+    "options": {
+     "A": "be effective",
+     "B": "productive",
+     "C": "take place",
+     "D": "stand out"
+    },
+    "a": "A",
+    "quote": "But Barshi said the kind of vegetation likely would make a difference in air quality and that further study is needed.",
+    "why": "前句说尚未确定哪种树最能减少污染，此处推测植被的种类会影响空气质量。四项中 be effective 最接近“起作用”。",
+    "reject": {
+     "B": "productive 偏重生产或产出，句中问对空气质量有无作用。",
+     "C": "take place 表示事情发生，不能表达产生影响。",
+     "D": "stand out 指显眼突出，未体现植被与空气质量的关系。"
+    }
+   },
+   {
+    "n": 15,
+    "stem": "What does the passage mainly tell us?",
+    "options": {
+     "A": "New technology can benefit the environment",
+     "B": "Air pollution has worsened in the United States",
+     "C": "Adding plant life cuts pollution and reduces cost",
+     "D": "Different trees contribute differently to the environment"
+    },
+    "a": "C",
+    "quote": "The addition of plant life may even cost less and be more effective than technology designed to cut pollution, a new study found.",
+    "why": "首段把减少污染和成本较低并列，后文用污染水平降低 27%、许多地区成本更低来支持这两个判断。",
+    "reject": {
+     "A": "新技术是用于比较的对象，主角是植物。",
+     "B": "没有给出美国污染以往与现在的对比。",
+     "D": "树种差异属于待研究的问题，不能概括全文结论。"
+    }
+   }
+  ],
+  "topic": "植被如何减轻污染"
+ },
+ {
+  "id": "r4",
+  "title": "阅读理解",
+  "paragraphs": [
+   "Social scientists believe that names influence personality, how we’re perceived, and even our physical appearances. In turn, our appearances impact how other people perceive us, which again affects how we feel and see ourselves. Psychologists believe there’s a relationship between internals and externals that shapes us.",
+   "Recently, researchers from Hebrew University in Jerusalem decided to test whether stereotypes and labels have an effect on physical appearance. That is to say, they wanted to find out if the name a person is given at birth influences later physicality.",
+   "The study hypothesized that this early label marks all those who bear the same name similarly, so much so that other people can match name to face based on expectations of how someone with a certain name is likely to look. In other words, name stereotypes show physically in facial appearance. The research team found that both people and computers could pick the right name for a given face with more accuracy than would result from chance. That means common ideas of how a person with a certain name would look were correct—there was a “right” name for a type of face.",
+   "Face-name matching likely works on many levels, the study suggests. Because we have shared ideas of what names mean, people with those names may “grow into” them by adapting expected behavior, facial expressions, and looks, and others will also have certain expectations. Say your name is Rose. Social expectations may direct you to act womanly, smile gently, wear dresses, and grow your hair long. This is perhaps unconsciously expected more of a woman named for a flower than one who goes by Alex, a name that in the US is common for males and females. Alex may feel freer to bend gender stereotypes than Rose."
+  ],
+  "questions": [
+   {
+    "n": 16,
+    "stem": "Part of the job of a psychologist might be to study ________.",
+    "options": {
+     "A": "how to improve people’s behavior",
+     "B": "how to change people’s appearances",
+     "C": "the relationship between mind and behavior",
+     "D": "the relationship between knowledge and looks"
+    },
+    "a": "C",
+    "quote": "Psychologists believe there’s a relationship between internals and externals that shapes us.",
+    "why": "心理学家研究内在感受与外在表现之间的关系。mind 对应内部心理，behavior 对应外在表现，因此 C 最贴切。",
+    "reject": {
+     "A": "文中讲研究内外关系，没有描述改进行为的方法。",
+     "B": "没有说心理学家负责改变外貌。",
+     "D": "knowledge 是知识，不等于这里的心理感受和自我看法。"
+    }
+   },
+   {
+    "n": 17,
+    "stem": "The underlined word “hypothesized” in Paragraph Three probably means ________",
+    "options": {
+     "A": "supposed",
+     "B": "displayed",
+     "C": "doubted",
+     "D": "opposed"
+    },
+    "a": "A",
+    "quote": "The study hypothesized that this early label marks all those who bear the same name similarly, so much so that other people can match name to face based on expectations of how someone with a certain name is likely to look.",
+    "why": "先提出名字可能在外貌上留下共同印记，随后才用配对结果检验。这种事前提出的设想就是 suppose。",
+    "reject": {
+     "B": "display 是展示，不能表达提出待检验的假设。",
+     "C": "研究者提出了这一可能，并没有表示怀疑。",
+     "D": "oppose 表示反对，和后面检验该设想不合。"
+    }
+   },
+   {
+    "n": 18,
+    "stem": "What does the example about the names of Rose and Alex indicate?",
+    "options": {
+     "A": "Men and women are affected differently by their names.",
+     "B": "A girl with a boy’s name and behavior.",
+     "C": "There is little relationship between one’s name and behavior.",
+     "D": "Shared ideas of names may influence how we look and behave."
+    },
+    "a": "D",
+    "quote": "Because we have shared ideas of what names mean, people with those names may “grow into” them by adapting expected behavior, facial expressions, and looks, and others will also have certain expectations.",
+    "why": "Rose 和 Alex 两例把抽象观点具体化：人们对名字有共同联想，当事人可能据此调整穿着、表情和举止。",
+    "reject": {
+     "A": "例子比较的是两个名字引发的期待，没有比较全体男女。",
+     "B": "Alex 是男女都可能使用的名字，例子不等同于一个女孩具有男孩的行为。",
+     "C": "作者用例子说明可能有联系，little relationship 把方向说反了。"
+    }
+   },
+   {
+    "n": 19,
+    "stem": "What is the author’s attitude towards the study?",
+    "options": {
+     "A": "Pleased.",
+     "B": "Unbelieving.",
+     "C": "Surprised.",
+     "D": "Objective."
+    },
+    "a": "D",
+    "quote": "The research team found that both people and computers could pick the right name for a given face with more accuracy than would result from chance.",
+    "why": "作者交代假设、方法和结果，并用 likely、may 等词保留推断的限度。这种转述研究的口吻支持 objective。",
+    "reject": {
+     "A": "没有表达对结果的高兴或满意。",
+     "B": "没有质疑研究结果的可靠性。",
+     "C": "没有出现表示惊讶的语气或评价。"
+    }
+   },
+   {
+    "n": 20,
+    "stem": "What is the main idea of the passage?",
+    "options": {
+     "A": "A good name may bring good luck.",
+     "B": "Your name might influence your appearance.",
+     "C": "People name babies according to their appearances.",
+     "D": "Some names are more proper for women than others."
+    },
+    "a": "B",
+    "quote": "That is to say, they wanted to find out if the name a person is given at birth influences later physicality.",
+    "why": "研究明确询问出生时得到的名字会不会影响日后外貌，后面的配对实验和名字举例都在回答它。",
+    "reject": {
+     "A": "全文没有讨论运气。",
+     "C": "研究探讨名字可能怎样影响外貌，C 将方向倒置。",
+     "D": "文中举到性别期待，但没有评判什么名字更适合女性。"
+    }
+   }
+  ],
+  "topic": "名字会影响外貌吗"
+ },
+ {
+  "id": "gap",
+  "title": "七选五",
+  "topic": "怎样提高睡眠效率",
+  "paragraphs": [
+   "Do you often feel tired in the morning even though you’ve been in bed for seven or eight hours the night before? Like many people, you are not sleeping as much as you think you are. {{21}} There is no specific number for efficiency that’s been proven as linked to poor health. However, according to a New York Times report about sleep quality, some experts estimate a rough number of 85 percent or above as a decent place to be.",
+   "{{22}} Avoid blue light at night. Short wavelength blue light, sent out by the sun and by the screens of computers, I-Pads and smart-phones, makes you feel more alert. Blue light tells your brain it’s daytime. {{23}} You can also try installing apps that can filter blue light on your devices.",
+   "{{24}} Go to bed and wake up at relatively the same time. Consistency is key to a good night’s sleep, especially when it comes to waking up. When you have a regular wake-up time, your brain gets used to this and moves through the sleep cycle in preparation for you to feel rested and alert at your wakeup time. Roughly an hour before you wake, hormone levels increase gradually, causing you to become more alert.",
+   "Take naps. One of the biggest peaks in melatonin production happens during the 1 to 3 pm time frame. {{25}} If you aren’t getting enough sleep at night, you’re likely to feel an overwhelming desire to sleep in the afternoon. When this happens, you’re better off taking a short nap than resorting to caffeine or strong tea to keep you awake. A short nap will give you the rest you need to get through the rest of the afternoon, and you’ Il sleep much better in the evening than if you take a long afternoon nap."
+  ],
+  "options": {
+   "A": "Keep a consistent sleep schedule.",
+   "B": "“Sleep efficiency” is the percentage of time you actually sleep.",
+   "C": "In other words, you feel most sleepy in the morning.",
+   "D": "It explains why most people feel sleepy in the afternoon.",
+   "E": "People find that it is difficult to sleep well.",
+   "F": "Here are some tips for improving sleep efficiency.",
+   "G": "Turn off your computers and phones before bed."
+  },
+  "questions": [
+   {
+    "n": 21,
+    "a": "B",
+    "quote": "There is no specific number for efficiency that’s been proven as linked to poor health.",
+    "why": "前面说躺在床上的时间比真正睡着的时间长，空后突然用 efficiency 并讨论 85%。B 先界定“睡眠效率”是实际睡着的时间比例，这个百分数才有意义。",
+    "reject": {
+     "A": "A 要求保持规律作息，与第 24 空的固定就寝和起床时间直接对应。",
+     "C": "C 的 in the morning 与文章提到的 1 to 3 pm 不一致，文中也没有把清晨说成最困的时候。",
+     "D": "D 解释为何下午犯困，只有第 25 空前刚交代褪黑素在下午达到高峰。",
+     "E": "E 只是泛谈睡不好，不能补出效率的定义，也不能提出一项有下文支撑的建议。",
+     "F": "F 领起一整组改善效率的方法，位于第 22 空、第一项建议之前。",
+     "G": "G 针对电脑和手机蓝光，应接第 23 空关于屏幕发光的解释。"
+    }
+   },
+   {
+    "n": 22,
+    "a": "F",
+    "quote": "Avoid blue light at night.",
+    "why": "空后开始列举避开蓝光、固定作息和小睡等做法，F 从讨论睡眠效率转入改善它的具体建议，能够领起下文各段。",
+    "reject": {
+     "A": "A 要求保持规律作息，与第 24 空的固定就寝和起床时间直接对应。",
+     "B": "B 界定睡眠效率的含义，是第 21 空从卧床时长过渡到百分比所需要的概念。",
+     "C": "C 的 in the morning 与文章提到的 1 to 3 pm 不一致，文中也没有把清晨说成最困的时候。",
+     "D": "D 解释为何下午犯困，只有第 25 空前刚交代褪黑素在下午达到高峰。",
+     "E": "E 只是泛谈睡不好，不能补出效率的定义，也不能提出一项有下文支撑的建议。",
+     "G": "G 针对电脑和手机蓝光，应接第 23 空关于屏幕发光的解释。"
+    }
+   },
+   {
+    "n": 23,
+    "a": "G",
+    "quote": "You can also try installing apps that can filter blue light on your devices.",
+    "why": "前面指出电脑、手机屏幕的蓝光让人保持清醒，后面的 also 表示“还可以”安装过滤软件。G 先给出睡前关闭这些设备的第一种办法。",
+    "reject": {
+     "A": "A 要求保持规律作息，与第 24 空的固定就寝和起床时间直接对应。",
+     "B": "B 界定睡眠效率的含义，是第 21 空从卧床时长过渡到百分比所需要的概念。",
+     "C": "C 的 in the morning 与文章提到的 1 to 3 pm 不一致，文中也没有把清晨说成最困的时候。",
+     "D": "D 解释为何下午犯困，只有第 25 空前刚交代褪黑素在下午达到高峰。",
+     "E": "E 只是泛谈睡不好，不能补出效率的定义，也不能提出一项有下文支撑的建议。",
+     "F": "F 领起一整组改善效率的方法，位于第 22 空、第一项建议之前。"
+    }
+   },
+   {
+    "n": 24,
+    "a": "A",
+    "quote": "Go to bed and wake up at relatively the same time.",
+    "why": "段内反复说 same time、regular wake-up time。A 用 consistent sleep schedule 概括这些做法，随后整段再解释按时醒来的原因。",
+    "reject": {
+     "B": "B 界定睡眠效率的含义，是第 21 空从卧床时长过渡到百分比所需要的概念。",
+     "C": "C 的 in the morning 与文章提到的 1 to 3 pm 不一致，文中也没有把清晨说成最困的时候。",
+     "D": "D 解释为何下午犯困，只有第 25 空前刚交代褪黑素在下午达到高峰。",
+     "E": "E 只是泛谈睡不好，不能补出效率的定义，也不能提出一项有下文支撑的建议。",
+     "F": "F 领起一整组改善效率的方法，位于第 22 空、第一项建议之前。",
+     "G": "G 针对电脑和手机蓝光，应接第 23 空关于屏幕发光的解释。"
+    }
+   },
+   {
+    "n": 25,
+    "a": "D",
+    "quote": "One of the biggest peaks in melatonin production happens during the 1 to 3 pm time frame.",
+    "why": "It 指前句下午一至三点的褪黑素分泌高峰，D 说明这一现象解释了人们下午犯困。后一句的 in the afternoon 与之呼应。",
+    "reject": {
+     "A": "A 要求保持规律作息，与第 24 空的固定就寝和起床时间直接对应。",
+     "B": "B 界定睡眠效率的含义，是第 21 空从卧床时长过渡到百分比所需要的概念。",
+     "C": "C 的 in the morning 与文章提到的 1 to 3 pm 不一致，文中也没有把清晨说成最困的时候。",
+     "E": "E 只是泛谈睡不好，不能补出效率的定义，也不能提出一项有下文支撑的建议。",
+     "F": "F 领起一整组改善效率的方法，位于第 22 空、第一项建议之前。",
+     "G": "G 针对电脑和手机蓝光，应接第 23 空关于屏幕发光的解释。"
+    }
+   }
+  ]
+ },
+ {
+  "id": "bank",
+  "title": "选词填空",
+  "topic": "一项海洋变暖研究的修正",
+  "paragraphs": [
+   "Scientists, who found the world’s oceans were warming faster than they previously believed, have said their study had errors. The study, published in Nature, found that “ {{26}} warming is at the high end of previous estimates”. The researchers used precise measurements between 1991 and 2016 to estimate ocean {{27}} uptake over that period.",
+   "Since the {{28}} of the study, two problems had come to their attention, one of them related to {{29}} treating systematic errors in the measurements of oxygen.",
+   "“We expect these two corrections will have little {{30}} on our calculations of overall heat uptake. but with larger margins of error,” said a researcher. “We are redoing the calculations and {{31}} corrections for Nature.”",
+   "Nature said it was looking into the {{32}}. “Making sure the accuracy of the scientific record is important to us as publishers and recognize our {{33}} to correct errors in papers that we have published,” a spokesperson said.",
+   "The research was published weeks after a report from the United Nations {{34}} that humanity has just over 10 years to act to avoid disastrous levels of global warming, urging governments to make “ {{35}} and far-reaching changes in all aspects of society”."
+  ],
+  "options": {
+   "A": "choice",
+   "B": "heat",
+   "C": "responsibility",
+   "D": "carefully",
+   "E": "effect",
+   "F": "earth",
+   "G": "matter",
+   "H": "publication",
+   "I": "warned",
+   "J": "ocean",
+   "K": "preparing",
+   "L": "popular",
+   "M": "incorrectly",
+   "N": "hoped",
+   "O": "rapid"
+  },
+  "questions": [
+   {
+    "n": 26,
+    "a": "J",
+    "quote": "The study, published in Nature, found that “ ocean warming is at the high end of previous estimates”.",
+    "why": "宾语从句的主语是 … warming，谓语是 is。空处用名词限定究竟哪里变暖；上文研究对象是 the world’s oceans，故为 ocean warming。",
+    "reject": {
+     "F": "earth 把对象扩大到整个地球，而研究估算的是海水的变化。"
+    }
+   },
+   {
+    "n": 27,
+    "a": "B",
+    "quote": "The researchers used precise measurements between 1991 and 2016 to estimate ocean heat uptake over that period.",
+    "why": "The researchers 作主语，used … to estimate 表研究目的。estimate 的宾语是 ocean … uptake，空中用名词说明海洋吸收什么。下文直接复现 overall heat uptake，选 heat。",
+    "reject": {
+     "J": "ocean 已在空前，再填一次不能说清海洋吸收的是热量。"
+    }
+   },
+   {
+    "n": 28,
+    "a": "H",
+    "quote": "Since the publication of the study, two problems had come to their attention, one of them related to incorrectly treating systematic errors in the measurements of oxygen.",
+    "why": "主句是 two problems had come to their attention，Since the … of the study 作时间状语。the 后须名词，既然此前已在 Nature 发表，问题就是研究发表以后发现的，选 publication。",
+    "reject": {
+     "A": "choice 是选择，其前没有讲研究被选中这一可作时间起点的事件。"
+    }
+   },
+   {
+    "n": 29,
+    "a": "M",
+    "quote": "Since the publication of the study, two problems had come to their attention, one of them related to incorrectly treating systematic errors in the measurements of oxygen.",
+    "why": "one of them related to … 补充说其中一个问题与如何处理误差有关。treating 已带宾语 systematic errors，空处是修饰 treating 的副词。研究需要纠正，是因为此前处理不当，故用 incorrectly。",
+    "reject": {
+     "D": "carefully 也能修饰动名词，但“仔细处理”不解释为什么需要改正。"
+    }
+   },
+   {
+    "n": 30,
+    "a": "E",
+    "quote": "“We expect these two corrections will have little effect on our calculations of overall heat uptake.",
+    "why": "宾语从句的主语是 these two corrections，谓语 will have。little 后需名词，on our calculations 给出作用的对象。have little effect on 是“对……影响很小”。",
+    "reject": {
+     "C": "responsibility 通常是 responsibility for，而且“订正对计算负责任”在逻辑上不通。"
+    }
+   },
+   {
+    "n": 31,
+    "a": "K",
+    "quote": "“We are redoing the calculations and preparing corrections for Nature.”",
+    "why": "We 是主语，are redoing 是进行时，and 后的动作共用 are。要填现在分词，和 corrections 搭配，表示正在为 Nature 准备更正材料，即 preparing。",
+    "reject": {
+     "I": "warned 是过去式或过去分词，不能与 redoing 并列成两个主动进行的动作。"
+    }
+   },
+   {
+    "n": 32,
+    "a": "G",
+    "quote": "Nature said it was looking into the matter.",
+    "why": "Nature said 后的从句以 it 为主语，was looking into 为谓语。the 之后缺宾语名词，look into the matter 即调查此事，回指发现误差这件事。",
+    "reject": {
+     "A": "choice 指一次选择，前文没有待调查的选择行为。"
+    }
+   },
+   {
+    "n": 33,
+    "a": "C",
+    "quote": "“Making sure the accuracy of the scientific record is important to us as publishers and recognize our responsibility to correct errors in papers that we have published,” a spokesperson said.",
+    "why": "发言人以期刊立场说 recognize our … to correct errors。our 后需名词作宾语，to correct errors 解释其内容。出版者承认自己有纠错的责任，选 responsibility。",
+    "reject": {
+     "A": "choice to correct errors 可表示选择纠错，但不能表达维护学术记录准确性的职责。"
+    }
+   },
+   {
+    "n": 34,
+    "a": "I",
+    "quote": "The research was published weeks after a report from the United Nations warned that humanity has just over 10 years to act to avoid disastrous levels of global warming, urging governments to make “ rapid and far-reaching changes in all aspects of society”.",
+    "why": "主句是 The research was published，after 后面的主语是 a report from the United Nations。从句缺过去式谓语，that 后讲时间紧迫、后果严重，是报告发出的警告，选 warned。",
+    "reject": {
+     "N": "hoped 表希望，把迫近危险读成期待，与 urging governments to act 不合。"
+    }
+   },
+   {
+    "n": 35,
+    "a": "O",
+    "quote": "The research was published weeks after a report from the United Nations warned that humanity has just over 10 years to act to avoid disastrous levels of global warming, urging governments to make “ rapid and far-reaching changes in all aspects of society”.",
+    "why": "引语中 governments to make … changes 表示敦促采取改变。空与 far-reaching 并列修饰 changes，要形容词。剩余时间不多，因此改变既要迅速又要深远，选 rapid。",
+    "reject": {
+     "L": "popular 表示受欢迎，段中的时间压力只支持“快速”。"
+    }
+   }
+  ]
+ },
+ {
+  "id": "cloze",
+  "title": "完形填空",
+  "topic": "牛顿的苹果与万有引力",
+  "paragraphs": [
+   "Probably the most famous apple in history belonged to Isaac Newton. His apple became the {{36}} for a great scientific discovery: the force of gravity. {{37}}, some historians question if the apple even existed. When examining history, people try to {{38}} the fact from the fiction. And in Newton’s {{39}}, his scientific work was the fact, and the story about the apple was all {{40}}. {{41}} a young man, Newton left home to study science at Cambridge University. One day while he was {{42}} under an apple tree, an apple fell from a branch above and hit him {{43}} on the head. He looked at the apple and {{44}} to think why the apple fell, {{45}} some of the scientific knowledge from school. Newton realized that {{46}} inside Earth were always pulling objects toward its center. That’s why the apple fell down and did not stay {{47}} high up in the tree. When a person jumps, he or she does not rise quickly {{48}} space like a lost balloon. Gravity {{49}} everything toward the ground.",
+   "What’s the problem with this famous and {{50}} apple story? Most historians don’t believe it {{51}} happened. Then why did he tell this {{52}}? Today the general belief is that Newton {{53}} that apple to make his theory more memorable. Now some people don’t even remember {{54}} the apple fell on Newton’s head. Not everyone remembers the work Newton did to {{55}} the world. Much of the time, people remember the apple more than him."
+  ],
+  "questions": [
+   {
+    "n": 36,
+    "options": {
+     "A": "result",
+     "B": "symbol",
+     "C": "theory",
+     "D": "object"
+    },
+    "a": "B",
+    "why": "主语 His apple，became 后接名词作表语。文章将广为人知的苹果故事和引力发现联系起来，苹果成了这项科学发现的象征，用 symbol。"
+   },
+   {
+    "n": 37,
+    "options": {
+     "A": "Ina word",
+     "B": "Besides",
+     "C": "However",
+     "D": "For one thing"
+    },
+    "a": "C",
+    "why": "主句主语 some historians，谓语 question。前面说这个苹果非常有名，这里却有人怀疑它是否真的存在，句首用 However 转折。"
+   },
+   {
+    "n": 38,
+    "options": {
+     "A": "separate",
+     "B": "believe",
+     "C": "show",
+     "D": "prevent"
+    },
+    "a": "A",
+    "why": "主语 people，谓语 try to 后接动词原形。fact 与 fiction 是相反的两类，separate A from B 表示「把事实与虚构区分开」。"
+   },
+   {
+    "n": 39,
+    "options": {
+     "A": "honor",
+     "B": "way",
+     "C": "case",
+     "D": "role"
+    },
+    "a": "C",
+    "why": "主句在冒号式说明牛顿的研究和苹果故事各属于哪一类。in Newton’s case 的介词短语框定本次讨论的实例，意为「就牛顿的情况来说」。"
+   },
+   {
+    "n": 40,
+    "options": {
+     "A": "experiment",
+     "B": "crime",
+     "C": "science",
+     "D": "fiction"
+    },
+    "a": "D",
+    "why": "分句主语 the story about the apple，系动词 was。前半句把 scientific work 归为 fact，后半句按上一句的分类，与之相对的是 fiction「虚构」。"
+   },
+   {
+    "n": 41,
+    "options": {
+     "A": "As",
+     "B": "For",
+     "C": "Like",
+     "D": "Along"
+    },
+    "a": "A",
+    "why": "主句 Newton left home … 讲他离家求学。句首 … a young man 说明当时的身份，用介词 As，意思是「年轻时、还是个年轻人时」。"
+   },
+   {
+    "n": 42,
+    "options": {
+     "A": "marching",
+     "B": "resting",
+     "C": "arriving",
+     "D": "mining"
+    },
+    "a": "B",
+    "why": "while 从句的主语 he，was 后需 -ing 形式。主句说苹果从头顶树枝落下，说明他当时正在树下休息，用 resting。"
+   },
+   {
+    "n": 43,
+    "options": {
+     "A": "purposely",
+     "B": "fast",
+     "C": "angrily",
+     "D": "right"
+    },
+    "a": "D",
+    "why": "主语 an apple，谓语 fell 和 hit 并列。on the head 是落点，空处的副词强调砸中的正是头部，right on the head 中 right 意为「正好」。"
+   },
+   {
+    "n": 44,
+    "options": {
+     "A": "brought",
+     "B": "began",
+     "C": "stuck",
+     "D": "grew"
+    },
+    "a": "B",
+    "why": "主语 he，looked 和第二个动词用 and 并列，都用过去式。看到苹果后他开始思考下落原因，begin to think 即「开始思考」。"
+   },
+   {
+    "n": 45,
+    "options": {
+     "A": "replying",
+     "B": "gaining",
+     "C": "applying",
+     "D": "providing"
+    },
+    "a": "C",
+    "why": "主句写 Newton looked … and began to think，逗号后的分词补充他怎样思考。将学校学到的知识用于解释眼前的现象，选 applying。"
+   },
+   {
+    "n": 46,
+    "options": {
+     "A": "rocks",
+     "B": "forces",
+     "C": "shells",
+     "D": "materials"
+    },
+    "a": "B",
+    "why": "that 从句缺主语中心词，谓语是复数 were … pulling。上文已提 the force of gravity，能够把物体拉向地心的是力，复数 forces 与 were 一致。"
+   },
+   {
+    "n": 47,
+    "options": {
+     "A": "standing",
+     "B": "disappearing",
+     "C": "connecting",
+     "D": "floating"
+    },
+    "a": "D",
+    "why": "主语 the apple，fell down 和 did not stay … 是并列的两种情形。选 floating 表示「悬浮」，恰好与在引力下向地面掉落形成对照。"
+   },
+   {
+    "n": 48,
+    "options": {
+     "A": "into",
+     "B": "over",
+     "C": "out of",
+     "D": "down"
+    },
+    "a": "A",
+    "why": "主句 he or she does not rise … 说明起跳后不会向哪里飞去。space 是假想的目的地，用表示进入某空间的介词 into。"
+   },
+   {
+    "n": 49,
+    "options": {
+     "A": "locates",
+     "B": "gathers",
+     "C": "pulls",
+     "D": "destroys"
+    },
+    "a": "C",
+    "why": "主语 Gravity，宾语 everything，toward the ground 表方向。前面已说 pulling objects toward its center，动词复现，单数 Gravity 搭配 pulls。"
+   },
+   {
+    "n": 50,
+    "options": {
+     "A": "comforting",
+     "B": "upsetting",
+     "C": "shocking",
+     "D": "inspiring"
+    },
+    "a": "D",
+    "why": "famous 和另一个形容词共同修饰 apple story。上段描写一个苹果怎样启发科学思考，所以这个故事给人启发，用 inspiring。"
+   },
+   {
+    "n": 51,
+    "options": {
+     "A": "ever",
+     "B": "forever",
+     "C": "never",
+     "D": "however"
+    },
+    "a": "A",
+    "why": "Most historians don’t believe 后接 it … happened 作宾语。历史学家质疑的是「到底有没有发生过」，否定语境中用 ever 表示「曾经、在任何时候」。"
+   },
+   {
+    "n": 52,
+    "options": {
+     "A": "statement",
+     "B": "truth",
+     "C": "story",
+     "D": "news"
+    },
+    "a": "C",
+    "why": "主语 he，谓语 did … tell，其宾语 this … 回指前句的 apple story。tell a story 是「讲一个故事」，符合此处追问。"
+   },
+   {
+    "n": 53,
+    "options": {
+     "A": "discovered",
+     "B": "argued",
+     "C": "spread",
+     "D": "invented"
+    },
+    "a": "D",
+    "why": "that 引出的表语从句主语 Newton，缺谓语。前文说历史学家怀疑有无此事，后面的目的状语说为了使理论易记，因此按文中说法是 invented，指「编出了」。"
+   },
+   {
+    "n": 54,
+    "options": {
+     "A": "what",
+     "B": "why",
+     "C": "who",
+     "D": "which"
+    },
+    "a": "B",
+    "why": "主句 some people don’t even remember 后面接疑问从句。the apple fell on Newton’s head 结构齐全，缺少的是对引力这一原因的提问，填 why。"
+   },
+   {
+    "n": 55,
+    "options": {
+     "A": "change",
+     "B": "repair",
+     "C": "protect",
+     "D": "lift"
+    },
+    "a": "A",
+    "why": "主语 Not everyone，谓语 remembers。Newton did 修饰 the work，随后的不定式点出科学工作的意义。关于引力的发现改变了人们理解世界的方式，选 change。"
+   }
+  ]
+ },
+ {
+  "id": "short",
+  "title": "简答题",
+  "topic": "手术前握手带来的安慰",
+  "paragraphs": [
+   "A friend told me an experience she had in the hospital. As she lay terrified on the wheeling bed being rolled towards the operating room, a male orderly appeared by her side and quietly took her hand. He walked beside her all the way. Her terror became less intense. When they reached the operating room, he gently put her hand down and she was rolled in. She was still terrified, but the feeling of being cared for filled more of her mind than her fear.",
+   "When she awoke in her room, the surgery successful, all she remembered was that hand in hers and the safe and cared-for way she felt at that time.",
+   "“I don’t remember the color of his skin or anything about him,” my friend said gently, “but I’ll always remember the act of compassion.”",
+   "My friend will remember that act long after she has forgotten most of the events in her life. This small act of comfort shows the orderly’s ability to open his heart to others. The orderly in my friend life opened himself to her and she will never forget him.",
+   "You do not need to hug everyone you meet, but your heart can be open. You do not need to talk to every stranger, but your heart can be open. Openness to others as you would like to be open to is love. Can you live with an open heart, even while others are frightened? Love is not taking advantage of the weaknesses of others. It is making the needs of others as important as your own. Love is like a fire that is out of control. Once lit, it cannot be controlled. You may strive for moderation in diet, exercise, and work, but striving for moderation in love is like striving for moderation in breathing.",
+   "Practice moderation in all things except love."
+  ],
+  "questions": [
+   {
+    "n": 56,
+    "stem": "How did my friend feel as she lay on the wheeling bed?",
+    "answerText": "She felt terrified.",
+    "quote": "she lay terrified on the wheeling bed",
+    "why": "题干复现 wheeling bed，原句里的 terrified 直接说明她躺在推床上的感受。"
+   },
+   {
+    "n": 57,
+    "stem": "How did she feel after the orderly took her hand?",
+    "answerText": "She felt less terrified and cared for.",
+    "quote": "Her terror became less intense.",
+    "why": "握手后恐惧减轻，下文还说她更强烈地感到有人关心。仍有害怕的情绪，因此不要答成完全无惧。"
+   },
+   {
+    "n": 58,
+    "stem": "What did the orderly’s small act of comfort show about him?",
+    "answerText": "His ability to open his heart to others.",
+    "quote": "shows the orderly’s ability to open his heart to others",
+    "why": "题干与第四段的 This small act of comfort shows 相呼应，取 shows 后面的内容。"
+   },
+   {
+    "n": 59,
+    "stem": "Love is not taking advantage of the weaknesses of others, but making ____________________.",
+    "answerText": "the needs of others as important as your own",
+    "quote": "making the needs of others as important as your own",
+    "why": "题干已经给出 making，后面依次填宾语 the needs of others 和比较结构 as important as your own。"
+   },
+   {
+    "n": 60,
+    "stem": "The last paragraph asks us to ____________________.",
+    "answerText": "practice moderation in all things except love",
+    "quote": "Practice moderation in all things except love",
+    "why": "最后一段只有这一句祈使句。题干 to 后需要动词原形，直接从 practice 开始填。"
+   }
+  ],
+  "directions": "每题用不超过 10 个英语单词回答问题或补全句子。"
+ },
+ {
+  "id": "c2e",
+  "title": "汉译英",
+  "topic": "人物、城市与职业选择",
+  "paragraphs": [],
+  "questions": [
+   {
+    "n": 61,
+    "stem": "She is well known for ________________（救了四十多人的性命）in an earthquake.",
+    "answerText": "She is well known for saving more than forty lives in an earthquake.",
+    "fill": "saving more than forty lives",
+    "why": "主干是 She is well known for，介词 for 后用动名词。more than forty 修饰 lives，说明救下多少人的性命。",
+    "mapping": [
+     [
+      "救了",
+      "saving",
+      "介词后的动名词"
+     ],
+     [
+      "四十多人的性命",
+      "more than forty lives",
+      "save 的宾语"
+     ]
+    ]
+   },
+   {
+    "n": 62,
+    "stem": "It is critical ________________（保持公园开放）for the benefits of citizens as well as the development of the city.",
+    "answerText": "It is critical to keep the park open for the benefits of citizens as well as the development of the city.",
+    "fill": "to keep the park open",
+    "why": "It is critical 中的 it 作形式主语，用不定式补出“什么事很重要”。keep 后以 open 描述公园要保持的状态。",
+    "mapping": [
+     [
+      "保持",
+      "to keep",
+      "不定式作真正主语"
+     ],
+     [
+      "公园开放",
+      "the park open",
+      "宾语加形容词补足语"
+     ]
+    ]
+   },
+   {
+    "n": 63,
+    "stem": "The reason why ________________（他从公司辞职）is that he wants to become a teacher in the west of China.",
+    "answerText": "The reason why he resigned from the company is that he wants to become a teacher in the west of China.",
+    "fill": "he resigned from the company",
+    "why": "why 领起修饰 reason 的从句，后用陈述语序。辞职已经发生，用 resigned，离开的公司放在 from 后。",
+    "mapping": [
+     [
+      "他辞职",
+      "he resigned",
+      "从句主谓"
+     ],
+     [
+      "从公司",
+      "from the company",
+      "指明原任职单位"
+     ]
+    ]
+   },
+   {
+    "n": 64,
+    "stem": "I wish ________________（我学的是历史而不是地理）when I was in university.",
+    "answerText": "I wish I had studied history rather than geography when I was in university.",
+    "fill": "I had studied history rather than geography",
+    "why": "题干的 when I was in university 指过去。wish 后面表达对过去事实的遗憾，用过去完成时，再并列两个学科。",
+    "mapping": [
+     [
+      "我学的是",
+      "I had studied",
+      "wish 后表示与过去事实相反"
+     ],
+     [
+      "历史",
+      "history",
+      "宾语"
+     ],
+     [
+      "而不是地理",
+      "rather than geography",
+      "比较两门学科"
+     ]
+    ]
+   },
+   {
+    "n": 65,
+    "stem": "Nowhere else in the company ________________（你能找到比他工作勤奋的人）.",
+    "answerText": "Nowhere else in the company can you find anyone who works harder than he does.",
+    "fill": "can you find anyone who works harder than he does",
+    "why": "否定意义的地点短语 Nowhere else 放在句首，主句部分倒装，所以先写 can，再写主语 you。用 who 从句修饰 anyone，比工作努力程度用 harder。",
+    "mapping": [
+     [
+      "你能找到",
+      "can you find",
+      "倒装顺序"
+     ],
+     [
+      "有人",
+      "anyone",
+      "find 的宾语"
+     ],
+     [
+      "比他工作勤奋",
+      "who works harder than he does",
+      "定语从句和比较结构"
+     ]
+    ]
+   }
+  ],
+  "directions": "把括号内的中文译成英语，补全句子。"
+ },
+ {
+  "id": "e2c",
+  "title": "英译汉",
+  "topic": "古代面具与人们的恐惧",
+  "paragraphs": [
+   "Masks Have helped People Face Fears Before “Tt is a book about face, a book without many words and about life and death,” fiction writer Zhang Chi said when talking about his work, Ancient People’s Expressions. 66. It is a book about masks, not the masks to prevent us from diseases, but the masks made by ancient people. The masks reflected their understanding about the universe, about heaven, and about everything they had difficulty with in their daily lives.",
+   "Ancient masks, which were made largely of stones, jade, bones, pottery, shell or metal, were meant to meet people’s psychological needs. 67. Masks made of wood or leather have mostly been damaged. While these masks seem to have nothing to do with the face masks people wear today, fear and the need for protection is a common factor.",
+   "68. Ancient people made masks largely because of fear. A lack of knowledge about nature and a lack of defense against natural disasters or beasts resulted in a fear for their lives. The masks made of stone could be a psychological protection against any disaster they face.",
+   "Masks used as burial objects often look ugly, even frightening. Most of the masks made of jade were used as burial objects, which shows ancient people believed that there was another place for those who had left this world. 69. They wished masks buried with their bodies could keep them safe.",
+   "With increasing knowledge about nature and man’s stronger ability to deal with natural disasters, 70. the role that masks played in ancient people’s lives became less important.",
+   "Zhang says it was not easy to understand what ancient people were trying to express, but “one needs to look into the eyes of these masks, there may be an instant when one has got an idea about the fear and worries of our ancient ancestors”."
+  ],
+  "questions": [
+   {
+    "n": 66,
+    "stem": "It is a book about masks, not the masks to prevent us from diseases, but the masks made by ancient people.",
+    "answerText": "这是一本介绍面具的书。它谈的是古人制作的面具，而非今天用来防病的口罩。",
+    "why": "前半句交代书的主题。后半句两次重复 masks，再分别以用途和制作者加以区分；语境中第二处 masks 是防病口罩。",
+    "mapping": [
+     [
+      "It is a book about masks",
+      "这是一本介绍面具的书",
+      "主句"
+     ],
+     [
+      "the masks to prevent us from diseases",
+      "用来防病的口罩",
+      "不定式说明用途"
+     ],
+     [
+      "the masks made by ancient people",
+      "古人制作的面具",
+      "过去分词作定语"
+     ]
+    ]
+   },
+   {
+    "n": 67,
+    "stem": "Masks made of wood or leather have mostly been damaged.",
+    "answerText": "木头或皮革制成的面具大多已经损坏。",
+    "why": "主语中心是 Masks。made of wood or leather 说明材料，真正的谓语是 have … been damaged，指截至现在的损坏状态。",
+    "mapping": [
+     [
+      "Masks made of wood or leather",
+      "木头或皮革制成的面具",
+      "主语与后置定语"
+     ],
+     [
+      "have mostly been damaged",
+      "大多已经损坏",
+      "完成时被动"
+     ]
+    ]
+   },
+   {
+    "n": 68,
+    "stem": "Ancient people made masks largely because of fear.",
+    "answerText": "古人制作面具，主要是出于恐惧。",
+    "why": "先译 Ancient people made masks，再补 because of 的原因。largely 表示原因中最主要的一项。",
+    "mapping": [
+     [
+      "Ancient people made masks",
+      "古人制作面具",
+      "主谓宾"
+     ],
+     [
+      "largely because of fear",
+      "主要是出于恐惧",
+      "原因状语"
+     ]
+    ]
+   },
+   {
+    "n": 69,
+    "stem": "They wished masks buried with their bodies could keep them safe.",
+    "answerText": "他们希望随葬的面具能够保佑他们平安。",
+    "why": "wished 后省略 that。宾语从句中的主语是 masks，buried with their bodies 修饰 masks。keep them safe 用状态 safe 说明希望谁平安。",
+    "mapping": [
+     [
+      "They wished",
+      "他们希望",
+      "主句"
+     ],
+     [
+      "masks buried with their bodies",
+      "随他们遗体下葬的面具",
+      "从句主语及后置定语"
+     ],
+     [
+      "could keep them safe",
+      "能够保佑他们平安",
+      "从句谓宾补"
+     ]
+    ]
+   },
+   {
+    "n": 70,
+    "stem": "the role that masks played in ancient people’s lives became less important.",
+    "answerText": "面具在古人生活中所起的作用变小了。",
+    "why": "先抽出主语 the role 和谓语 became less important。that masks played … 修饰 role，翻译时把这个修饰成分放在“作用”前。",
+    "mapping": [
+     [
+      "the role",
+      "作用",
+      "主语中心词"
+     ],
+     [
+      "that masks played in ancient people’s lives",
+      "面具在古人生活中所起的",
+      "定语从句"
+     ],
+     [
+      "became less important",
+      "变得没那么重要了",
+      "主句谓语"
+     ]
+    ]
+   }
+  ],
+  "directions": "结合文章上下文，将第 66—70 题对应的英文译成中文。"
+ },
+ {
+  "id": "writing",
+  "title": "写作",
+  "topic": "我最喜欢的中国传统艺术",
+  "essayTitle": "My Favorite Traditional Chinese Art",
+  "prompt": [
+   "Directions: For this part, you are allowed 30 minutes to write a composition on the topic. My Favorite Traditional Chinese Art. You should write about 120 words following the outline given below. Please write your composition on The Answer Sheet.",
+   "1. 介绍一种你最喜欢的中国传统艺术形式（戏曲、诗词、书画……）；",
+   "2. 陈述你的理由。"
+  ],
+  "plan": [
+   {
+    "title": "先交代艺术形式",
+    "body": "用 Chinese paper cutting 点明主题，再写出彩纸、剪刀和贴在窗户上的作品，让第一次听说这门艺术的人也能想象它的样子。"
+   },
+   {
+    "title": "用动词写一次体验",
+    "body": "用 fold、cut、open 等常见动词，把学剪喜鹊的过程写清楚。动作越具体，后面的喜爱理由越有说服力。"
+   },
+   {
+    "title": "把两个理由写出区别",
+    "body": "一个理由是把平面纸张变成图形很有趣，另一个理由是剪纸承载了和家人共度的时间。结尾用送剪纸的小事呼应两点。"
+   }
+  ],
+  "model": [
+   [
+    {
+     "en": "Of all the traditional arts in China, paper cutting is the one I like best.",
+     "zh": "在中国的各种传统艺术中，我最喜欢剪纸。",
+     "analysis": "paper cutting 是主语，is 是系动词。the one 后的 I like best 是定语从句，关系词作宾语而省略。"
+    },
+    {
+     "en": "With a pair of scissors and a sheet of red paper, my grandmother can fill a plain window with birds and flowers.",
+     "zh": "只用一把剪刀和一张红纸，奶奶就能让一扇素净的窗户上开满花、落满鸟。",
+     "analysis": "句首 With ... 表示所用的工具和材料。主干 my grandmother can fill ...，fill something with something 表示使……布满……。"
+    }
+   ],
+   [
+    {
+     "en": "Last winter she showed me how to cut two magpies sitting on one branch.",
+     "zh": "去年冬天，她教我剪出两只同栖一枝的喜鹊。",
+     "analysis": "主语 she，谓语 showed，how to cut ... 作展示的内容。sitting on one branch 修饰 magpies。"
+    },
+    {
+     "en": "I folded the paper, cut around the wings and left a narrow strip between the birds.",
+     "zh": "我折好纸，沿着鸟翅膀的边缘剪，并在两只鸟之间留下一条窄窄的纸。",
+     "analysis": "I 共用 folded、cut、left 三个并列谓语，按操作顺序展开。between the birds 补充纸条所在的位置。"
+    },
+    {
+     "en": "When I opened it, the strip had become the branch that held them together.",
+     "zh": "当我展开纸时，那条窄纸已经变成了连接两只鸟的树枝。",
+     "analysis": "When 引出时间。主句用 had become，是从纸已展开的时刻回看成形的结果。that 修饰 branch。"
+    }
+   ],
+   [
+    {
+     "en": "I love the surprise of seeing a picture appear where there was once only paper.",
+     "zh": "我喜欢这种惊喜，在原来只是一张纸的地方看见一幅图画显现出来。",
+     "analysis": "I love the surprise 是主干。of seeing ... 解释惊喜来自哪里，see a picture appear 是感官动词加宾语和动词原形。"
+    },
+    {
+     "en": "More importantly, each picture reminds me of the afternoon someone took the time to teach me.",
+     "zh": "更重要的是，每一幅作品都让我记起那个有人耐心教我的下午。",
+     "analysis": "主干是 each picture reminds me of the afternoon。后面省略了表示时间的关系词，描述那是怎样的一个下午。"
+    },
+    {
+     "en": "This Spring Festival, I plan to make a window decoration for my little cousin.",
+     "zh": "今年春节，我打算给小表弟做一张窗花。",
+     "analysis": "I plan to make ... 是主干，for my little cousin 表示这件礼物的接收者。用自己的计划让喜爱落到行动上。"
+    }
+   ]
+  ]
+ }
+]

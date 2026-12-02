@@ -1,0 +1,1224 @@
+[
+ {
+  "id": "r1",
+  "title": "阅读理解",
+  "paragraphs": [
+   "When I was young, my family was so poor that we even picked wild vegetables to eat. I started playing soccer at primary school, but I quit after several months because my grandmother was worried we wouldn’t be able to afford treatment if I got injured. My PE teacher visited my family to persuade me to continue because he thought I was a good player. He even bought me a bike to ride to the training venue. Eventually, my mom agreed.",
+   "I became a professional player on the provincial women’s team based in Guangzhou, Guangdong province. Although I flew all over the country for games, I was a new member, so I had few opportunities to get on the field. When I was 25, I chose to leave.",
+   "I used to sell clothes, watches and property. I wanted to be a teacher, so I regretted not finishing college. However, I got my bachelor’s in 2020 and I am now a PE teacher at a primary school. I also have a 13-year-old daughter. Except for during my pregnancy, I always played soccer. A month after giving birth to my daughter, my mother and I took the baby to watch the others play. At the field, I couldn’t help but put on some boots and join them. My mom told me not to run, so I said I’d just kick the ball for a while.",
+   "My husband supports me playing the sport. He practices with me and helps me analyze tactics after games. Last year, when I was completing in the National Games, he told netizens that one of the players was his wife while watching a livestream of the game on social media.",
+   "The games last year saw the best result of my soccer career. Now, I want to teach my students about the sport’s spirit of unity and not giving up."
+  ],
+  "questions": [
+   {
+    "n": 1,
+    "stem": "Who persuaded her to continue her soccer training?",
+    "options": {
+     "A": "Her PE teacher.",
+     "B": "Her grandmother.",
+     "C": "Her mom.",
+     "D": "Her husband."
+    },
+    "a": "A",
+    "quote": "My PE teacher visited my family to persuade me to continue because he thought I was a good player.",
+    "why": "问是谁来劝作者恢复训练。体育老师专程登门，还买了自行车让她去训练场。",
+    "reject": {
+     "B": "奶奶担心受伤后家里付不起医药费，是最初停训的原因。",
+     "C": "母亲是最后同意她继续踢球的人。",
+     "D": "丈夫后来支持她参赛，没有参与她小学时恢复训练的决定。"
+    }
+   },
+   {
+    "n": 2,
+    "stem": "Why did I choose to leave the provincial women’s team?",
+    "options": {
+     "A": "Because I felt tired.",
+     "B": "Because I wanted to have a baby.",
+     "C": "Because I wanted to go to college.",
+     "D": "Because I didn’t have enough chances to play games."
+    },
+    "a": "D",
+    "quote": "Although I flew all over the country for games, I was a new member, so I had few opportunities to get on the field.",
+    "why": "so 引出的直接后果是很少有机会真正上场，紧接着作者说自己 25 岁时离开了球队。",
+    "reject": {
+     "A": "没有提到因体力疲惫而离队。",
+     "B": "怀孕是后面说到的一段经历，未被列为离队的理由。",
+     "C": "后来想成为教师、遗憾没有完成大学学业，不能倒推为当时离队原因。"
+    }
+   },
+   {
+    "n": 3,
+    "stem": "What does the underlined word “pregnancy” in Paragraph 3 mean?",
+    "options": {
+     "A": "Working hours.",
+     "B": "School years.",
+     "C": "Having an unborn child.",
+     "D": "Holiday."
+    },
+    "a": "C",
+    "quote": "A month after giving birth to my daughter, my mother and I took the baby to watch the others play.",
+    "why": "作者说除 pregnancy 期间外她一直踢球，下一句接着提到女儿出生后一个月又去了球场。据此可知该词指怀孕期。",
+    "reject": {
+     "A": "上下文围绕生孩子，没有讨论工作时间。",
+     "B": "上学年限不能与后句的生产衔接。",
+     "D": "假期也无法解释下一句为何说生女儿后又踢球。"
+    }
+   },
+   {
+    "n": 4,
+    "stem": "We can infer from the passage that her husband’s attitude toward her soccer career is ________.",
+    "options": {
+     "A": "respectful",
+     "B": "disapproving",
+     "C": "disliking",
+     "D": "supportive"
+    },
+    "a": "D",
+    "quote": "My husband supports me playing the sport.",
+    "why": "supports 直接点明态度，陪她练习、赛后一起分析战术则是行动上的支持。",
+    "reject": {
+     "A": "respectful 强调尊敬，没有像 supportive 那样准确概括他的陪练帮助。",
+     "B": "disapproving 是不赞成，与主动协助矛盾。",
+     "C": "disliking 是不喜欢，文中给出的行为支持相反判断。"
+    }
+   },
+   {
+    "n": 5,
+    "stem": "What does she want to teach her students now?",
+    "options": {
+     "A": "History of soccer.",
+     "B": "Spirit of soccer.",
+     "C": "Tactics of a soccer game.",
+     "D": "Knowledge about soccer."
+    },
+    "a": "B",
+    "quote": "Now, I want to teach my students about the sport’s spirit of unity and not giving up.",
+    "why": "作者自己说想教的是团结和不放弃，这两点都是足球运动的精神。",
+    "reject": {
+     "A": "她没有说现在要教足球历史。",
+     "C": "战术是丈夫与她一起分析的内容，不是此处的教学目标。",
+     "D": "knowledge 太泛，末句已经把目标明确到 spirit。"
+    }
+   }
+  ],
+  "topic": "我和足球的故事"
+ },
+ {
+  "id": "r2",
+  "title": "阅读理解",
+  "paragraphs": [
+   "American students had been learning from home for more than a year during the pandemic. When they returned to in-person learning, teachers began to see more behavioral problems.",
+   "Sarah Potpinka is an art teacher. She said, “Coming back into the building a lot of kids fell out of the good habits they had built up in previous years.” She saw more fights and arguments among students. Some refused to wear the required face coverings. Other students broke school rules by leaving in the middle of class to meet up with friends.",
+   "“Obviously throughout this pandemic, the students spent a lot of time at home and because of that they lack in those social skills,” said Danielle Trejo. She is a school counselor in Austin, Texas.",
+   "Bad behavior among students is part of what experts are calling a mental health crisis among children. Childhood depression is also a serious problem. A group of mental health organizations says that one in three students reported feeling lonely or hopeless. Half of all mental illness appears by the age of 14 but few students get the services they need.",
+   "Richard Douglas is a school psychologist at Putnam High School with over 30 years of experience. He feels school officials provide enough support to deal with the crisis at Putnam. For the school of around just 250 students, there is also a counselor, social worker, and two recently hired interventionists. Interventionists help identify learning and behavioral problems among students.",
+   "But many school systems around the U.S. say they need more psychologists and counselors. The Hopeful Futures Campaign report says most American states do not provide enough resources for mental health support in schools.",
+   "Only Idaho and the District of Columbia go beyond the nationally recommended number of one psychologist for every 500 students. In some states, including West Virginia, Missouri, Texas and Georgia, there is only one school psychologist for over 4,000 students."
+  ],
+  "questions": [
+   {
+    "n": 6,
+    "stem": "Teachers began to notice more behavioral problems ________.",
+    "options": {
+     "A": "when students began learning from home during the pandemic",
+     "B": "When students tried to seek help from a psychologist",
+     "C": "when students came back to learn face to face",
+     "D": "when students felt lonely"
+    },
+    "a": "C",
+    "quote": "When they returned to in-person learning, teachers began to see more behavioral problems.",
+    "why": "时间从句给出老师发现变化的节点。in-person learning 等于 learn face to face，即学生返回学校当面上课时。",
+    "reject": {
+     "A": "居家学习是之前的阶段，题干问老师何时开始注意到问题。",
+     "B": "寻求心理帮助不是文中所说的观察起点。",
+     "D": "孤独是后文调查的感受，没有被用来确定时间。"
+    }
+   },
+   {
+    "n": 7,
+    "stem": "Which of the following is considered good behavior for students according to the passage?",
+    "options": {
+     "A": "Having fights and arguments.",
+     "B": "Wearing the required face coverings.",
+     "C": "Helping those who suffer from loneliness.",
+     "D": "Leaving in the middle of class to meet up with friends."
+    },
+    "a": "B",
+    "quote": "Some refused to wear the required face coverings.",
+    "why": "学校要求佩戴面罩，文中把拒戴作为违规例子，由此能推得按规定佩戴是符合要求的行为。",
+    "reject": {
+     "A": "打架、争吵正是老师观察到的问题。",
+     "C": "帮助孤独的人当然是善举，但题目限定 according to the passage，文中没有列出这种行为。",
+     "D": "课堂中途离开去见朋友被明说为违反校规。"
+    }
+   },
+   {
+    "n": 8,
+    "stem": "What is the role of intervention according to the passage?",
+    "options": {
+     "A": "To offer students financial support.",
+     "B": "To keep students engaged in schoolwork.",
+     "C": "To give medical help to students who have mental illness.",
+     "D": "To help find out students’ learning and behavioral problems."
+    },
+    "a": "D",
+    "quote": "Interventionists help identify learning and behavioral problems among students.",
+    "why": "题干的 intervention 对应文中的 interventionists。identify 就是找出，后面并列两类问题，即学习和行为问题。",
+    "reject": {
+     "A": "原文没有说他们发放经济援助。",
+     "B": "他们负责识别问题，文中没有把保持学习投入列为其职责。",
+     "C": "文中没有说这类工作人员承担医疗治疗。"
+    }
+   },
+   {
+    "n": 9,
+    "stem": "How many psychologists are needed for 4000 students according to the nationally recommended number?",
+    "options": {
+     "A": "4.",
+     "B": "6.",
+     "C": "8.",
+     "D": "10."
+    },
+    "a": "C",
+    "quote": "Only Idaho and the District of Columbia go beyond the nationally recommended number of one psychologist for every 500 students.",
+    "why": "按推荐比例，每 500 名学生配 1 名。4,000 除以 500 等于 8，题干要的是推荐数。",
+    "reject": {
+     "A": "4 名相当于每 1,000 名学生配 1 名。",
+     "B": "6 名按推荐比例只对应 3,000 名学生。",
+     "D": "10 名按推荐比例对应 5,000 名学生。"
+    }
+   },
+   {
+    "n": 10,
+    "stem": "What is the passage mainly about?",
+    "options": {
+     "A": "How to improve in-person learning.",
+     "B": "How to protect oneself during pandemic.",
+     "C": "How to deal with mental health crisis in schools.",
+     "D": "How to identify students’ mental health problems."
+    },
+    "a": "C",
+    "quote": "The Hopeful Futures Campaign report says most American states do not provide enough resources for mental health support in schools.",
+    "why": "前面说明返校学生的问题，后面重点写学校怎样配备顾问、心理学家，以及部分地区人手不足。C 能涵盖问题和学校支持两部分。",
+    "reject": {
+     "A": "返校是背景，作者没有教教师如何改进面对面授课。",
+     "B": "口罩只出现一次，全文没有介绍防疫措施。",
+     "D": "识别问题只是干预人员的一项工作，不包括资源配备等内容。"
+    }
+   }
+  ],
+  "topic": "返校后的心理支持"
+ },
+ {
+  "id": "r3",
+  "title": "阅读理解",
+  "paragraphs": [
+   "Buying an electric car instead of a gasoline-powered car is a good way to fight climate change, but what if you already have a gasoline-powered car that’s working actually fine? Should you sell it and go electric? What’s the best way to reduce your carbon emission when it comes to getting where you need to go?",
+   "Kenneth Gillingham, a professor of economic at Yale, says that there are multiple factors to consider when it comes to your transportation choices. Producing new cars and transporting them contributes to greenhouse gas emissions, so it’s important to consider that when you’re thinking about this issue-even though research has shown producing an electric vehicle is less harmful to the environment than producing a gas-powered vehicle. If you have a car that’s really fuel efficient, he says, it’s probably fine to just keep it for a while.",
+   "On the other hand, it is good to help increase demand for electric vehicles. “In this stage of electric vehicle development, it is really beneficial to have demand for electric vehicles to show the automakers there is a market here and they really can shift 90 percent of their research and development dollars toward electric vehicles and people will buy them.” Gillffigham says.",
+   "Beyond the issue of what kind of car you own or might soon buy, it’s also important to consider how you’re using your car and if you need a car at all. Driving less reduces air pollution, especially when replaced by walking or biking. And using public transport also helps reduce how much you’re contributing to climate change.",
+   "But there is a big debate over if using ride services is better or worse for the environment than driving your own car somewhere. All researchers seem to agree that it is worse because drivers spend over 40 percent of their time driving without a passenger while they’re in between trips."
+  ],
+  "questions": [
+   {
+    "n": 11,
+    "stem": "Which of the following is a good way to help fight climate change?",
+    "options": {
+     "A": "Trying to drive an electric car wherever we go.",
+     "B": "Buying an electric car rather than a gasoline-powered car.",
+     "C": "Selling our gasoline-powered cars even though they are not working very well.",
+     "D": "Keeping our gasoline-powered cars even though they are not working very well."
+    },
+    "a": "B",
+    "quote": "Buying an electric car（电动车） instead of a gasoline-powered car（燃油车） is a good way to fight climate change, but what if you already have a gasoline-powered car that’s working actually fine?",
+    "why": "首句直接比较准备购车时的两个选择：购买电动车而非燃油车是文中认可的一种办法。",
+    "reject": {
+     "A": "wherever we go 忽略后文鼓励少开车、能走路就走路。",
+     "C": "文章讨论的是现有车况良好时是否换车，没有发出一律出售的指令。",
+     "D": "作者只提到省油、状况合适的车可留用一段时间，未建议保留车况差的车。"
+    }
+   },
+   {
+    "n": 12,
+    "stem": "What is an important consideration about transportation choices according to Paragraph 2?",
+    "options": {
+     "A": "Taking public transport is the best choice.",
+     "B": "Producing and transporting cars can cause gas emissions.",
+     "C": "Producing a gas-powered vehicle is less harmful than an electric car.",
+     "D": "Walking or riding a bike contributes less carbon emission than driving a car."
+    },
+    "a": "B",
+    "quote": "Producing new cars and transporting them contributes to greenhouse gas emissions, so it’s important to consider that when you’re thinking about this issue-even though research has shown producing an electric vehicle is less harmful to the environment than producing a gas-powered vehicle.",
+    "why": "限定 Paragraph 2 后可以看到作者提醒，生产和运输新车也会产生排放，决定是否换车时要把它算进去。",
+    "reject": {
+     "A": "公交出现在第四段，文中也未把它称为所有情况的最佳选择。",
+     "C": "文中对两种车生产环节的比较正好相反。",
+     "D": "步行和骑车在后面的段落讨论，题目特指第二段。"
+    }
+   },
+   {
+    "n": 13,
+    "stem": "Which of the following is the best way to reduce carbon emission when you go out?",
+    "options": {
+     "A": "To walk or ride a bike.",
+     "B": "To drive an electric car.",
+     "C": "To use public transport",
+     "D": "To drive a gasoline-powered car."
+    },
+    "a": "A",
+    "quote": "Driving less reduces air pollution, especially when replaced by walking or biking.",
+    "why": "作者先说少开车能减少污染，再用 especially 强调以步行或骑车代替开车。给出的选项里 A 最符合这一层递进。",
+    "reject": {
+     "B": "换电动车仍然是开车，没有体现作者强调的替代方式。",
+     "C": "公共交通也有帮助，但文中用 especially 特别点出步行和骑车。",
+     "D": "开燃油车没有减少文中讨论的开车排放。"
+    }
+   },
+   {
+    "n": 14,
+    "stem": "Which of the following is NOT included in the issues for consideration in order to protect the environment?",
+    "options": {
+     "A": "The price of your car",
+     "B": "The way to use your car",
+     "C": "The kind of car you own",
+     "D": "The kind of car you want to buy."
+    },
+    "a": "A",
+    "quote": "Beyond the issue of what kind of car you own or might soon buy, it’s also important to consider how you’re using your car and if you need a car at all.",
+    "why": "题目要求找没有列为考量的因素。原文列了拥有或准备购买的车型、用车方式以及是否需要车，没有列车价。",
+    "reject": {
+     "B": "how you’re using your car 明确说到用车方式。",
+     "C": "what kind of car you own 明确说到已有车型。",
+     "D": "might soon buy 明确说到计划购买的车型。"
+    }
+   },
+   {
+    "n": 15,
+    "stem": "What is the topic of this passage?",
+    "options": {
+     "A": "The importance of increasing demand for electric cars.",
+     "B": "A comparison between electric and gas-powered cars.",
+     "C": "Both advantages and dis advantages of an electric car.",
+     "D": "The relationship between transportation choices and gas emission."
+    },
+    "a": "D",
+    "quote": "What’s the best way to reduce your carbon emission（排放） when it comes to getting where you need to go?",
+    "why": "首段提出出行如何减排，后文把生产运输、车型、是否开车、公交和网约车等都纳入讨论。D 包含这些选择与排放的关系。",
+    "reject": {
+     "A": "电动车需求只占其中一段。",
+     "B": "仅比较两类车，无法概括步行、骑车和公共交通。",
+     "C": "文章没有集中罗列电动车本身的优点和缺点。"
+    }
+   }
+  ],
+  "topic": "交通选择与碳排放"
+ },
+ {
+  "id": "r4",
+  "title": "阅读理解",
+  "paragraphs": [
+   "When you prepare a speech, you should remember that there is no way to satisfy the needs of all the listeners. Audiences, large or small, are complex and have different requirements when receiving and digesting information, which needs to be considered at the planning stage of your presentation.",
+   "Adapting your speech based on your audiences size should be one of the first things for you to do. Large audiences often have little or no audience participation, so you need to ensure that your speech is long enough to fill the time required. It’s also much harder to get the attention of a larger group of people so your tone and body language is more important than ever and maintaining eye contact with as many individuals around the room is necessary to keep them interested. For smaller audiences, they are more relaxed and often have more opportunities to take part in a conversation. This means you’ll need to have time for opportunities or comments throughout the speech.",
+   "The second difficulty to overcome in making a speech is that you naturally have lots of different types of people in the room that learn and take in information in many different ways. Generally speaking, there are 4 different ways in which people learn: watching, listening, reading, and writing. By including elements of each learning style, your speech will engage more of your audience.",
+   "Another way in which you'll need to adapt your speech is whether you are talking to other experts in the same field, or to beginners or an audience with limited knowledge about the topic. The most effective way to do this is to create the version of your speech that have quite different content. Otherwise, both experts and beginners may lose interest.",
+   "No matter how much you prepare and adapt your content, you may find yourself in a situation where you are losing audience engagement during your speech. It's necessary that you read and act on such signals."
+  ],
+  "questions": [
+   {
+    "n": 16,
+    "stem": "What should you consider when you plan your presentation?",
+    "options": {
+     "A": "The size of the audience.",
+     "B": "The way of making a speech.",
+     "C": "The body language you will use.",
+     "D": "The audiences’ different requirements about information."
+    },
+    "a": "D",
+    "quote": "Audiences, large or small, are complex and have different requirements when receiving and digesting information, which needs to be considered at the planning stage of your presentation.",
+    "why": "题干用 plan 呼应 planning stage。此处明确说规划演讲时要想到不同听众接收、消化信息的不同需求。",
+    "reject": {
+     "A": "听众规模是第二段的具体调整因素，范围小于题目所定位的总原则。",
+     "B": "演讲方式是要调整的做法，首段说的是调整要依据什么。",
+     "C": "肢体语言是面对大听众群时的具体做法。"
+    }
+   },
+   {
+    "n": 17,
+    "stem": "Which of the following should you NOT do when giving a speech to a large audience?",
+    "options": {
+     "A": "Prepare a speech long enough.",
+     "B": "Pay attention to your tone and body language.",
+     "C": "Ask the audience as many questions as possible.",
+     "D": "Try to maintain eye contact with as many people as possible."
+    },
+    "a": "C",
+    "quote": "Large audiences often have little or no audience participation（参与）, so you need to ensure that your speech is long enough to fill the time required.",
+    "why": "题目有 NOT。大场合通常很少互动，因此尽可能多向观众提问不符合文段的建议。",
+    "reject": {
+     "A": "文章明确要求演讲本身要足以填满时间。",
+     "B": "文章说此时语调和肢体语言尤为重要。",
+     "D": "文章明确建议尽量与更多听众保持眼神交流。"
+    }
+   },
+   {
+    "n": 18,
+    "stem": "What should you do to enable a small audience to participate in a speech?",
+    "options": {
+     "A": "Use your body language.",
+     "B": "Make the speech more formal.",
+     "C": "Maintain eye contact with them.",
+     "D": "Give them time to ask questions or make comments."
+    },
+    "a": "D",
+    "quote": "For smaller audiences, they are more relaxed and often have more opportunities to take part in a conversation.",
+    "why": "小场合更适合对话，因此要为听众参与、提问或评论留出时间。",
+    "reject": {
+     "A": "文中在大场合谈到肢体语言，没有把它当作小场合参与的途径。",
+     "B": "小场合被形容为更放松，原文未要求更加正式。",
+     "C": "眼神交流能维持注意力，小场合要让听众发言还须给他们时间。"
+    }
+   },
+   {
+    "n": 19,
+    "stem": "What should you do when you find the listeners are no longer interested in the speech?",
+    "options": {
+     "A": "End the speech.",
+     "B": "Adapt the speech.",
+     "C": "Continue the speech.",
+     "D": "Ignore audiences’ response."
+    },
+    "a": "B",
+    "quote": "It's necessary that you read and act on such signals.",
+    "why": "听众不再投入是一个信号。read and act on 要求演讲者察觉并作出调整，因此选择 adapt the speech。",
+    "reject": {
+     "A": "察觉兴趣下降不等于要立刻结束。",
+     "C": "若照原样讲下去，就没有对信号作出反应。",
+     "D": "ignore 与 read and act on 意思相反。"
+    }
+   },
+   {
+    "n": 20,
+    "stem": "What’s the main idea of the passage?",
+    "options": {
+     "A": "A good speaker should adapt to different audiences.",
+     "B": "A good speaker can satisfy the needs of all the audiences.",
+     "C": "A good speaker can always get the attention of audiences.",
+     "D": "A good speaker should prepare the same information for all kinds of audiences."
+    },
+    "a": "A",
+    "quote": "Adapting your speech based on your audiences size should be one of the first things for you to do.",
+    "why": "文章依次从人数、学习方式、听众知识背景和现场反应讲如何调整演讲，A 贯穿各段。",
+    "reject": {
+     "B": "首段明说无法满足所有听众的需求。",
+     "C": "末段承认即便准备充分也可能失去听众的注意力。",
+     "D": "面对专家和初学者要准备不同内容，不能给所有人照搬同一套。"
+    }
+   }
+  ],
+  "topic": "为不同听众准备演讲"
+ },
+ {
+  "id": "gap",
+  "title": "七选五",
+  "topic": "建立信任的身体语言",
+  "paragraphs": [
+   "In our daily life, it is very important to build trust in interpersonal relations. Here are some suggestions about how to do that.",
+   "{{21}}. Maintaining eye contact when someone is talking will help build trust because it shows genuine interest, but that’s hard to do if you keep glancing at your phone.",
+   "{{22}}. You might only be crossing your arms and legs, say, because you’re cold, but that position can also be understood as an unconscious way to defend yourself, so it is not good for building trust. Make sure your body looks open to hearing others’ thoughts.",
+   "{{23}}. Sitting behind a desk creates another barrier that could make the person you’re talking to put his or her own walls up. During class, a teacher can encourage his or her students to voice their opinions by sitting at a table with them.",
+   "Just smile and nod. Nodding and smiling while someone is talking shows you’re listening, which indicates you’re interested in what the person is saying. Just don’t be too cheesy. Using smile and nod too often will make you seem less genuine.",
+   "{{24}}. Sitting in a higher chair than other people indicates you have control over them—which is great if you want to seem more powerful, but not so good if you’re trying to build trust. In a similar way, sitting in the middle of the conference table instead of at the end helps other people to express better ideas.",
+   "{{25}}. Sometimes taking notes is necessary when you’re talking with other people, but make sure it doesn’t get in the way of your eye contact. If you’re constantly writing down what the person says, that person could start feel uncomfortable."
+  ],
+  "options": {
+   "A": "Taking notes constantly",
+   "B": "Don’t sit behind a desk",
+   "C": "Limit your note taking",
+   "D": "Put your phone down",
+   "E": "Uncross your arms and legs",
+   "F": "Come down to their level",
+   "G": "Face side by side"
+  },
+  "questions": [
+   {
+    "n": 21,
+    "a": "D",
+    "quote": "that’s hard to do if you keep glancing at your phone.",
+    "why": "段落先说专注的眼神交流会建立信任，再指出频频看手机的妨碍。D 是可以立即采取的动作，段内没有提及做笔记。",
+    "reject": {
+     "A": "A 使“不断记笔记”变成建议，原段提醒持续记录会让谈话者不自在。",
+     "B": "B 是去掉桌面障碍的建议，只有第 23 空谈到 sitting behind a desk。",
+     "C": "C 主张控制笔记的频率，见第 25 空关于何时记、何时看人的说明。",
+     "E": "E 纠正手臂和双腿交叉的姿势，对应第 22 空所举的防御姿态。",
+     "F": "F 关注双方位置是否平等，对应第 24 空的 higher chair 和坐长桌端头。",
+     "G": "G 说并排朝向，文章谈桌子是否隔开双方和座位的高低，没有讨论并排坐的效果。"
+    }
+   },
+   {
+    "n": 22,
+    "a": "E",
+    "quote": "Make sure your body looks open to hearing others’ thoughts.",
+    "why": "作者举双臂双腿交叉的例子，即使只是觉得冷，也可能被理解为防御。后面的 body looks open 提醒保持开放姿态，E 恰好指出要松开四肢。",
+    "reject": {
+     "A": "A 使“不断记笔记”变成建议，原段提醒持续记录会让谈话者不自在。",
+     "B": "B 是去掉桌面障碍的建议，只有第 23 空谈到 sitting behind a desk。",
+     "C": "C 主张控制笔记的频率，见第 25 空关于何时记、何时看人的说明。",
+     "D": "D 针对手机干扰，第 21 空后有 glancing at your phone。",
+     "F": "F 关注双方位置是否平等，对应第 24 空的 higher chair 和坐长桌端头。",
+     "G": "G 说并排朝向，文章谈桌子是否隔开双方和座位的高低，没有讨论并排坐的效果。"
+    }
+   },
+   {
+    "n": 23,
+    "a": "B",
+    "quote": "Sitting behind a desk creates another barrier",
+    "why": "desk 形成交流障碍，教师和学生围坐同一张桌子则有助于表达。B 指出了应该去掉的具体屏障。",
+    "reject": {
+     "A": "A 使“不断记笔记”变成建议，原段提醒持续记录会让谈话者不自在。",
+     "C": "C 主张控制笔记的频率，见第 25 空关于何时记、何时看人的说明。",
+     "D": "D 针对手机干扰，第 21 空后有 glancing at your phone。",
+     "E": "E 纠正手臂和双腿交叉的姿势，对应第 22 空所举的防御姿态。",
+     "F": "F 关注双方位置是否平等，对应第 24 空的 higher chair 和坐长桌端头。",
+     "G": "G 说并排朝向，文章谈桌子是否隔开双方和座位的高低，没有讨论并排坐的效果。"
+    }
+   },
+   {
+    "n": 24,
+    "a": "F",
+    "quote": "Sitting in a higher chair than other people indicates you have control over them",
+    "why": "椅子更高、坐长桌端头，都可能显出居高临下的姿态。F 的 their level 既照应座位高度，也传达平等交流的态度。",
+    "reject": {
+     "A": "A 使“不断记笔记”变成建议，原段提醒持续记录会让谈话者不自在。",
+     "B": "B 是去掉桌面障碍的建议，只有第 23 空谈到 sitting behind a desk。",
+     "C": "C 主张控制笔记的频率，见第 25 空关于何时记、何时看人的说明。",
+     "D": "D 针对手机干扰，第 21 空后有 glancing at your phone。",
+     "E": "E 纠正手臂和双腿交叉的姿势，对应第 22 空所举的防御姿态。",
+     "G": "G 说并排朝向，文章谈桌子是否隔开双方和座位的高低，没有讨论并排坐的效果。"
+    }
+   },
+   {
+    "n": 25,
+    "a": "C",
+    "quote": "Sometimes taking notes is necessary when you’re talking with other people, but make sure it doesn’t get in the way of your eye contact.",
+    "why": "先承认有时必须记，再用 but 限制记录的频率，因为一味低头写会阻碍交流。C 的 limit 把两层意思都保留下来。",
+    "reject": {
+     "A": "A 使“不断记笔记”变成建议，原段提醒持续记录会让谈话者不自在。",
+     "B": "B 是去掉桌面障碍的建议，只有第 23 空谈到 sitting behind a desk。",
+     "D": "D 针对手机干扰，第 21 空后有 glancing at your phone。",
+     "E": "E 纠正手臂和双腿交叉的姿势，对应第 22 空所举的防御姿态。",
+     "F": "F 关注双方位置是否平等，对应第 24 空的 higher chair 和坐长桌端头。",
+     "G": "G 说并排朝向，文章谈桌子是否隔开双方和座位的高低，没有讨论并排坐的效果。"
+    }
+   }
+  ]
+ },
+ {
+  "id": "bank",
+  "title": "选词填空",
+  "topic": "母亲给予的影响",
+  "paragraphs": [
+   "With Mother’s Day 2022 coming up shortly, many have already turned their focus and thoughts toward the moms, aunts, grandmothers and others who have {{26}} a big difference in their lives and helped them become the people they are today.",
+   "Pinchas Taylor in Florida shared the {{27}} his own mother has had on his life. He said that his mom, Linda, “taught me that if you want something, you need to fight {{28}} it. Never give up.”",
+   "“She always went out of her way to have fun with with us. She encouraged my brother and me in the things we were {{29}} in. We didn’t have much money growing {{30}}, but my mom would regularly {{31}} her own comforts and even needs to make sure we would have new clothes for school, birthday parties or a chance to go at least a few weeks to summer camp. She had a {{32}} fear of cockroaches. If there was one in the home, she would {{33}} and empty an entire container of Raid trying to spray it while it ran through the house.” He told us.",
+   "“Looking {{34}} now, with an adult’s perspective,” he added, “I can see the efforts were nothing short or heroic.” He also said, “Mother’s Day is an excellent opportunity to reawaken our {{35}} to our mothers, which we should have year-round.”"
+  ],
+  "options": {
+   "A": "back",
+   "B": "interested",
+   "C": "made",
+   "D": "great",
+   "E": "curious",
+   "F": "formal",
+   "G": "scream",
+   "H": "down",
+   "I": "up",
+   "J": "gratitude",
+   "K": "for",
+   "L": "impact",
+   "M": "from",
+   "N": "effect",
+   "O": "sacrifice"
+  },
+  "questions": [
+   {
+    "n": 26,
+    "a": "C",
+    "quote": "With Mother’s Day 2022 coming up shortly, many have already turned their focus and thoughts toward the moms, aunts, grandmothers and others who have made a big difference in their lives and helped them become the people they are today.",
+    "why": "主句主语 many 后接 have turned，关系从句的主语 who 指前面那些女性。who have … a big difference 与 helped 并列，have 后须过去分词。make a big difference 表示产生很大影响，填 made。",
+    "reject": {
+     "L": "impact 虽有“影响”义，在词库中是名词，不能补成 have … a big difference。"
+    }
+   },
+   {
+    "n": 27,
+    "a": "L",
+    "quote": "Pinchas Taylor in Florida shared the impact his own mother has had on his life.",
+    "why": "Taylor 作主语，shared 作谓语，the 后要有名词宾语。his own mother has had … on his life 是省略关系词的定语从句，还原为 his mother has had an impact on his life。这里突出母亲长久而深刻的影响。",
+    "reject": {
+     "N": "effect 也能说 have an effect on，语法上并不排斥。本套参考取 impact，更贴近下文具体讲述的强烈、深远影响。"
+    }
+   },
+   {
+    "n": 28,
+    "a": "K",
+    "quote": "He said that his mom, Linda, “taught me that if you want something, you need to fight for it.",
+    "why": "条件句的主句是 you need to fight … it。it 回指自己想得到的东西，空中需要说明目标的介词；fight for something 就是为争取某物而努力。",
+    "reject": {
+     "M": "from 表来源或起点，fight from it 表达不出“为之奋斗”。"
+    }
+   },
+   {
+    "n": 29,
+    "a": "B",
+    "quote": "She encouraged my brother and me in the things we were interested in.",
+    "why": "主句 She encouraged my brother and me 后，things 被关系从句 we were … in 修饰。系动词后缺形容词，搭配 be interested in，意思是“我们感兴趣的事情”。",
+    "reject": {
+     "E": "curious 通常接 about，本句保留下来的介词是 in。"
+    }
+   },
+   {
+    "n": 30,
+    "a": "I",
+    "quote": "We didn’t have much money growing up, but my mom would regularly sacrifice her own comforts and even needs to make sure we would have new clothes for school, birthday parties or a chance to go at least a few weeks to summer camp.",
+    "why": "We 是主语，didn’t have 是谓语，growing … 作时间背景。叙述者回忆自己和兄弟长大时家里钱不多，短语 grow up 表示成长，故用 up。",
+    "reject": {
+     "H": "grow down 不能表示孩子长大。"
+    }
+   },
+   {
+    "n": 31,
+    "a": "O",
+    "quote": "We didn’t have much money growing up, but my mom would regularly sacrifice her own comforts and even needs to make sure we would have new clothes for school, birthday parties or a chance to go at least a few weeks to summer camp.",
+    "why": "转折分句的主语 my mom 后接 would regularly …，情态动词后需原形谓语。母亲为孩子添衣、办生日会，宁愿牺牲自己的舒适，故用可带 her own comforts 作宾语的 sacrifice。",
+    "reject": {
+     "G": "scream 是尖叫，不能用人的舒适和需要作这个意义下的直接宾语。"
+    }
+   },
+   {
+    "n": 32,
+    "a": "D",
+    "quote": "She had a great fear of cockroaches.",
+    "why": "She 是主语，had 为谓语，a … fear of cockroaches 是宾语。fear 前需形容词，后面遇到蟑螂尖叫并用掉整罐喷剂，说明恐惧程度很深，选 great。",
+    "reject": {
+     "F": "formal 指正式或形式上的，和惧怕的强度没有关系。"
+    }
+   },
+   {
+    "n": 33,
+    "a": "G",
+    "quote": "If there was one in the home, she would scream and empty an entire container of Raid trying to spray it while it ran through the house.”",
+    "why": "主句 she would … and empty … 里有两个并列动词，都须用原形。发现蟑螂时母亲先尖叫再喷药，scream 正好承接 fear。",
+    "reject": {
+     "O": "sacrifice 常需说明牺牲什么，不能独立表示受到惊吓的反应。"
+    }
+   },
+   {
+    "n": 34,
+    "a": "A",
+    "quote": "“Looking back now, with an adult’s perspective,” he added, “I can see the efforts were nothing short or heroic.”",
+    "why": "主句是 I can see …，looking … now 是与 I 共用主语的分词短语。with an adult’s perspective 表从成年后的视角回看童年，look back 意为回顾。",
+    "reject": {
+     "H": "look down 表向下看，或在 look down on 中表示轻视，和回顾往事不符。"
+    }
+   },
+   {
+    "n": 35,
+    "a": "J",
+    "quote": "He also said, “Mother’s Day is an excellent opportunity to reawaken our gratitude to our mothers, which we should have year-round.”",
+    "why": "Mother’s Day 是主语，is an excellent opportunity 是谓语和表语。reawaken 后的 our … to our mothers 是其宾语，需抽象名词；母亲节唤起的是对子女成长付出的感激，故填 gratitude。",
+    "reject": {
+     "L": "impact 指影响，通常说 impact on；这里要表达对子女心中感情的唤起。"
+    }
+   }
+  ]
+ },
+ {
+  "id": "cloze",
+  "title": "完形填空",
+  "topic": "罗斯高的中文学习与研究经历",
+  "paragraphs": [
+   "Scott Rozelle was born on a farm located in Los Angeles, California in 1955 {{36}} a fifth-generation Californian. His father was an agricultural economist who {{37}} a commercial agricultural business magazine that {{38}} introduced agriculture to him. At the time, {{39}} high schools in the country could {{40}} Chinese classes to students; however, since the U.S. government made {{41}} to increase Chinese language education even before its diplomatic relations with China were set up again, Rozelle was able to {{42}} Chinese at his own junior high school in 1966, at the {{43}} of 12. In 1974, Rozelle was completing his undergraduate studies at Cornell University {{44}} eventually stayed in Taiwan for three years through a student {{45}} program, although he originally planned to stay there for {{46}} three months.",
+   "As China-United States relations were becoming {{47}} in 1979, Rozelle received a B.S. degree from the Hass School of Business {{48}} the University of California, Berkeley. While he was working toward his Masters at Cornell in 1982, Rozelle {{49}} to do researches regarding “the system of contract labor” in Shandong, China through applying {{50}} the fund by the United States National Science Foundation. {{51}}, the plan was not successful. Rozelle {{52}} up leaving school temporarily to work {{53}} two years later was {{54}} to China by Cornell as an instructor of Western economics upon receiving an {{55}} from Nanjing Agricultural University."
+  ],
+  "questions": [
+   {
+    "n": 36,
+    "options": {
+     "A": "with",
+     "B": "at",
+     "C": "as",
+     "D": "to"
+    },
+    "a": "C",
+    "why": "主语 Scott Rozelle，谓语 was born，后面的 a fifth-generation Californian 表示身份。as 可表示「作为」，交代他是家族第五代加利福尼亚人。"
+   },
+   {
+    "n": 37,
+    "options": {
+     "A": "owned",
+     "B": "borrowed",
+     "C": "explained",
+     "D": "played"
+    },
+    "a": "A",
+    "why": "who 作关系从句主语，指 his father，后面接杂志这个宾语。父亲是农业经济学家，能和 a … magazine 搭配并说明其职业背景的动词是 owned，指拥有这本杂志。"
+   },
+   {
+    "n": 38,
+    "options": {
+     "A": "hopefully",
+     "B": "initially",
+     "C": "obviously",
+     "D": "finally"
+    },
+    "a": "B",
+    "why": "that 指父亲经营的杂志，introduced agriculture to him 是谓语部分。杂志让小时候的他最初接触农业，副词 initially 修饰 introduced，突出早期启蒙。"
+   },
+   {
+    "n": 39,
+    "options": {
+     "A": "a little",
+     "B": "a few",
+     "C": "little",
+     "D": "few"
+    },
+    "a": "D",
+    "why": "主语是 … high schools，中心词是可数名词复数。后面 however 转向解释他所在学校为何例外开设中文，故此处强调能开设者很少，用带否定意味的 few。"
+   },
+   {
+    "n": 40,
+    "options": {
+     "A": "propose",
+     "B": "create",
+     "C": "train",
+     "D": "provide"
+    },
+    "a": "D",
+    "why": "主语 high schools，情态动词 could 要求接动词原形。宾语是 Chinese classes，to students 表接受者，provide classes to students 即「向学生提供课程」。"
+   },
+   {
+    "n": 41,
+    "options": {
+     "A": "goods",
+     "B": "habits",
+     "C": "experiment",
+     "D": "efforts"
+    },
+    "a": "D",
+    "why": "since 从句主语 the U.S. government，谓语 made，后面的 to increase … 说明政府努力的方向。固定表达 make efforts to do 指「努力做某事」。"
+   },
+   {
+    "n": 42,
+    "options": {
+     "A": "learn",
+     "B": "explain",
+     "C": "use",
+     "D": "get"
+    },
+    "a": "A",
+    "why": "主语 Rozelle，was able to 后接动词原形。上文谈学校能否开课，下文地点是 his own junior high school，指出他当时能够在学校学习中文，选 learn。"
+   },
+   {
+    "n": 43,
+    "options": {
+     "A": "age",
+     "B": "year",
+     "C": "number",
+     "D": "time"
+    },
+    "a": "A",
+    "why": "主语仍是 Rozelle，句末 at the … of 12 补充他学中文时的年龄。at the age of 加数字是「在……岁时」。汇编的出生年份与此处所列年龄、年份不完全吻合，填空只需判断这个年龄表达。"
+   },
+   {
+    "n": 44,
+    "options": {
+     "A": "so",
+     "B": "until",
+     "C": "because",
+     "D": "but"
+    },
+    "a": "D",
+    "why": "前半句 Rozelle was completing … 写他原本在康奈尔完成本科学业，后半句 eventually stayed in Taiwan … 改写了原先的去向与停留时间，四个连词中用表示转折的 but。"
+   },
+   {
+    "n": 45,
+    "options": {
+     "A": "change",
+     "B": "trade",
+     "C": "communication",
+     "D": "exchange"
+    },
+    "a": "D",
+    "why": "主干说 Rozelle stayed in Taiwan，through 后面说明以什么途径前往。student exchange program 是有固定含义的「学生交换项目」。"
+   },
+   {
+    "n": 46,
+    "options": {
+     "A": "most",
+     "B": "only",
+     "C": "next",
+     "D": "all"
+    },
+    "a": "B",
+    "why": "although 从句主语 he，谓语 originally planned，时间宾语 three months 与实际的 three years 对比。强调原计划「仅仅」三个月，副词选 only。"
+   },
+   {
+    "n": 47,
+    "options": {
+     "A": "usual",
+     "B": "worse",
+     "C": "normal",
+     "D": "standard"
+    },
+    "a": "C",
+    "why": "主语 China-United States relations，系动词 were becoming 后缺表语。上段写外交关系恢复，这里指两国关系逐渐正常，用 normal。"
+   },
+   {
+    "n": 48,
+    "options": {
+     "A": "at",
+     "B": "from",
+     "C": "on",
+     "D": "over"
+    },
+    "a": "A",
+    "why": "主句 Rozelle received a B.S. degree，from 已引出了授学位的商学院。后面再交代这所学院所属的大学，school at the University of … 是「某大学的学院」。"
+   },
+   {
+    "n": 49,
+    "options": {
+     "A": "tempted",
+     "B": "developed",
+     "C": "attempted",
+     "D": "jumped"
+    },
+    "a": "C",
+    "why": "主语 Rozelle，后面有 to do researches，末句又说计划未成。attempt to do 表示「尝试、试图做」，既能接不定式也不暗示尝试已经成功。"
+   },
+   {
+    "n": 50,
+    "options": {
+     "A": "for",
+     "B": "on",
+     "C": "up",
+     "D": "with"
+    },
+    "a": "A",
+    "why": "介词 through 后的 applying 是动名词，the fund 是他申请的对象。apply for funds 表示「申请资金」，apply to 通常接申请受理方。"
+   },
+   {
+    "n": 51,
+    "options": {
+     "A": "While",
+     "B": "Nevertheless",
+     "C": "Therefore",
+     "D": "Meanwhile"
+    },
+    "a": "B",
+    "why": "前句写他申请资助来华研究，后句的主语 the plan，谓语 was not successful。计划落空与前面的期待相反，用 Nevertheless 表示「尽管如此」。"
+   },
+   {
+    "n": 52,
+    "options": {
+     "A": "ended",
+     "B": "got",
+     "C": "grew",
+     "D": "gave"
+    },
+    "a": "A",
+    "why": "主语 Rozelle，空后 up leaving school。end up doing 表示「结果却做了……」，这里讲资助计划受挫之后，他最终暂时离校工作。"
+   },
+   {
+    "n": 53,
+    "options": {
+     "A": "for",
+     "B": "in",
+     "C": "until",
+     "D": "at"
+    },
+    "a": "C",
+    "why": "主干 Rozelle ended up leaving school temporarily to work；随后到 two years later 出现转折点，他才被派往中国。四项中 until 可表达这段工作延续到何时。汇编在 two years later 后省缺主语，理解时可补 he。"
+   },
+   {
+    "n": 54,
+    "options": {
+     "A": "asked",
+     "B": "lent",
+     "C": "called",
+     "D": "sent"
+    },
+    "a": "D",
+    "why": "下一分句说他去中国担任西方经济学讲师，Cornell 跟在 by 后是执行者。被动搭配 be sent to … by … 即「被……派往……」，填 sent。"
+   },
+   {
+    "n": 55,
+    "options": {
+     "A": "interview",
+     "B": "invitation",
+     "C": "example",
+     "D": "order"
+    },
+    "a": "B",
+    "why": "upon receiving an … 说明是什么促成了派遣，from Nanjing Agricultural University 说明来源。高校邀请学者讲课，收到的是 invitation，前面也可用不定冠词 an。"
+   }
+  ]
+ },
+ {
+  "id": "short",
+  "title": "简答题",
+  "topic": "老年人如何面对听力变化",
+  "paragraphs": [
+   "A man wondered if his wife had a hearing problem. One night he stood behind her while she sat reading and asked, “Honey, can you hear me?” There was no response, so he moved closer. “Honey, can you hear me?” There was still no response, so he moved right behind her. “Honey, can you hear me?” “For the third time — yes!”",
+   "The inability to hear and understand spoken language is one of the most significant sensors issues that affect older adults. Hearing loss may result from perceptual problems in the brain itself. Training programs, such as learning to speechread, can help older adults optimize the hearing they do have.",
+   "The joke at the beginning shows an important truth about age-related hearing loss: the person with problem may be the last one to admit it. Many individuals who begin struggle with hearing loss go through a period of denial; after all, it’s easier to tell yourself that other people speak unclearly than it is to confront a significant listening problem. Left untreated, the social isolation created by age-related hearing loss can negatively affect an older adult’s quality life.",
+   "It may come as a surprise to learn that baby boomers, the first generation exposed to loud music on a regular basis, may actually have better hearing than their parents’ generation. This could be due to a decline in smoking rates, lower rates of employment in industrial jobs, and a greater use of hearing protection. However, their own children may not be as fortune, given the tendency of teenagers to listen to music via earphones at high volume."
+  ],
+  "questions": [
+   {
+    "n": 56,
+    "stem": "Who had a hearing problem in the joke?",
+    "answerText": "The husband.",
+    "quote": "For the third time — yes!",
+    "why": "妻子已经回答三次，丈夫一直没听见。区分谁发问和谁没有听到，才能读懂笑话的转折。"
+   },
+   {
+    "n": 57,
+    "stem": "What can help older adults optimize the hearing they have?",
+    "answerText": "Training programs such as learning to speechread.",
+    "quote": "Training programs, such as learning to speechread",
+    "why": "第二段把训练计划作主语，举读唇训练为例。题目要的是帮助利用现有听力的方法。"
+   },
+   {
+    "n": 58,
+    "stem": "How do many older adults respond to hearing loss at first?",
+    "answerText": "They deny they have a hearing problem.",
+    "quote": "go through a period of denial",
+    "why": "at first 对应 begin 和 a period of denial。用动词 deny 说清他们否认自己有听力问题。"
+   },
+   {
+    "n": 59,
+    "stem": "Baby boomers have ____________________ hearing than their parents.",
+    "answerText": "better",
+    "quote": "may actually have better hearing than their parents",
+    "why": "空后 hearing than their parents 要求比较级。末段明确使用 better hearing。"
+   },
+   {
+    "n": 60,
+    "stem": "Why are baby boomers’ children not so fortunate?",
+    "answerText": "They tend to listen to loud music through earphones.",
+    "quote": "teenagers to listen to music via earphones at high volume",
+    "why": "given 引出原因，危险来自使用耳机并把音量开得很大。两处信息都保留。"
+   }
+  ],
+  "directions": "每题用不超过 10 个英语单词回答问题或补全句子。"
+ },
+ {
+  "id": "c2e",
+  "title": "汉译英",
+  "topic": "推断、倒装与条件",
+  "paragraphs": [],
+  "questions": [
+   {
+    "n": 61,
+    "stem": "________________（人们认为） that he has his eye on the 2024 presidential election.",
+    "answerText": "It is believed that he has his eye on the 2024 presidential election.",
+    "fill": "It is believed",
+    "why": "空后已有 that 从句，用 It is believed that … 表示一种普遍看法。it 先占据主语位置；belief 的内容由 that 从句补出。",
+    "mapping": [
+     [
+      "人们",
+      "It",
+      "英语采用形式主语"
+     ],
+     [
+      "认为",
+      "is believed",
+      "被动表达普遍看法"
+     ]
+    ]
+   },
+   {
+    "n": 62,
+    "stem": "He is very familiar with this story, so he must ________________（读过那本书）.",
+    "answerText": "He is very familiar with this story, so he must have read the book.",
+    "fill": "have read the book",
+    "why": "前文从他熟悉故事这一现象推断过去读过。must 已给出，情态动词后用 have 加过去分词 read。",
+    "mapping": [
+     [
+      "读过",
+      "have read",
+      "与 must 合成对过去的肯定推测"
+     ],
+     [
+      "那本书",
+      "the book",
+      "read 的宾语"
+     ]
+    ]
+   },
+   {
+    "n": 63,
+    "stem": "Hangzhou, which ________________（以西湖闻名）, attracts people all over the world.",
+    "answerText": "Hangzhou, which is famous for the West Lake, attracts people all over the world.",
+    "fill": "is famous for the West Lake",
+    "why": "which 指代单数 Hangzhou，在非限制性定语从句中作主语。写 is famous for，再接闻名的事物。西湖也常直接称 West Lake。",
+    "mapping": [
+     [
+      "以……闻名",
+      "is famous for",
+      "单数主语后的系表结构"
+     ],
+     [
+      "西湖",
+      "the West Lake",
+      "for 的宾语，也可写 West Lake"
+     ]
+    ]
+   },
+   {
+    "n": 64,
+    "stem": "Were I you, ________________（我会告诉他事实）.",
+    "answerText": "Were I you, I would tell him the truth.",
+    "fill": "I would tell him the truth",
+    "why": "Were I you 相当于 If I were you，假设与现在事实相反。结果用 would 加动词原形，tell 后写人和告知的内容。",
+    "mapping": [
+     [
+      "我会告诉",
+      "I would tell",
+      "假设的结果"
+     ],
+     [
+      "他事实",
+      "him the truth",
+      "间接宾语和直接宾语"
+     ]
+    ]
+   },
+   {
+    "n": 65,
+    "stem": "No sooner ________________（我回到家） than it began to rain.",
+    "answerText": "No sooner had I got home than it began to rain.",
+    "fill": "had I got home",
+    "why": "No sooner … than … 表示刚一到家就开始下雨。先发生的回家用过去完成时，No sooner 置首把 had 提到主语前。",
+    "mapping": [
+     [
+      "我刚回到",
+      "had I got",
+      "过去完成时部分倒装"
+     ],
+     [
+      "家",
+      "home",
+      "地点副词，不加 to"
+     ]
+    ]
+   }
+  ],
+  "directions": "把括号内的中文译成英语，补全句子。"
+ },
+ {
+  "id": "e2c",
+  "title": "英译汉",
+  "topic": "读书、藏书与图书馆",
+  "paragraphs": [
+   "(66) It’s often said that reading and collecting books are two different hobbies — and buying books can get experience. Charity shops are one solution, especially if you aren’t looking for new books.",
+   "The emergence of online charity shops makes it even easier to find books when you’re looking for something specific. (67) If you’re struggling for space, why not return books to them after reading?",
+   "Libraries are also a great resource. However, it can be difficult to find time to visit and the pandemic has often shortened their opening hours. There’s a simple solution. Many libraries now have online offerings, from e-books to audiobooks to magazines. All you need is your library card.",
+   "You can even request books and they’ll be automatically downloaded to your phone when ready. (68) In this way, you can save space and limit your spending. You can also support libraries and authors.",
+   "This does tie your reading ability to your phone’s charge and could increase your screen time. But it’s also a great way to associate reading with something you already use, alongside providing free access to books. (69) The library system also encourages immediate reading rather than an endless “to be read” list — if you don’t use it, you lose it.",
+   "(70) Once you’ve got your books, the next step is reading them. That’s not as easy as it sounds, as anyone with shelves of unread books can testify.",
+   "Building a new habit into your daily routine can be tough. James Clear’s method of habit stacking is a good solution. Just as reading on a phone or tablet associates reading with a device you already use, habit stacking involves using activities you already do to build reading into daily routine."
+  ],
+  "questions": [
+   {
+    "n": 66,
+    "stem": "It’s often said that reading and collecting books are two different hobbies",
+    "answerText": "人们常说，读书和藏书是两种不同的爱好。",
+    "why": "It’s often said that 可按中文习惯译为“人们常说”。that 从句中 reading 与 collecting 是并列主语，所以对应“两种爱好”。",
+    "mapping": [
+     [
+      "It’s often said that",
+      "人们常说",
+      "被动引述"
+     ],
+     [
+      "reading and collecting books",
+      "读书和藏书",
+      "两个并列主语"
+     ],
+     [
+      "are two different hobbies",
+      "是两种不同的爱好",
+      "系表"
+     ]
+    ]
+   },
+   {
+    "n": 67,
+    "stem": "If you’re struggling for space, why not return books to them after reading?",
+    "answerText": "如果你正为存书空间发愁，何不在读完后把书送回这些慈善商店呢？",
+    "why": "space 在上下文中指存放书的空间。them 指前面说的慈善商店，why not 用疑问形式提建议。",
+    "mapping": [
+     [
+      "If you’re struggling for space",
+      "如果你正为存书空间发愁",
+      "条件"
+     ],
+     [
+      "why not return books to them",
+      "何不把书送回这些慈善商店",
+      "建议与代词所指"
+     ],
+     [
+      "after reading",
+      "读完后",
+      "时间"
+     ]
+    ]
+   },
+   {
+    "n": 68,
+    "stem": "In this way, you can save space and limit your spending.",
+    "answerText": "用这种办法，你既能节省空间，也能控制开支。",
+    "why": "In this way 承接前面使用图书馆线上借阅服务的做法。save 与 limit 共用 can，是并列的两个好处。",
+    "mapping": [
+     [
+      "In this way",
+      "用这种办法",
+      "方式"
+     ],
+     [
+      "you can save space",
+      "你能节省空间",
+      "第一个结果"
+     ],
+     [
+      "and limit your spending",
+      "也能控制开支",
+      "第二个结果"
+     ]
+    ]
+   },
+   {
+    "n": 69,
+    "stem": "The library system also encourages immediate reading",
+    "answerText": "图书馆的借阅制度也促使人们尽快把书读起来。",
+    "why": "library system 在本段特指借阅、到期归还的制度。encourages 后接名词 reading，中文可补出实际阅读的人并用动词表达。",
+    "mapping": [
+     [
+      "The library system",
+      "图书馆的借阅制度",
+      "主语"
+     ],
+     [
+      "also encourages",
+      "也促使",
+      "谓语"
+     ],
+     [
+      "immediate reading",
+      "人们尽快把书读起来",
+      "宾语"
+     ]
+    ]
+   },
+   {
+    "n": 70,
+    "stem": "Once you’ve got your books, the next step is reading them.",
+    "answerText": "书一到手，下一步就是读它们了。",
+    "why": "Once 引时间从句，you’ve got 表示已经取得。主句 the next step is … 中，reading them 作表语，them 指书。",
+    "mapping": [
+     [
+      "Once you’ve got your books",
+      "书一到手",
+      "时间从句"
+     ],
+     [
+      "the next step is",
+      "下一步就是",
+      "主系结构"
+     ],
+     [
+      "reading them",
+      "读这些书",
+      "动名词表语"
+     ]
+    ]
+   }
+  ],
+  "directions": "结合文章上下文，将第 66—70 题对应的英文译成中文。"
+ },
+ {
+  "id": "writing",
+  "title": "写作",
+  "topic": "传播中国文化的好办法",
+  "essayTitle": "The Best Way to Spread Chinese Culture",
+  "prompt": [
+   "Directions: For this part, you are allowed 30 minutes to write a composition on the topic The Best Way to Spread Chinese Culture. You should write about 120 words following the Chinese outline given below. Please Write your translation on The Answer Sheet.",
+   "1. 传播中国文化的重要性",
+   "2. 你认为传播中国文化最好的方式（如建网站、写书、拍电影、举办活动等）及理由"
+  ],
+  "plan": [
+   {
+    "title": "先回答为什么要传播",
+    "body": "可以从一个具体误解说起，例如有人只知道端午节吃粽子，却不熟悉这个节日里家人相聚的情景。这样“帮助相互理解”便有了内容。"
+   },
+   {
+    "title": "只展开一种方式",
+    "body": "范文选择举办小型文化体验活动。围绕一张桌子、一片粽叶、一段家人包粽子的记忆来写，比同时列网站、书和电影更容易展开。"
+   },
+   {
+    "title": "说明为什么这种方式好",
+    "body": "强调现场能提问、能交流，亲手做过还能记住细节。结尾回到人与人之间对生活习惯的理解。"
+   }
+  ],
+  "model": [
+   [
+    {
+     "en": "Sharing Chinese culture can help people understand the everyday life behind the names of our festivals.",
+     "zh": "传播中国文化，可以让人们了解这些节日名称背后的日常生活。",
+     "analysis": "Sharing Chinese culture 整体作主语。help people understand 是“帮助人们理解”，behind ... 说明想了解的生活与节日的关系。"
+    },
+    {
+     "en": "I think a small workshop is one of the best ways to begin.",
+     "zh": "我认为，小型体验活动是很好的起点之一。",
+     "analysis": "I think 后接省略 that 的宾语从句。one of the best ways 要用复数 ways，to begin 作后置定语。"
+    }
+   ],
+   [
+    {
+     "en": "At a workshop for the Dragon Boat Festival, visitors could learn to wrap rice in bamboo leaves.",
+     "zh": "在端午节体验活动中，参加者可以学习用竹叶包糯米。",
+     "analysis": "visitors could learn 是主干，to wrap ... 为学做的事情。wrap something in ... 表示“用……包裹某物”。"
+    },
+    {
+     "en": "While their hands are busy, a host could explain why her family makes an extra basket for its neighbors.",
+     "zh": "大家手上忙着包粽子时，主持人可以说说她家为什么要多包一篮送给邻居。",
+     "analysis": "While 引出时间背景。主句是 a host could explain，why 从句给出她要讲的内容，其中 its 指她家。"
+    },
+    {
+     "en": "Guests could ask questions as they work and share a similar custom from home.",
+     "zh": "参加者可以边做边问，也可以分享自己家乡类似的习俗。",
+     "analysis": "Guests 共用 ask 和 share 两个谓语。as they work 指他们动手包粽子的时候，from home 修饰 custom。"
+    }
+   ],
+   [
+    {
+     "en": "An afternoon like this gives visitors something they can do again with their own families.",
+     "zh": "这样的一个下午，让来访者学到了一件可以回家与家人再做一遍的事。",
+     "analysis": "主语 An afternoon like this，谓语 gives。something 是直接宾语，后面省略关系代词的从句说明它具体指什么。"
+    },
+    {
+     "en": "They may forget the date of the festival, but they will remember the person who showed them how to fold the first leaf.",
+     "zh": "他们也许会忘记节日在几月几日，却会记住那位教他们折第一片粽叶的人。",
+     "analysis": "but 连接相互映照的两个分句。who 修饰 person，how to fold the first leaf 说明教的内容。"
+    },
+    {
+     "en": "That memory gives them a reason to keep the conversation going.",
+     "zh": "这段记忆会让他们愿意把这场交流延续下去。",
+     "analysis": "That memory 回指亲手包粽子的经历。to keep ... 修饰 a reason，keep the conversation going 表示“让交流继续”。"
+    }
+   ]
+  ]
+ }
+]

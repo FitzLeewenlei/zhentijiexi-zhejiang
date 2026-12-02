@@ -1,0 +1,327 @@
+{
+ "narris": [
+  "proper",
+  "纳里斯（调查公司名称的一部分）",
+  "narris"
+ ],
+ "ayoob": [
+  "proper",
+  "阿尤布（姓氏）",
+  "ayoob"
+ ],
+ "kihye": [
+  "proper",
+  "人名，护士研究的作者",
+  "kihye"
+ ],
+ "syal": [
+  "proper",
+  "赛尔（姓氏）",
+  "syal"
+ ],
+ "zubernis": [
+  "proper",
+  "祖伯尼斯（姓氏）",
+  "zubernis"
+ ],
+ "yashung": [
+  "proper",
+  "人名，文中的魏女士",
+  "yashung"
+ ],
+ "zarela": [
+  "proper",
+  "扎雷拉（人名）",
+  "zarela"
+ ],
+ "hickcox": [
+  "proper",
+  "希科克斯（姓氏）",
+  "hickcox"
+ ],
+ "rollemberg": [
+  "proper",
+  "罗伦伯格（姓氏）",
+  "rollemberg"
+ ],
+ "medline": [
+  "proper",
+  "医学文献数据库名",
+  "medline"
+ ],
+ "yanagisawa": [
+  "proper",
+  "柳泽（姓氏）",
+  "yanagisawa"
+ ],
+ "lujiao": [
+  "proper",
+  "文中江南古镇的地名",
+  "lujiao"
+ ],
+ "schvartsman": [
+  "proper",
+  "施瓦茨曼（姓氏）",
+  "schvartsman"
+ ],
+ "brumadinbo": [
+  "proper",
+  "巴西矿坝所在地名",
+  "brumadinbo"
+ ],
+ "pixelicious": [
+  "proper",
+  "文中摄影机构的名称",
+  "pixelicious"
+ ],
+ "bhavik": [
+  "proper",
+  "巴维克（人名）",
+  "bhavik"
+ ],
+ "aanadibai": [
+  "proper",
+  "阿南迪拜（人名）",
+  "aanadibai"
+ ],
+ "joshee": [
+  "proper",
+  "乔希（姓氏）",
+  "joshee"
+ ],
+ "wmcp": [
+  "proper",
+  "宾夕法尼亚女子医学院",
+  "wmcp"
+ ],
+ "kolhapour": [
+  "proper",
+  "戈尔哈布尔（印度地名）",
+  "kolhapour"
+ ],
+ "kolhapur": [
+  "proper",
+  "戈尔哈布尔（印度地名）",
+  "kolhapur"
+ ],
+ "pinchas": [
+  "proper",
+  "平哈斯（人名）",
+  "pinchas"
+ ],
+ "potpinka": [
+  "proper",
+  "波廷卡（姓氏）",
+  "potpinka"
+ ],
+ "gillffigham": [
+  "proper",
+  "吉林厄姆（姓氏）",
+  "gillffigham"
+ ],
+ "chaoying": [
+  "proper",
+  "人名，交易会的宣传负责人",
+  "chaoying"
+ ],
+ "weiyong": [
+  "proper",
+  "人名，文中的参展商",
+  "weiyong"
+ ],
+ "fuyue": [
+  "proper",
+  "文中日用品公司的名称",
+  "fuyue"
+ ],
+ "hospicio": [
+  "proper",
+  "奥斯皮西奥（智利地名的一部分）",
+  "hospicio"
+ ],
+ "chatgpt": [
+  "proper",
+  "一种对话式人工智能工具",
+  "chatgpt"
+ ],
+ "ghiuseppe": [
+  "proper",
+  "朱塞佩（人名）",
+  "ghiuseppe"
+ ],
+ "auatin": [
+  "proper",
+  "奥斯汀（人名，原文异拼）",
+  "auatin"
+ ],
+ "iplayer": [
+  "proper",
+  "英国广播公司的流媒体平台",
+  "iplayer"
+ ],
+ "velib": [
+  "proper",
+  "巴黎的公共自行车服务",
+  "velib"
+ ],
+ "buykers": [
+  "proper",
+  "文中网站的名称",
+  "buykers"
+ ],
+ "feelunique": [
+  "proper",
+  "文中品牌的名称",
+  "feelunique"
+ ],
+ "d.c": [
+  "proper",
+  "哥伦比亚特区",
+  "d.c"
+ ],
+ "u.n": [
+  "proper",
+  "联合国",
+  "u.n"
+ ],
+ "u.s": [
+  "proper",
+  "美国",
+  "u.s"
+ ],
+ "u.k": [
+  "proper",
+  "英国",
+  "u.k"
+ ],
+ "b.s": [
+  "proper",
+  "理学学士",
+  "b.s"
+ ],
+ "beijing": [
+  "proper",
+  "北京",
+  "beijing"
+ ],
+ "qing": [
+  "proper",
+  "清朝（中国朝代）",
+  "qing"
+ ],
+ "counsin's": [
+  "n",
+  "表亲的（原文拼写有误）",
+  "cousin"
+ ],
+ "woukd": [
+  "aux",
+  "会（原文拼写有误）",
+  "would"
+ ],
+ "scahool": [
+  "n",
+  "学校（原文拼写有误）",
+  "school"
+ ],
+ "birdesmaids": [
+  "n",
+  "伴娘（原文拼写有误）",
+  "bridesmaid"
+ ],
+ "satify": [
+  "v",
+  "满足（原文拼写有误）",
+  "satisfy"
+ ],
+ "maozart": [
+  "proper",
+  "莫扎特（原文拼写有误）",
+  "mozart"
+ ],
+ "shangdong": [
+  "proper",
+  "山东（原文拼写有误）",
+  "shandong"
+ ],
+ "obstetries": [
+  "n",
+  "产科学（原文拼写有误）",
+  "obstetrics"
+ ],
+ "invalved": [
+  "v",
+  "参与（原文拼写有误）",
+  "involve"
+ ],
+ "wamed": [
+  "v",
+  "警告（原文拼写有误）",
+  "warn"
+ ],
+ "aretic": [
+  "proper",
+  "北极（原文拼写有误）",
+  "arctic"
+ ],
+ "researchby": [
+  "n",
+  "研究（原文连写了 by）",
+  "research"
+ ],
+ "itcan": [
+  "pron",
+  "它能（原文连写了 can）",
+  "it"
+ ],
+ "migratorybirds": [
+  "n",
+  "候鸟（原文两词连写）",
+  "bird"
+ ],
+ "wisdom'or": [
+  "n",
+  "智慧（原文连写了 or）",
+  "wisdom"
+ ],
+ "a.m": [
+  "adv",
+  "上午",
+  "a.m."
+ ],
+ "p.m": [
+  "adv",
+  "下午",
+  "p.m."
+ ],
+ "zzz's": [
+  "n",
+  "睡眠（非正式用语）",
+  "sleep"
+ ],
+ "x-ers": [
+  "n",
+  "X 世代的人",
+  "generation"
+ ],
+ "lt": [
+  "pron",
+  "它（原文中 It 的排印形式）",
+  "it"
+ ],
+ "schvartsman's": [
+  "proper",
+  "施瓦茨曼的",
+  "schvartsman"
+ ],
+ "hickcox's": [
+  "proper",
+  "希科克斯的",
+  "hickcox"
+ ],
+ "joshee's": [
+  "proper",
+  "乔希的",
+  "joshee"
+ ]
+}

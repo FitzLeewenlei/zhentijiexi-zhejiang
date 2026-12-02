@@ -1,0 +1,1262 @@
+[
+ {
+  "id": "r1",
+  "title": "阅读理解",
+  "paragraphs": [
+   "A U.N. report says water is in demand around the world as temperatures on Earth's surface rise and demand grows along with populations. The report was released this week at the World-Water Forum in Brasilia. The conference has been described as the world's largest water-related event.",
+   "Federal District Governor Rodrigo Rollemberg spoke at a panel discussion on Tuesday at the forum. He described water shortages as a worldwide problem. The public water supply has less water because of low rainfall as well as fast and disorderly growth in Brasilia, which Is part of the Federal District, Rollemberg said. In January 2016,after three years of little rain, district officials began limiting how much water people could use. The governments of the Federal District and the nearby state of Goias also gave$166 million to develop water infrastructure.",
+   "Demand around the world is expected to increase by nearly one-third by 2050. By then,5 billion people could be left with poor access to water, the U.N.warned in its 2018 World Water Development Report. To avoid such a crisis, U.N.officials called for“nature-based solutions”that use or copy natural processes that should be used to increase water availability. They said solutions could include changing farming methods so fields keep more moisture and nutrients, collecting rainwater, and protecting wetlands. The officials also proposed reestablishing floodplains and said that plants could be grown on housetops. Such proposals will become more important as water industries grow."
+  ],
+  "questions": [
+   {
+    "n": 1,
+    "stem": "Who talked about water shortages in Brasilia at a panel discussion?",
+    "options": {
+     "A": "Journalist",
+     "B": "A U.N.official",
+     "C": "A Federal District official",
+     "D": "An official from the state of Goias"
+    },
+    "a": "C",
+    "quote": "Federal District Governor Rodrigo Rollemberg spoke at a panel discussion on Tuesday at the forum. He described water shortages as a worldwide problem.",
+    "why": "先看讲话者的头衔 Federal District Governor，可知 Rodrigo Rollemberg 是联邦区官员。",
+    "reject": {
+     "A": "原文给出的身份是州长级地方官员，未写记者。",
+     "B": "联合国发布报告，作小组发言的是地方官员。",
+     "D": "戈亚斯州出现在后面的投资信息中。"
+    }
+   },
+   {
+    "n": 2,
+    "stem": "What is among the reasons for less public water supply in Brasilia?",
+    "options": {
+     "A": "Waste of rainwater",
+     "B": "Insufficient rainfall",
+     "C": "Growing plants on the roofs",
+     "D": "Development in infrastructure"
+    },
+    "a": "B",
+    "quote": "The public water supply has less water because of low rainfall as well as fast and disorderly growth in Brasilia, which Is part of the Federal District, Rollemberg said.",
+    "why": "定位 because of，其后两个成因中 low rainfall 就是降雨不足，对应 insufficient rainfall。",
+    "reject": {
+     "A": "降雨少与浪费雨水是两件事。",
+     "C": "屋顶种植物是建议采取的措施。",
+     "D": "基建是应对问题的投资。"
+    }
+   },
+   {
+    "n": 3,
+    "stem": "What did the Federal District government do to deal with water shortage?",
+    "options": {
+     "A": "They controlled population",
+     "B": "They limited water consumption",
+     "C": "They invested in artificial rainmaking",
+     "D": "They suggested\"nature-based solution s\""
+    },
+    "a": "B",
+    "quote": "In January 2016,after three years of little rain, district officials began limiting how much water people could use. The governments of the Federal District and the nearby state of Goias also gave$166 million to develop water infrastructure.",
+    "why": "district officials began limiting how much water people could use，正是限制用水量。",
+    "reject": {
+     "A": "提到人口增长造成压力，没有说采取控制人口的政策。",
+     "C": "资金用于供水基础设施，未提人工降雨。",
+     "D": "“借助自然的解决办法”由联合国官员呼吁。"
+    }
+   },
+   {
+    "n": 4,
+    "stem": "What is NOT a“nature-based solution”?",
+    "options": {
+     "A": "Gathering rainwater",
+     "B": "Preserving wetlands",
+     "C": "Sustaining water in sol",
+     "D": "Building house on floodplains"
+    },
+    "a": "D",
+    "quote": "They said solutions could include changing farming methods so fields keep more moisture and nutrients, collecting rainwater, and protecting wetlands. The officials also proposed reestablishing floodplains and said that plants could be grown on housetops.",
+    "why": "找出不在清单中的办法。原文说 reestablishing floodplains，即恢复洪泛平原；在洪泛平原上盖房反倒改变了该措施。",
+    "reject": {
+     "A": "collecting rainwater 对应 gathering rainwater。",
+     "B": "protecting wetlands 对应 preserving wetlands。",
+     "C": "让农田保有更多水分正是改变耕作方式的目的。"
+    }
+   },
+   {
+    "n": 5,
+    "stem": "What's the main idea of this passage?",
+    "options": {
+     "A": "Brasilia is facing the problem of water shortages",
+     "B": "The world has found a solution of water shortages",
+     "C": "The world is facing the problem of water shortages",
+     "D": "A report was released at the world water Forum in Brasilia"
+    },
+    "a": "C",
+    "quote": "A U.N. report says water is in demand around the world as temperatures on Earth's surface rise and demand grows along with populations. He described water shortages as a worldwide problem. Demand around the world is expected to increase by nearly one-third by 2050.",
+    "why": "开头提出世界性用水需求增长，巴西利亚是具体例子，后面又回到全球预警和应对办法。概括应覆盖全球缺水问题。",
+    "reject": {
+     "A": "只概括了巴西利亚这一例子。",
+     "B": "文中提出建议，未宣告全球已经解决缺水。",
+     "D": "报告发布的地点是新闻背景，不能覆盖主要内容。"
+    }
+   }
+  ],
+  "topic": "全球缺水与自然解决办法"
+ },
+ {
+  "id": "r2",
+  "title": "阅读理解",
+  "paragraphs": [
+   "The Queen has only given one interview while a sovereign. Her true personality remains elusive to the public. However, one thing is clear: Queen Elizabeth is an introvert Introverts prefer quiet environments and feel energized from spending time alone or with people they know well. They aren't necessarily shy, but they do tend to be more reserved and guarded with strangers. Fellow introverts will appreciate how draining an average day for Her Majesty must be.",
+   "Fortunately, the Queen has some tricks to make public engagements easier. Just like us commoners rely on friends to save us from awkward situations or boring conversations, she subtly signals to her staff when she wants an intervention If she places her handbag on the table, it indicates that she wants the event to end in the next five minutes. For more urgent situations, putting her bag on the floor shows that she wants her lady-in-waiting to rescue her immediately.",
+   "Most comfortable in the countryside, the Queen has a well-known passion for horses and dogs. There is a scene in the hit Netflix show The Crown which reveals a fascinating side of the monarch. While giving Jackie Kennedy a personal tour of Buckingham Palace, the two women find themselves bonding over their respective positions as introverted women who have found themselves in the limelight. Surrounded by the Queen's beloved dogs, both women admit they are happiest around animals and that their extroverted sisters would have been much better suited to their public roles"
+  ],
+  "questions": [
+   {
+    "n": 6,
+    "stem": "The underlined word\"draining\"(Paragraph 1) is the closest in meaning to",
+    "options": {
+     "A": "frustrating",
+     "B": "exhausting",
+     "C": "demanding",
+     "D": "aspiring"
+    },
+    "a": "B",
+    "quote": "However, one thing is clear: Queen Elizabeth is an introvert Introverts prefer quiet environments and feel energized from spending time alone or with people they know well. Fellow introverts will appreciate how draining an average day for Her Majesty must be.",
+    "why": "内向者常靠独处恢复精力，而女王日常有很多公众活动。draining 形容这种日程消耗精力，最接近 exhausting。",
+    "reject": {
+     "A": "frustrating 突出令人挫败，文中强调精力消耗。",
+     "C": "demanding 侧重要求高，未直接表达疲惫的结果。",
+     "D": "aspiring 表示有抱负的，无法形容这里的日程。"
+    }
+   },
+   {
+    "n": 7,
+    "stem": "To be rescued immediately in a public engagement, the Queen would",
+    "options": {
+     "A": "end the event within five minutes",
+     "B": "place her handbag on the table",
+     "C": "wave to her lady-in-waiting",
+     "D": "put her bag on the floor"
+    },
+    "a": "D",
+    "quote": "Just like us commoners rely on friends to save us from awkward situations or boring conversations, she subtly signals to her staff when she wants an intervention If she places her handbag on the table, it indicates that she wants the event to end in the next five minutes. For more urgent situations, putting her bag on the floor shows that she wants her lady-in-waiting to rescue her immediately.",
+    "why": "抓住题干 immediately。包放地上表示情况较急，女侍从要马上解围。",
+    "reject": {
+     "A": "五分钟内结束对应较不紧急的信号。",
+     "B": "把包放桌上表示希望五分钟内结束。",
+     "C": "文中没说女王靠挥手发出这一信号。"
+    }
+   },
+   {
+    "n": 8,
+    "stem": "In the last paragraph, the underlined expression“the two women find themselves bonding over their respective positions”means that the two ladies",
+    "options": {
+     "A": "admire each other",
+     "B": "help each other in public",
+     "C": "grow closer to each other",
+     "D": "show respect for each other"
+    },
+    "a": "C",
+    "quote": "While giving Jackie Kennedy a personal tour of Buckingham Palace, the two women find themselves bonding over their respective positions as introverted women who have found themselves in the limelight. Surrounded by the Queen's beloved dogs, both women admit they are happiest around animals and that their extroverted sisters would have been much better suited to their public roles",
+    "why": "两人分享被置于聚光灯下的内向者这一经历，又谈起都喜欢动物，bonding 是由共同感受而变得亲近。",
+    "reject": {
+     "A": "bonding 着重关系拉近，文中未强调她们赞赏彼此。",
+     "B": "共同交谈没有变成彼此在公众场合提供帮助。",
+     "D": "表示尊重不等于因共同点而变亲近。"
+    }
+   },
+   {
+    "n": 9,
+    "stem": "Queen Elizabeth and Jackie Kennedy share the following traits or facts EXCEPT that",
+    "options": {
+     "A": "both have sisters",
+     "B": "both love animals",
+     "C": "both enjoy being in public",
+     "D": "both are introverted women"
+    },
+    "a": "C",
+    "quote": "While giving Jackie Kennedy a personal tour of Buckingham Palace, the two women find themselves bonding over their respective positions as introverted women who have found themselves in the limelight. Surrounded by the Queen's beloved dogs, both women admit they are happiest around animals and that their extroverted sisters would have been much better suited to their public roles",
+    "why": "题目问两人没有的共同特征。她们性格内向，认为外向的姐妹可能更适合公开角色，故“都喜欢出现在公众面前”不成立。",
+    "reject": {
+     "A": "their … sisters 提到两位各自的姐妹。",
+     "B": "both women admit they are happiest around animals 表明两人爱动物。",
+     "D": "作者直接称两人为 introverted women。"
+    }
+   },
+   {
+    "n": 10,
+    "stem": "The author s attitude can be described as",
+    "options": {
+     "A": "neutral",
+     "B": "critical",
+     "C": "pessimistic",
+     "D": "subjective"
+    },
+    "a": "A",
+    "quote": "Fortunately, the Queen has some tricks to make public engagements easier. Just like us commoners rely on friends to save us from awkward situations or boring conversations, she subtly signals to her staff when she wants an intervention If she places her handbag on the table, it indicates that she wants the event to end in the next five minutes. Most comfortable in the countryside, the Queen has a well-known passion for horses and dogs.",
+    "why": "作者举手提包暗号、喜爱动物等事例介绍女王的性格和处事方式。四项中，以 neutral 概括这种说明性笔调最合适。",
+    "reject": {
+     "B": "作者没有指责她使用暗号。",
+     "C": "没有对女王的处境或未来作悲观预测。",
+     "D": "文章以行为事例说明其特点，个人好恶不是叙述重心。"
+    }
+   }
+  ],
+  "topic": "女王如何应对公众场合"
+ },
+ {
+  "id": "r3",
+  "title": "阅读理解",
+  "paragraphs": [
+   "Back when Disney products were to be watched, not experienced, Walt Disney had a vision: a theme park that felt like stepping into a magical new place. Now, we can finally witness Walt's first dream. Before construction could start, Walt needed funding. He and his friend Herb Ryman put their heads together and mapped out their dream for the Disneyland. In just one frenzied 1953 weekend, their idea came to life on paper--and you'll notice both subtle differences from and remarkable similarities to the modern Anaheim, California, park.",
+   "Like today, visitors would have entered the park into a Main Street USA-type area. The tunnels aren't as wide as they were imagined more than 60 years ago, but park-goers are still greeted with a train passing overhead as they make their way toward the magic.(Even with a modern Disneyland map, it's tough to find these secret Disney park spots you never knew existed.) Walt always hoped for a castle as a focal point of the park, but its real-life copy changed from his initial dream. The first palace was a sprawling fortress, hiding a massive carousel beyond its walls. Now, Sleeping Beauty Castle has more intricate spires, and King Arthur Carrousel takes its spins in Fantasyland, behind the palace.",
+   "Walt’s vision for the Mark Twain steamboat circling around Tom Sawyer Island and its Pirate's Lair hasn't changed much, though at that point it was called Frontier Country instead of Frontierland. That wasn't the only name change, though. World of Tomorrow turned into Tomorrowland-and eventually lost its rocket. Astronauts walked on the moon 14 years after the park was built, making the Rocket to the Moon seem out-of-date. Meanwhile, True-life Adventureland lost its first word, while most of the areas took on totally different themes."
+  ],
+  "questions": [
+   {
+    "n": 11,
+    "stem": "What was Walt Disney's first dream?",
+    "options": {
+     "A": "To build a theme park",
+     "B": "To draw a map on paper",
+     "C": "To travel in a magic place",
+     "D": "To design a series of products"
+    },
+    "a": "A",
+    "quote": "Back when Disney products were to be watched, not experienced, Walt Disney had a vision: a theme park that felt like stepping into a magical new place.",
+    "why": "冒号后的 a theme park 直接解释 Walt 的愿景。stepping into a magical new place 描绘入园感受，愿望本身是建园。",
+    "reject": {
+     "B": "把想法画到纸上是实现梦想的一步。",
+     "C": "进入魔法世界是游客体验的比喻。",
+     "D": "开头提到已有的迪士尼产品，没有说他的愿望是设计一系列产品。"
+    }
+   },
+   {
+    "n": 12,
+    "stem": "Before construction started, Walt Disney did the following things EXCEPT",
+    "options": {
+     "A": "getting funding",
+     "B": "planning the park",
+     "C": "drawing the park on paper",
+     "D": "daydreaming with a friend"
+    },
+    "a": "D",
+    "quote": "Before construction could start, Walt needed funding. He and his friend Herb Ryman put their heads together and mapped out their dream for the Disneyland. In just one frenzied 1953 weekend, their idea came to life on paper--and you'll notice both subtle differences from and remarkable similarities to the modern Anaheim, California, park.",
+    "why": "Walt 与友人确实合作规划，并在纸上画出了方案。daydreaming 指空想，不能概括这一具体行动。",
+    "reject": {
+     "A": "资金是开工前要落实的事项；原文措辞是 needed funding。",
+     "B": "mapped out their dream 表示规划乐园。",
+     "C": "came to life on paper 表明方案画成了图。"
+    }
+   },
+   {
+    "n": 13,
+    "stem": "Which of the following park spots has not changed much since Walt's vision came to life on paper?",
+    "options": {
+     "A": "Main Street area",
+     "B": "World of Tomorrow",
+     "C": "Sleeping Beauty Castle",
+     "D": "True-life Adventureland"
+    },
+    "a": "A",
+    "quote": "Like today, visitors would have entered the park into a Main Street USA-type area. Walt always hoped for a castle as a focal point of the park, but its real-life copy changed from his initial dream. World of Tomorrow turned into Tomorrowland-and eventually lost its rocket. Meanwhile, True-life Adventureland lost its first word, while most of the areas took on totally different themes.",
+    "why": "Like today 明说入口仍是 Main Street 风格。其余三处都在后文与最初设计作了对照。",
+    "reject": {
+     "B": "World of Tomorrow 后来改名，并失去了火箭景观。",
+     "C": "城堡的现实设计改变了最初构想。",
+     "D": "True-life Adventureland 的名称有变化。"
+    }
+   },
+   {
+    "n": 14,
+    "stem": "How many name changes have been mentioned in this passage?",
+    "options": {
+     "A": "One",
+     "B": "Two",
+     "C": "Three",
+     "D": "Four"
+    },
+    "a": "C",
+    "quote": "Walt’s vision for the Mark Twain steamboat circling around Tom Sawyer Island and its Pirate's Lair hasn't changed much, though at that point it was called Frontier Country instead of Frontierland. That wasn't the only name change, though. World of Tomorrow turned into Tomorrowland-and eventually lost its rocket. Meanwhile, True-life Adventureland lost its first word, while most of the areas took on totally different themes.",
+    "why": "逐一数有明确新旧名称的三组。Frontier Country 改为 Frontierland，World of Tomorrow 改为 Tomorrowland，True-life Adventureland 去掉第一个词。",
+    "reject": {
+     "A": "只计算一组会漏掉后两组。",
+     "B": "改名的第三处是 True-life Adventureland。",
+     "D": "城堡建筑和火箭的变化属于设施变化，不能另算一次改名。"
+    }
+   },
+   {
+    "n": 15,
+    "stem": "What is the theme of this passage?",
+    "options": {
+     "A": "A tour in Disneyland",
+     "B": "Walt Disney's life story",
+     "C": "The future of Disneyland",
+     "D": "Walt Disney's first dream"
+    },
+    "a": "D",
+    "quote": "Back when Disney products were to be watched, not experienced, Walt Disney had a vision: a theme park that felt like stepping into a magical new place. Now, we can finally witness Walt's first dream. In just one frenzied 1953 weekend, their idea came to life on paper--and you'll notice both subtle differences from and remarkable similarities to the modern Anaheim, California, park.",
+    "why": "文章从 Walt 对主题公园的最初梦想起笔，用第一张设计图与后来乐园对比，贯穿全文的是这一最初构想。",
+    "reject": {
+     "A": "文中比较方案和实景，未按游览路线介绍。",
+     "B": "作者只介绍建园构想这件事。",
+     "C": "主要对照的是过去的设计与后来建成的乐园，未预测未来。"
+    }
+   }
+  ],
+  "topic": "迪士尼乐园的第一张蓝图"
+ },
+ {
+  "id": "r4",
+  "title": "阅读理解",
+  "paragraphs": [
+   "You've made it. You managed to navigate your way through the airport;you breezed through security;and you successfully boarded the plane. Now you're comfortable in your seat in the cabin, and there's even a little hit of elbow room, as the night isn't fully booked for once With the hassle behind you, you settle in with your neck pillow, pop some Kenny G on your iPod, and get ready to spend quality time sleeping on a plane. And you're about to make a huge mistake that will put your health at risk, as reported by Travel+Leisure.",
+   "It's not because of the Kenny G. It's the shuteye part. According to Medline Plus, falling asleep during landing or takeoff could cause serious damage to your ears. It all has to do with the rapid changes in air pressure in the cabin. If you're awake, a natural response to alleviate pressure on your eardrums during takeoff and landing is to“pop”them, to maintain pressure equilibrium. If you're sleeping on a plane, you can't actively work to relax those muscles and release the tension, so you can become susceptible to dizziness, ear infections, eardrum damage, hearing loss and nose bleeds.“A quick change in altitude affects the air pressure in the ear”,says Angel Chalmers, a British pharmacist, via Express. “This leads to a vacuum in the Eustachian tubes which makes the ears feel blocked and sound dull.”",
+   "Keep those Eustachian tubes clear and keep those eyes open for at least another few minutes. Open that book you just bought in the terminal. After all, there are some major advantages to buying your reading material at the airport."
+  ],
+  "questions": [
+   {
+    "n": 16,
+    "stem": "The underlined sentence“You've made it”(Paragraph 1) means that you have managed?",
+    "options": {
+     "A": "to board the plane",
+     "B": "to get a bit of elbow room",
+     "C": "to get ready to sleep after boarding",
+     "D": "to make yourself comfortable after boarding"
+    },
+    "a": "A",
+    "quote": "You've made it. You managed to navigate your way through the airport;you breezed through security;and you successfully boarded the plane.",
+    "why": "第一句很简短，下一句解释完成了什么。经过机场和安检之后，you successfully boarded the plane 点明最终完成的是登机。",
+    "reject": {
+     "B": "有足够的手肘空间属于登机后的座位情况。",
+     "C": "准备睡觉是下一步。",
+     "D": "坐好并感到舒服发生在登机以后。"
+    }
+   },
+   {
+    "n": 17,
+    "stem": "What would damage your health when the plane takes off or lands?",
+    "options": {
+     "A": "using a neck pillow",
+     "B": "Shutting your eyes",
+     "C": "Listening to music",
+     "D": "Falling asleep"
+    },
+    "a": "D",
+    "quote": "It's the shuteye part. According to Medline Plus, falling asleep during landing or takeoff could cause serious damage to your ears.",
+    "why": "作者直接将 the shuteye part 解释成 falling asleep during landing or takeoff。题干问的是睡着这一行为。",
+    "reject": {
+     "A": "文章把颈枕放在开场描写中，未视为风险原因。",
+     "B": "只闭眼与已睡着不同，原文明确用 falling asleep。",
+     "C": "作者明确排除了听音乐这个解释。"
+    }
+   },
+   {
+    "n": 18,
+    "stem": "The underlined word“alleviate”(Paragraph 2) is the closest meaning to?",
+    "options": {
+     "A": "increase",
+     "B": "reduce",
+     "C": "maintain",
+     "D": "escape"
+    },
+    "a": "B",
+    "quote": "It all has to do with the rapid changes in air pressure in the cabin. If you're awake, a natural response to alleviate pressure on your eardrums during takeoff and landing is to“pop”them, to maintain pressure equilibrium.",
+    "why": "气压迅速变化，乘客醒着可通过调节来 alleviate pressure，也就是减轻耳膜压力。",
+    "reject": {
+     "A": "increase 是增加，方向相反。",
+     "C": "maintain 修饰的是 pressure equilibrium，即维持平衡；此处的动词修饰 pressure。",
+     "D": "escape 指逃离，不是降低压力的强度。"
+    }
+   },
+   {
+    "n": 19,
+    "stem": "Having a vacuum in the Eustachian tubes during takeoff and landing could cause unpleasant symptoms to the following body parts EXCEPT",
+    "options": {
+     "A": "the throat",
+     "B": "the nose",
+     "C": "the ears",
+     "D": "the head"
+    },
+    "a": "A",
+    "quote": "If you're sleeping on a plane, you can't actively work to relax those muscles and release the tension, so you can become susceptible to dizziness, ear infections, eardrum damage, hearing loss and nose bleeds.“A quick change in altitude affects the air pressure in the ear”,says Angel Chalmers, a British pharmacist, via Express. “This leads to a vacuum in the Eustachian tubes which makes the ears feel blocked and sound dull.”",
+    "why": "题问文中没有提到哪一部位。该处列出眩晕、耳部不适或听力问题、鼻出血，唯独未列咽喉症状。",
+    "reject": {
+     "B": "nose bleeds 明确涉及鼻子。",
+     "C": "ear infections 和 eardrum damage 明确涉及耳朵。",
+     "D": "dizziness（头晕）对应头部不适。"
+    }
+   },
+   {
+    "n": 20,
+    "stem": "The author suggests that you read a book during the plane taking off and landing",
+    "options": {
+     "A": "to amuse yourself",
+     "B": "to stay awake",
+     "C": "to keep your ears clear",
+     "D": "to make yourself comfortable"
+    },
+    "a": "B",
+    "quote": "Keep those Eustachian tubes clear and keep those eyes open for at least another few minutes. Open that book you just bought in the terminal.",
+    "why": "keep those eyes open 之后紧接 Open that book，读书是眼前用来保持清醒的办法。",
+    "reject": {
+     "A": "作者的直接建议围绕起降时保持清醒，未以消遣为目的。",
+     "C": "阅读本身不直接疏通耳部，保持清醒才有助于主动调节。",
+     "D": "提高座位舒适度与末段的建议无关。"
+    }
+   }
+  ],
+  "topic": "飞机起降时为何要保持清醒"
+ },
+ {
+  "id": "gap",
+  "title": "七选五",
+  "topic": "怎样节省巴黎旅行开支",
+  "paragraphs": [
+   "Whether it's a hotel stay, shopping or dining out, a vacation to Paris can be a pricey proposition. But there are plenty of ways to stretch your dollar in the City of Lights and have a high-end get away.",
+   "Barkley Hickcox, a Paris specialist and an owner of Local Foreigner, a travel consultancy, has a few tips to help travelers make the most of their Parisian getaway.",
+   "{{21}} The ideal time to visit Paris is between November and April, when hotel prices are at their lowest. Some high-end properties offer even further discounts if you book a stay several months in advance.",
+   "{{22}} Families traveling to Paris should consider staying in a high-end apartment instead of a hotel. Ms Hickcox said. \"An apartment is less expensive than booking multiple rooms at a five-star hotel, and since you have a kitchen, you can save money on food costs by eating in occasionally,\"she said.",
+   "{{23}} Paris is known for fine cuisine, but rather than dining at one of the city's renowned restaurants at dinnertime, go for lunch, when the tab will be much lower and the cuisine just as good. \"You'll find lots of great eateries where you can have dinner with wine for 35 to 50 euros a person,\"she said.",
+   "{{24}} Mr. Hickcox's favorite way to explore Paris is on foot. \"You can fully appreciate the city's beauty by walking, and it's designed for walkers because there are walking paths and sidewalks everywhere,\"she said.",
+   "For longer distances, she suggested using the city's bike share system, Velib.A weeklong pass costs 15 euros, and there are stations everywhere. There is another choice if you are not so much fond of biking. {{25}}, Paris subway system. It's convenient, and you can buy daily an weekly passes."
+  ],
+  "options": {
+   "A": "Dine out",
+   "B": "Eat smart",
+   "C": "Try the Metre",
+   "D": "Stay in a hotel",
+   "E": "Ditch taxis and cars",
+   "F": "Travel at the right time",
+   "G": "Choose the right accommodations"
+  },
+  "questions": [
+   {
+    "n": 21,
+    "a": "F",
+    "quote": "The ideal time to visit Paris is between November and April, when hotel prices are at their lowest.",
+    "why": "十一月至次年四月住宿便宜，提前数月预订还有折扣。虽然举例谈酒店价格，决定省钱的变量是出行和预订的时间，所以选 F。",
+    "reject": {
+     "A": "A 只说外出吃饭，少了选时段省钱这一要点，甚至没有涵盖在公寓自己做饭的做法。",
+     "B": "B 强调有策略地吃，与第 23 空比较午餐和晚餐的段落相符。",
+     "C": "C 指巴黎地铁，第 25 空有 Paris subway system 直接解释它。",
+     "D": "D 只建议住酒店，文中给家庭的明确建议却是考虑带厨房的公寓。",
+     "E": "E 建议舍弃出租车、汽车，是第 24 空步行与骑车段的总领。",
+     "G": "G 说如何选择住所，对应第 22 空里公寓和酒店房间的比较。"
+    }
+   },
+   {
+    "n": 22,
+    "a": "G",
+    "quote": "Families traveling to Paris should consider staying in a high-end apartment instead of a hotel.",
+    "why": "段内比较公寓和多间酒店房，提到厨房还能节省餐费。G 的 accommodations 涵盖这些住宿方式。D 只建议住酒店，恰与原文给家庭的建议相反。",
+    "reject": {
+     "A": "A 只说外出吃饭，少了选时段省钱这一要点，甚至没有涵盖在公寓自己做饭的做法。",
+     "B": "B 强调有策略地吃，与第 23 空比较午餐和晚餐的段落相符。",
+     "C": "C 指巴黎地铁，第 25 空有 Paris subway system 直接解释它。",
+     "D": "D 只建议住酒店，文中给家庭的明确建议却是考虑带厨房的公寓。",
+     "E": "E 建议舍弃出租车、汽车，是第 24 空步行与骑车段的总领。",
+     "F": "F 说选择旅行时机，紧接的第 21 空段落列月份和提前预订。"
+    }
+   },
+   {
+    "n": 23,
+    "a": "B",
+    "quote": "rather than dining at one of the city's renowned restaurants at dinnertime, go for lunch",
+    "why": "关键是同一家好餐馆在哪一餐消费更划算。去吃午餐也能享受好菜，账单却更低。B 的 smart 指有策略地吃，比笼统说外出吃饭贴切。",
+    "reject": {
+     "A": "A 只说外出吃饭，少了选时段省钱这一要点，甚至没有涵盖在公寓自己做饭的做法。",
+     "C": "C 指巴黎地铁，第 25 空有 Paris subway system 直接解释它。",
+     "D": "D 只建议住酒店，文中给家庭的明确建议却是考虑带厨房的公寓。",
+     "E": "E 建议舍弃出租车、汽车，是第 24 空步行与骑车段的总领。",
+     "F": "F 说选择旅行时机，紧接的第 21 空段落列月份和提前预订。",
+     "G": "G 说如何选择住所，对应第 22 空里公寓和酒店房间的比较。"
+    }
+   },
+   {
+    "n": 24,
+    "a": "E",
+    "quote": "You can fully appreciate the city's beauty by walking",
+    "why": "先推荐步行，后面谈长距离骑共享单车，最后补充地铁。这些建议都避开了出租车和私家车，E 能统摄几种出行方式。",
+    "reject": {
+     "A": "A 只说外出吃饭，少了选时段省钱这一要点，甚至没有涵盖在公寓自己做饭的做法。",
+     "B": "B 强调有策略地吃，与第 23 空比较午餐和晚餐的段落相符。",
+     "C": "C 指巴黎地铁，第 25 空有 Paris subway system 直接解释它。",
+     "D": "D 只建议住酒店，文中给家庭的明确建议却是考虑带厨房的公寓。",
+     "F": "F 说选择旅行时机，紧接的第 21 空段落列月份和提前预订。",
+     "G": "G 说如何选择住所，对应第 22 空里公寓和酒店房间的比较。"
+    }
+   },
+   {
+    "n": 25,
+    "a": "C",
+    "quote": "Paris subway system. It's convenient, and you can buy daily an weekly passes.",
+    "why": "前面说不爱骑车还有另一种选择，逗号后的 Paris subway system 补充说明这种选择。只有 C 指巴黎地铁。汇编将 Métro 拼作 Metre，按后文的 subway 即可判定。",
+    "reject": {
+     "A": "A 只说外出吃饭，少了选时段省钱这一要点，甚至没有涵盖在公寓自己做饭的做法。",
+     "B": "B 强调有策略地吃，与第 23 空比较午餐和晚餐的段落相符。",
+     "D": "D 只建议住酒店，文中给家庭的明确建议却是考虑带厨房的公寓。",
+     "E": "E 建议舍弃出租车、汽车，是第 24 空步行与骑车段的总领。",
+     "F": "F 说选择旅行时机，紧接的第 21 空段落列月份和提前预订。",
+     "G": "G 说如何选择住所，对应第 22 空里公寓和酒店房间的比较。"
+    }
+   }
+  ]
+ },
+ {
+  "id": "bank",
+  "title": "选词填空",
+  "topic": "学会说出自己的意愿",
+  "paragraphs": [
+   "I knew this woman who was afraid to tell people what she wanted. She didn't know {{26}} to say no. Instead, she got herself tangled in a web of obligation, anxiety, and white lies. She was {{27}}. {{28}} recently, I decided I’d had enough. As an experiment, I began {{29}} up for myself, even at the risk of alienating everyone and having {{30}} entire life come down around me.",
+   "That didn't happen.",
+   "Here is what I did: I stopped making pretty excuses.",
+   "Saying“no”is so much easier. If someone asks me to do something I have zero interest {{31}} I'm polite but honest. The phrase, \"Im sorry, I didn't think that is really {{32}} me.slips out my mouth faster than some lame excuse.",
+   "My friends and family didn't mind. {{33}} I stopped people-pleasing, no one cared.A good friend asked me to go for coffee at 5 PM.I was {{34}} to hit the gym.I said, \"Sorry, I've got things I want to do tonight.”She said, “That's fine. Maybe another time.”",
+   "Learning how to say“no”has added several extra hours to my days, days {{35}} my weeks, and what feels like months to my years, Saying“No”has set me free."
+  ],
+  "options": {
+   "A": "Facing",
+   "B": "to",
+   "C": "her",
+   "D": "in",
+   "E": "for",
+   "F": "What",
+   "G": "standing",
+   "H": "And",
+   "I": "my",
+   "J": "but",
+   "K": "me",
+   "L": "When",
+   "M": "on",
+   "N": "planning",
+   "O": "how"
+  },
+  "questions": [
+   {
+    "n": 26,
+    "a": "O",
+    "quote": "She didn't know how to say no.",
+    "why": "She 作主语，didn't know 作谓语，后面缺“疑问词＋to say no”作宾语。她的难题是“不知道怎样拒绝别人”，问方法用 how。",
+    "reject": {
+     "F": "what 若放在这里，会把 say 的对象与已经给出的 no 重叠，表达不了“怎么拒绝”。"
+    }
+   },
+   {
+    "n": 27,
+    "a": "K",
+    "quote": "She was me.",
+    "why": "She 是主语，was 是系动词，后面需表语来揭晓这个女人的身份。叙述随即换为 I，表明女人就是“我”，口语用主格位置以外的 me 作表语。",
+    "reject": {
+     "C": "her 仍指另一个女人，解释不了下文为什么改用 I。"
+    }
+   },
+   {
+    "n": 28,
+    "a": "J",
+    "quote": "But recently, I decided I’d had enough.",
+    "why": "She was me 揭晓原来的处境，I decided I'd had enough 则写作者改变主意。两句之间要转折连词，“但最近我决定我已经受够了”，对应 but。",
+    "reject": {
+     "H": "And 只是顺接，弱化了前后“以前迁就、现在改变”的转折。"
+    }
+   },
+   {
+    "n": 29,
+    "a": "G",
+    "quote": "As an experiment, I began standing up for myself, even at the risk of alienating everyone and having my entire life come down around me.",
+    "why": "I 是主语，began 后可跟动名词，空后已给 up for myself。还原 stand up for oneself 是“维护自己、表达立场”，所以用 standing。",
+    "reject": {
+     "A": "facing 可以接 a problem，却不能构成 facing up for myself；face up to 后面通常接必须正视的事。"
+    }
+   },
+   {
+    "n": 30,
+    "a": "I",
+    "quote": "As an experiment, I began standing up for myself, even at the risk of alienating everyone and having my entire life come down around me.",
+    "why": "having 引出担心发生的情况，entire life 是名词短语，前面少物主限定词。动作发生在叙述者自己身上，后有 around me，对应第一人称 my。",
+    "reject": {
+     "C": "her 会改指另一位女性，作者此时已用 I 在讲自己的生活。"
+    }
+   },
+   {
+    "n": 31,
+    "a": "D",
+    "quote": "If someone asks me to do something I have zero interest in I'm polite but honest.",
+    "why": "从句起点是 I have zero interest …，该从句修饰 something。interest 后接介词 in，补回宾语就是 I have zero interest in something，表示我对此毫无兴趣。",
+    "reject": {
+     "M": "on 可表依据或责任，却不是 have interest 的这一搭配。"
+    }
+   },
+   {
+    "n": 32,
+    "a": "E",
+    "quote": "The phrase, \"Im sorry, I didn't think that is really for me.slips out my mouth faster than some lame excuse.",
+    "why": "引语中 that 作主语，is 作系动词，空与 me 组成介词短语作表语。前面强调对某事没兴趣，not really for me 是委婉说“这不太适合我”，应选 for。",
+    "reject": {
+     "M": "on me 常表示由我负责、算我的。个别解题资料作 on，但这里在推掉不感兴趣的活动，同篇流传文本也用 for me，语境更支持 E。"
+    }
+   },
+   {
+    "n": 33,
+    "a": "L",
+    "quote": "When I stopped people-pleasing, no one cared.A good friend asked me to go for coffee at 5 PM.I was planning to hit the gym.I said, \"Sorry, I've got things I want to do tonight.”She said, “That's fine.",
+    "why": "主句是 no one cared，从句有完整主语 I、谓语 stopped。空处应引出时间，意思是“当我不再一味讨好人时，也没人介意”，用 When。",
+    "reject": {
+     "F": "What 会把其后内容变成名词性结构，无法连接此处的时间背景和主句。"
+    }
+   },
+   {
+    "n": 34,
+    "a": "N",
+    "quote": "When I stopped people-pleasing, no one cared.A good friend asked me to go for coffee at 5 PM.I was planning to hit the gym.I said, \"Sorry, I've got things I want to do tonight.”She said, “That's fine.",
+    "why": "I 是主语，was 后须同后文 to hit the gym 组成谓语。朋友约咖啡时，我原本计划去健身，was planning to do 表示彼时已有的打算。",
+    "reject": {
+     "A": "facing 不能直接接不定式 to hit the gym 表示计划。"
+    }
+   },
+   {
+    "n": 35,
+    "a": "B",
+    "quote": "Learning how to say“no”has added several extra hours to my days, days to my weeks, and what feels like months to my years, Saying“No”has set me free.",
+    "why": "主语 Learning how to say “no” 后接 has added，后面并列三组“把时间加到……中”。完整读作 add hours to my days, days to my weeks, months to my years，中间的介词也用 to。",
+    "reject": {
+     "E": "for 不能和前后 add … to … 的并列结构保持一致。"
+    }
+   }
+  ]
+ },
+ {
+  "id": "cloze",
+  "title": "完形填空",
+  "topic": "从绘画爱好走向工业设计",
+  "paragraphs": [
+   "Brazilian Zarela Mosquera moved to the United States as a teenager. The adjustment to a new place was {{36}}. Mosquera says she became a bratty teenager, as a result. But it was not just the {{37}} that affected her behavior. Mosquera says there was another major stress in her life at that time: She was the only member of her {{38}} who spoke English.",
+   "“Being in a country with my family that doesn't speak Spanish and my parents don't really speak {{39}}, my parents were trying to give me all these responsibilities.” Along with Spanish and English, Mosquera also speaks Portuguese. But there was another universal language she learned to love as a child: art.",
+   "Zarela Mosquera connected with drawing and painting while in school. {{40}} she mostly dismissed art as a path to a career. She says her Dad {{41}} always say, “Think about the {{42}}.” Mosquera did not think he would support the study of {{43}} once she went to college.",
+   "But, to her {{44}}, it was her parents who suggested just that. They urged her to {{45}} to technical and liberal arts schools. \"One of them was Rhode Island School of Design, which was like my {{46}} choice.\"RISD, as it is called, {{47}} Mosquera as well. She enrolled in industrial design.",
+   "It's basically to design {{48}} and services. I could be doing something more technical or something more {{49}} to problem solving. Whether it’s {{50}} out a better way to filter water or developing a type of specific shelter {{51}} refugees for example. Mosquera says the course of study was {{52}}, including metal working, woodworking and model making. She says in one class she just drew cubes for an entire month, which led her to a {{53}}: “Wow! Do I really want to do this?” But, she says, she {{54}} the cube study. And, then she began {{55}} on more interesting projects.",
+   "Mosquera is now a design strategist for Marshall Moya Design, an architecture and interior design company in Washington, D.C."
+  ],
+  "questions": [
+   {
+    "n": 36,
+    "options": {
+     "A": "successful",
+     "B": "important",
+     "C": "necessary",
+     "D": "difficult"
+    },
+    "a": "D",
+    "why": "主语 The adjustment to a new place，was 后缺形容词作表语。下一句说因为这段适应过程她变得任性，再下句又说还有另一种压力，说明适应新环境很困难，选 difficult。"
+   },
+   {
+    "n": 37,
+    "options": {
+     "A": "age",
+     "B": "growth",
+     "C": "adjustment",
+     "D": "education"
+    },
+    "a": "C",
+    "why": "强调结构 it was not just the … that affected her behavior 突出影响行为的因素。just 表明「不只是」，这里回指上句明确写出的适应过程 adjustment。"
+   },
+   {
+    "n": 38,
+    "options": {
+     "A": "family",
+     "B": "peers",
+     "C": "friend",
+     "D": "class"
+    },
+    "a": "A",
+    "why": "主句主语 She，谓语 was。the only member of her … 指她所属的群体，下文具体说到父母不懂英语、一些责任都落在她身上，可知是 family。"
+   },
+   {
+    "n": 39,
+    "options": {
+     "A": "Spanish",
+     "B": "English",
+     "C": "Portuguese",
+     "D": "French"
+    },
+    "a": "B",
+    "why": "引语中 my parents don’t really speak … 缺 speak 的宾语。上一句说她是全家唯一会说英语的人，在美国她才需要替父母承担沟通事务，填 English。"
+   },
+   {
+    "n": 40,
+    "options": {
+     "A": "So",
+     "B": "Moreover",
+     "C": "And",
+     "D": "But"
+    },
+    "a": "D",
+    "why": "主语 she，谓语 dismissed，表示「她没把艺术看作职业道路」。前一句刚说她在学校很喜欢绘画，两句意思转折，填 But。汇编把本题后两个选项排成 Would、might，其他题本此处为 C. And、D. But。",
+    "sourceOptions": {
+     "A": "So",
+     "B": "Moreover",
+     "C": "Would",
+     "D": "might"
+    }
+   },
+   {
+    "n": 41,
+    "options": {
+     "A": "could",
+     "B": "should",
+     "C": "would",
+     "D": "might"
+    },
+    "a": "C",
+    "why": "从句主语 her Dad，空后有 always say。讲父亲过去常挂在嘴边的话，would 加动词原形可表过去反复出现的习惯。"
+   },
+   {
+    "n": 42,
+    "options": {
+     "A": "time",
+     "B": "past",
+     "C": "present",
+     "D": "future"
+    },
+    "a": "D",
+    "why": "祈使句 Think about … 的宾语是所考虑的问题。她认为父亲不会支持把艺术当作职业，父亲提醒的正是将来的生计与发展，选 future。"
+   },
+   {
+    "n": 43,
+    "options": {
+     "A": "language",
+     "B": "art",
+     "C": "Technology",
+     "D": "design"
+    },
+    "a": "B",
+    "why": "主语 she 认为 he would not support the study of …，空处是科目名称。上文反复说她画画、没有把艺术当成职业，选 art 与这条线索相接。"
+   },
+   {
+    "n": 44,
+    "options": {
+     "A": "disappointment",
+     "B": "surprise",
+     "C": "annoyance",
+     "D": "dissatisfaction"
+    },
+    "a": "B",
+    "why": "强调句 it was her parents who suggested … 突出建议者是父母。原先她以为他们会反对，结果恰好相反，所以 to her surprise 指「令她惊讶的是」。"
+   },
+   {
+    "n": 45,
+    "options": {
+     "A": "apply",
+     "B": "cater",
+     "C": "adapt",
+     "D": "move"
+    },
+    "a": "A",
+    "why": "主句 They urged her to …，urged 的宾补含动词原形，后面另有 to … schools。父母鼓励她申请院校，apply to a school 是「向某所学校申请」。"
+   },
+   {
+    "n": 46,
+    "options": {
+     "A": "top",
+     "B": "moral",
+     "C": "natural",
+     "D": "Popular"
+    },
+    "a": "A",
+    "why": "which 指罗得岛设计学院，was 后面的 my … choice 描述志愿排序。她说这就是最想上的学校，top choice 表示「首选」。"
+   },
+   {
+    "n": 47,
+    "options": {
+     "A": "flailed",
+     "B": "rejected",
+     "C": "chose",
+     "D": "urged"
+    },
+    "a": "C",
+    "why": "主语 RISD 指这所学校，Mosquera 是宾语。下句 She enrolled 说明她实际入学，as well 又与她先前选择学校呼应，故是学校也 chose 她。"
+   },
+   {
+    "n": 48,
+    "options": {
+     "A": "machines",
+     "B": "shelters",
+     "C": "filters",
+     "D": "products"
+    },
+    "a": "D",
+    "why": "主干是 It’s … to design … and services。空处是 design 的宾语，要和「服务」并列概括工业设计的对象，选 products「产品」。汇编 D 项为 exposed，和下一题 D 项重合；可核对的题本此处为 products。",
+    "sourceOptions": {
+     "A": "machines",
+     "B": "shelters",
+     "C": "filters",
+     "D": "exposed"
+    }
+   },
+   {
+    "n": 49,
+    "options": {
+     "A": "adjust",
+     "B": "related",
+     "C": "affiliated",
+     "D": "exposed"
+    },
+    "a": "B",
+    "why": "I could be doing … or something more … to problem solving 中，形容词短语后置修饰 something。要表达工作「与解决问题有关」，用 related to。"
+   },
+   {
+    "n": 50,
+    "options": {
+     "A": "figuring",
+     "B": "wiping",
+     "C": "filling",
+     "D": "Ruling"
+    },
+    "a": "A",
+    "why": "在 Whether … or developing … 的两项里，空处要与 developing 并列为 -ing 形式。figuring out a better way 是「想出更好的办法」，与后面的设计新型住所同为解决问题的例子。"
+   },
+   {
+    "n": 51,
+    "options": {
+     "A": "with",
+     "B": "For",
+     "C": "On",
+     "D": "in"
+    },
+    "a": "B",
+    "why": "developing … shelter 的后面是人群 refugees。设计住所的受益者是难民，用 for 表示「供……使用、为……而建」。汇编选项 For 用于句中时首字母小写。"
+   },
+   {
+    "n": 52,
+    "options": {
+     "A": "easy",
+     "B": "pleasant",
+     "C": "tough",
+     "D": "smooth"
+    },
+    "a": "C",
+    "why": "主语 the course of study，was 后要用形容词作表语。既要学金工、木工、制模，还要整月练画方块，后文甚至质疑自己的选择，可见训练 tough「艰苦」。"
+   },
+   {
+    "n": 53,
+    "options": {
+     "A": "question",
+     "B": "problem",
+     "C": "door",
+     "D": "road"
+    },
+    "a": "A",
+    "why": "which 指整月画方块这段经历，led her to a … 后的引语是一个问句，意思是「我真想做这个吗？」所以空中缺的名词是 question。"
+   },
+   {
+    "n": 54,
+    "options": {
+     "A": "undertook",
+     "B": "Funded",
+     "C": "Started",
+     "D": "survived"
+    },
+    "a": "D",
+    "why": "主语 she，宾语 the cube study。转折 But 引出她虽然质疑却撑过这段训练，接下来才开始更有趣的项目；survived 在此指「熬过」。"
+   },
+   {
+    "n": 55,
+    "options": {
+     "A": "putting",
+     "B": "Relying",
+     "C": "working",
+     "D": "counting"
+    },
+    "a": "C",
+    "why": "主语 she，谓语 began，后面 … on more interesting projects 写接下来做什么。work on a project 表示「做某个项目」，began 后用 working。"
+   }
+  ]
+ },
+ {
+  "id": "short",
+  "title": "简答题",
+  "topic": "早期发现疾病的血液检测",
+  "paragraphs": [
+   "Researchers in Japan and Australia say they have made progress in developing a blood test that could one day help doctors identify who might get Alzheimer's disease. The scientists said the test can recognize a protein known as amyloid beta, which other studies have linked to Alzheimer's. They said it was correct more than 90 percent of the time in a study involving over 370 people. The findings were published in the journal Nature.",
+   "Alzheimer's disease is the most common form of dementia. Experts believe dementia affects close to 50 million people worldwide. By the year 2050,it is expected to affect more than 131 million people. Those numbers come from Alzheimer's Disease International, a non-profit group. Currently, doctors have two ways to identify a buildup of amyloid beta in the brain. One is a brain scan or brain imaging: the other is a spinal tap. But both tests are invasive, costly and may only show results when the disease has already started to progress. There is no treatment that can slow the progression of Alzheimer's, Current drugs can only ease some of the effects of the disease.",
+   "Having a simple, low-cost blood test could make it easier for drug companies to find enough people who are at risk of developing Alzheimer's to test new medicines, said Katsuhiko Yanagisawa. He was one of the leaders of the study. He works at the Japanese National Center for Geriatrics and Gerontology.",
+   "Alzheimer's disease is thought to start developing years before patients have any signs memory loss. Experts say an important factor in finding an effective treatment will be the ability te recognize signs of the disease early. \"You have got to walk before you run,\"said Colin Masters co-leader of the study and a professor at the University of Melbourne in Australia. You have s learn to diagnose the disease directly before you can hope to see the effect of therapeutic intervention. And that's where the real value in this test will come. \"Masters added."
+  ],
+  "questions": [
+   {
+    "n": 56,
+    "stem": "This passage reports the development of a __________ test to diagnose Alzheimer’s disease.",
+    "answerText": "blood",
+    "quote": "developing a blood test",
+    "why": "第一段点明开发的是 blood test。空格在 test 前，只填名词 blood 作定语。"
+   },
+   {
+    "n": 57,
+    "stem": "One advantage of the present test is that it costs __________ than the previous tests.",
+    "answerText": "less",
+    "quote": "a simple, low-cost blood test",
+    "why": "low-cost 对应花费较少。题干已有 costs 和 than，补比较词 less。"
+   },
+   {
+    "n": 58,
+    "stem": "All the three tests identify Alzheimer's disease by detecting a protein named __________",
+    "answerText": "amyloid beta",
+    "quote": "a buildup of amyloid beta in the brain",
+    "why": "题目问三种检测共同寻找的蛋白质。第一、二段重复的完整名称为 amyloid beta。"
+   },
+   {
+    "n": 59,
+    "stem": "Can doctors cure or slow down the progression of Alzheimer's disease today?",
+    "answerText": "No, they cannot.",
+    "quote": "There is no treatment that can slow the progression",
+    "why": "按本文写作时介绍的情况，药物只能缓解部分症状，因此本文给出的回答是否定。此处考查原文信息。"
+   },
+   {
+    "n": 60,
+    "stem": "Alzheimer's disease may have already started before patients have any sign of Memory ____________________",
+    "answerText": "loss",
+    "quote": "before patients have any signs memory loss",
+    "why": "末段把发病时间与记忆力减退的症状作比较。题干已有 memory，补全 memory loss。"
+   }
+  ],
+  "directions": "每题用不超过 10 个英语单词回答问题或补全句子。"
+ },
+ {
+  "id": "c2e",
+  "title": "汉译英",
+  "topic": "文化、交通与科技",
+  "paragraphs": [],
+  "questions": [
+   {
+    "n": 61,
+    "stem": "________________（起源于汉朝）, Shadow-play a) became popular among ordinary people in Tang Dynasty.",
+    "answerText": "Originating in the Han Dynasty, shadow play became popular among ordinary people in the Tang Dynasty.",
+    "fill": "Originating in the Han Dynasty",
+    "why": "主句的主语是 Shadow-play。皮影戏本身起源于汉朝，所以用主动分词 originating 引出背景。题干中 a) 疑为多余标记。",
+    "mapping": [
+     [
+      "起源于",
+      "Originating in",
+      "现在分词短语，逻辑主语是皮影戏"
+     ],
+     [
+      "汉朝",
+      "the Han Dynasty",
+      "in 的宾语"
+     ]
+    ]
+   },
+   {
+    "n": 62,
+    "stem": "Trade between West and East moved through Central Asia along the famed Silk Road, bringing ________________（发展与繁荣）",
+    "answerText": "Trade between West and East moved through Central Asia along the famed Silk Road, bringing development and prosperity.",
+    "fill": "development and prosperity",
+    "why": "bringing 是及物动作，空位应填它带来的两种结果。把“发展”和“繁荣”都写成名词，并用 and 并列。",
+    "mapping": [
+     [
+      "发展",
+      "development",
+      "bringing 的宾语"
+     ],
+     [
+      "与繁荣",
+      "and prosperity",
+      "并列名词"
+     ]
+    ]
+   },
+   {
+    "n": 63,
+    "stem": "The Grand Canal flows southward ________________（纵贯四省）of Hebei, Shangdong, Jiangsu and Zhejiang.",
+    "answerText": "The Grand Canal flows southward through the four provinces of Hebei, Shandong, Jiangsu and Zhejiang.",
+    "fill": "through the four provinces",
+    "why": "flows southward 已表达向南流，用 through 表示从省份当中穿过。空后 of Hebei 等列举四省，前面先写 the four provinces。汇编地名 Shangdong 的规范拼法为 Shandong。",
+    "mapping": [
+     [
+      "纵贯",
+      "through",
+      "介词，表示穿过区域"
+     ],
+     [
+      "四省",
+      "the four provinces",
+      "后接 of 引出省名"
+     ]
+    ]
+   },
+   {
+    "n": 64,
+    "stem": "BYD is now famous for its \"plug-in electric hybrid cars, which, ________________（如其名称所示）, can be recharged by plugging them into electricity sockets.",
+    "answerText": "BYD is now famous for its plug-in electric hybrid cars, which, as their name suggests, can be recharged by plugging them into electricity sockets.",
+    "fill": "as their name suggests",
+    "why": "两个逗号之间是插入语。their 指前文复数 cars，name 作其小分句的主语，所以 suggest 用第三人称单数。",
+    "mapping": [
+     [
+      "如",
+      "as",
+      "引入插入说明"
+     ],
+     [
+      "其名称",
+      "their name",
+      "插入成分中的主语"
+     ],
+     [
+      "所示",
+      "suggests",
+      "单数主语后的谓语"
+     ]
+    ]
+   },
+   {
+    "n": 65,
+    "stem": "If you are to study for ________________（学士学位）, you have to take standardized examinations on a couple of subjects.",
+    "answerText": "If you are to study for a bachelor’s degree, you have to take standardized examinations on a couple of subjects.",
+    "fill": "a bachelor’s degree",
+    "why": "study for 后接攻读的学位。degree 是可数名词，一项学位用 a，bachelor’s 是所有格形式。",
+    "mapping": [
+     [
+      "学士",
+      "bachelor’s",
+      "修饰 degree"
+     ],
+     [
+      "一个学位",
+      "a … degree",
+      "for 的宾语"
+     ]
+    ]
+   }
+  ],
+  "directions": "把括号内的中文译成英语，补全句子。"
+ },
+ {
+  "id": "e2c",
+  "title": "英译汉",
+  "topic": "人工智能与人的思维",
+  "paragraphs": [
+   "When Asked how far engineers had come towards creating artificial intelligence (AT), Stephen W. Hawking replied:66)“Once humans develop artificial intelligence.it would take off on its own. It will redesign itself at an ever increasing rate. Humans, who are limited by slow biological evolution, couldn't compete with them. We would be replaced.\"",
+   "In my view.the late Cambridge professor is wrong because there are strong grounds for believing that computers will never copy all human cognitive abilities.67) AI has historically failed to copy human mentality and it will continue to fail. Three fundamental problems explain why.",
+   "First, computers lack true understanding.A US philosopher John Searle proposes how a computer program can appear to understand Chinese stories by responding to questions, but fail to truly understand anything of the interaction.",
+   "Second, computers lack consciousness. Some researchers hold 68) if a robot experience a conscious sensation as it interacts with the world, consciousness will exist in everything everywhere: in the cup of tea I am drinking.in the seat that I am sitting on. But does everything in this world have souls or minds? If we reject this idea, we must reject machine consciousness.",
+   "Lastly, computers lack mathematical insight. Can the human mind be completely realized by mere computations?",
+   "In my role as an Al expert on the International Committee for Robot Arms Control, I am particularly concerned by the potential development of the robotic weapon system.69) These systems can engage themselves in military action without human instruction. This is because current AI is not similar to human intelligence. When fighting against each other, poorly designed autonomous systems have the potential to make the situations worse rapidly. Such systems can exhibit true artificial stupidity.",
+   "It is possible to agree that 70) AI may pose an existential threat to humanity but it will never become more intelligent than us."
+  ],
+  "questions": [
+   {
+    "n": 66,
+    "stem": "Once humans develop artificial intelligence, it would take off on its own.",
+    "answerText": "一旦人类开发出人工智能，它就会自行迅速发展。",
+    "why": "Once 引时间兼条件，先译“一旦”。it 指人工智能，take off 在这里指发展迅速，on its own 说明过程具有自主性。汇编题后摘句用逗号分隔从句和主句。",
+    "mapping": [
+     [
+      "Once humans develop artificial intelligence",
+      "一旦人类开发出人工智能",
+      "从句"
+     ],
+     [
+      "it would take off",
+      "它就会迅速发展",
+      "主句"
+     ],
+     [
+      "on its own",
+      "自行",
+      "方式"
+     ]
+    ]
+   },
+   {
+    "n": 67,
+    "stem": "AI has historically failed to copy human mentality and it will continue to fail.",
+    "answerText": "在过去，人工智能一直未能复制人类的思维，而且今后仍然做不到。",
+    "why": "has failed to 概括迄今的结果，will continue 则指未来。第二个 fail 省略了前面“复制人类思维”的动作，中文可用“做不到”承接。",
+    "mapping": [
+     [
+      "AI has historically failed to",
+      "在过去，人工智能一直未能",
+      "现在完成时"
+     ],
+     [
+      "copy human mentality",
+      "复制人类的思维",
+      "不定式内容"
+     ],
+     [
+      "it will continue to fail",
+      "今后仍然做不到",
+      "并列分句"
+     ]
+    ]
+   },
+   {
+    "n": 68,
+    "stem": "if a robot experience a conscious sensation as it interacts with the world, consciousness will exist in everything everywhere",
+    "answerText": "如果机器人在与世界互动时能产生有意识的感觉，那么意识就会存在于各处的一切事物中。",
+    "why": "外层 if 引条件，内层 as 引同时发生的动作。先交代机器人在什么情况下有感觉，再译这一假设导出的结论。原文 a robot 后的 experience 按主谓一致通常写 experiences。",
+    "mapping": [
+     [
+      "if a robot experience a conscious sensation",
+      "如果机器人能产生有意识的感觉",
+      "条件"
+     ],
+     [
+      "as it interacts with the world",
+      "在它与世界互动时",
+      "时间状语"
+     ],
+     [
+      "consciousness will exist in everything everywhere",
+      "意识就会存在于各处的一切事物中",
+      "假设的结果"
+     ]
+    ]
+   },
+   {
+    "n": 69,
+    "stem": "These systems can engage themselves in military action without human instruction.",
+    "answerText": "这些系统可以在未得到人类指令的情况下参与军事行动。",
+    "why": "These systems 是主语，can 表示能力。engage … in 表示参与，without 说明缺少什么条件，译时可前置。",
+    "mapping": [
+     [
+      "These systems can",
+      "这些系统可以",
+      "主语和情态动词"
+     ],
+     [
+      "engage themselves in military action",
+      "参与军事行动",
+      "谓语内容"
+     ],
+     [
+      "without human instruction",
+      "在没有人类指令的情况下",
+      "条件"
+     ]
+    ]
+   },
+   {
+    "n": 70,
+    "stem": "AI may pose an existential threat to humanity but it will never become more intelligent than us.",
+    "answerText": "人工智能可能威胁到人类的生存，但它绝不会变得比人类更聪明。",
+    "why": "前后两句由 but 转折。existential 限定威胁的性质，指关乎生存；never 和 more … than 的否定比较都要译出。",
+    "mapping": [
+     [
+      "AI may pose an existential threat to humanity",
+      "人工智能可能威胁到人类的生存",
+      "第一分句"
+     ],
+     [
+      "but it will never become",
+      "但它绝不会变得",
+      "转折与否定"
+     ],
+     [
+      "more intelligent than us",
+      "比我们人类更聪明",
+      "比较"
+     ]
+    ]
+   }
+  ],
+  "directions": "结合文章上下文，将第 66—70 题对应的英文译成中文。"
+ },
+ {
+  "id": "writing",
+  "title": "写作",
+  "topic": "人口年龄结构的变化",
+  "essayTitle": "Population Transformation in China",
+  "prompt": [
+   "Directions: For this part, you are allowed 30 minutes to write a composition on the topic of Population Transformation in China. You should write about 120 words following the Chinese outline given below, taking the information available in the following table as evidence. Please write your composition on The Answer Sheet.",
+   "(1) 简述表格内容，概括中国人口变化趋势。",
+   "(2) 简要说明中国人口变化可能带来的社会影响，如居民养老，代际关系，劳动力人口下降等。",
+   "(3) 提出相应的建议和措施。"
+  ],
+  "plan": [
+   {
+    "title": "表格怎么看",
+    "body": "先找转折年份。1975 年开始，15 岁以下人口减少，65 岁以上人口增加。15 至 65 岁劳动年龄人口的转折出现在 2015 年。表里给了方向和年份，不能据此算出人数或变化百分比。"
+   },
+   {
+    "title": "把趋势转成具体影响",
+    "body": "从一家人陪老人去看病的场景写起，再说明劳动年龄人口减少可能给企业带来哪些用工困难。用 may 或 could 给推断留出余地。"
+   },
+   {
+    "title": "让措施对应问题",
+    "body": "社区日间照料回应家庭照护压力，培训已有员工回应招聘困难。每个建议都能找到上段提到的对应问题。"
+   }
+  ],
+  "model": [
+   [
+    {
+     "en": "The table shows how the age structure of China's population has changed.",
+     "zh": "这张表展示了中国人口年龄结构的变化。",
+     "analysis": "主语 The table，谓语 shows。how 引导的宾语从句采用陈述语序，has changed 表示已经发生的变化。"
+    },
+    {
+     "en": "In 1975, the number of children under fifteen began to fall, while the number of people over sixty-five began to rise.",
+     "zh": "1975 年，15 岁以下儿童的人数开始下降，而 65 岁以上的人数开始增加。",
+     "analysis": "两个分句分别用 the number of ... 作主语。while 表示对照，fall 和 rise 点出变化方向。"
+    },
+    {
+     "en": "The working-age population between fifteen and sixty-five began to shrink in 2015.",
+     "zh": "15 至 65 岁的劳动年龄人口则从 2015 年开始减少。",
+     "analysis": "The working-age population 是主语，began to shrink 是谓语部分。between ... and ... 限定年龄范围，末尾点明转折年份。"
+    }
+   ],
+   [
+    {
+     "en": "With fewer brothers and sisters to share the work, an adult child may need more time off to care for older parents.",
+     "zh": "当能分担照护的兄弟姐妹变少，成年子女可能需要请更多假来照顾年迈的父母。",
+     "analysis": "主语 an adult child，谓语 may need。With fewer brothers and sisters ... 给出背景，to care for older parents 说明请假的目的。"
+    },
+    {
+     "en": "A simple trip to the hospital can take a whole morning for someone who also has a job.",
+     "zh": "对于还要上班的人来说，陪家人去一趟医院就可能花掉整个上午。",
+     "analysis": "A simple trip 是主语，can take 表示用时。who also has a job 修饰 someone，把影响具体放到照护者身上。"
+    },
+    {
+     "en": "Employers may also find it harder to recruit the workers they need.",
+     "zh": "用人单位也可能发现，招聘所需的员工变得更加困难。",
+     "analysis": "Employers may find ... 是主干，it 是形式宾语，to recruit ... 才是困难的事。they need 作定语修饰 workers。"
+    }
+   ],
+   [
+    {
+     "en": "Communities could offer daytime care near people's homes, and companies could give existing staff more training.",
+     "zh": "社区可以就近提供日间照料，企业也可以给现有员工提供更多培训。",
+     "analysis": "and 连接两个结构平行的分句，各有独立主语。could 加动词原形，语气适合提建议。"
+    },
+    {
+     "en": "Together these measures would help families care for their elders and help workers stay productive.",
+     "zh": "两项措施结合起来，既能帮助家庭照顾长辈，也能帮助劳动者保持工作能力。",
+     "analysis": "these measures 是主语，两个 help 连接成并列谓语。两处都是 help somebody do，清楚区分措施惠及的两类人。"
+    }
+   ]
+  ],
+  "table": {
+   "headers": [
+    "Major indexes",
+    "Year of transition",
+    "Trend"
+   ],
+   "rows": [
+    [
+     "Population below 15",
+     "1975",
+     "decrease"
+    ],
+    [
+     "Population of labor between 15 and 65",
+     "2015",
+     "decrease"
+    ],
+    [
+     "Population above 65",
+     "1975",
+     "increase"
+    ]
+   ]
+  }
+ }
+]

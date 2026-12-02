@@ -1,0 +1,1217 @@
+[
+ {
+  "id": "r1",
+  "title": "阅读理解",
+  "paragraphs": [
+   "Blue whales have made themselves at home in a part of the Indian Ocean where they hadn’t been seen for many years, according to a study published late last year. The blue whale is the largest animal on Earth. These whales can grow to about 100 feet long, and the animal’s heart alone can be the size of a small car. Blue whales were filmed in the waters around the Seychelles in 2020. The Seychelles are a group of islands that make up the smallest African country. Hunters almost completely wiped out blue whales in the area in the 1960s.",
+   "During this recent exploration, however, scientists spotted several of the creatures. Research suggests that these whales are not just passing through. The discovery was made with the help of a “sound trap,” an object that was fitted with recording devices and batteries and placed on the seafloor in November 2021. It was left there for a year, recording 15 minutes every hour. When scientists studied the recordings, they discovered the blue whales’ recognizable song, which is so deep that it can’t be heard naturally by human ears.",
+   "The whale songs were detected between December and April, a common time for blue whales to breed and nurse their young. Kathleen Stafford, one of the researchers, said that the scientists think the noise was the singing of male whales. “They sing during the breeding season,” she explained. This could mean that the Seychelles is an important breeding area for this type of animals. The government of the Seychelles has been making major efforts to protect the oceans around the islands since 2015. The appearance of these whales shows that its work seems to have made a big difference. Stafford said that the Seychelles, which doesn’t have many big ships sailing nearby, could be “a nice, quiet, safe place for blue whales.”"
+  ],
+  "questions": [
+   {
+    "n": 1,
+    "stem": "What can we learn about the Seychelles according to Para. 1?",
+    "options": {
+     "A": "It is a big island.",
+     "B": "It is a part of India.",
+     "C": "It is a large ocean.",
+     "D": "It is an African country."
+    },
+    "a": "D",
+    "quote": "The Seychelles are a group of islands that make up the smallest African country.",
+    "why": "that make up 后面说明这些岛屿组成非洲面积最小的国家，故选 D。",
+    "reject": {
+     "A": "这里是一组岛屿。",
+     "B": "在印度洋不等于属于印度。",
+     "C": "印度洋是其所处海域。"
+    }
+   },
+   {
+    "n": 2,
+    "stem": "What happened to blue whales in the Seychelles in the 1960s?",
+    "options": {
+     "A": "They were filmed nearby.",
+     "B": "They were spotted by hunters.",
+     "C": "They almost entirely died out.",
+     "D": "They passed through the place."
+    },
+    "a": "C",
+    "quote": "Hunters almost completely wiped out blue whales in the area in the 1960s.",
+    "why": "wipe out 是“消灭”，almost completely 与 almost entirely 对应，讲的是那片海域的蓝鲸几乎消失。",
+    "reject": {
+     "A": "拍到蓝鲸是在 2020 年。",
+     "B": "关键是被捕杀到几乎绝迹。",
+     "D": "研究指出蓝鲸并非只是路过。"
+    }
+   },
+   {
+    "n": 3,
+    "stem": "What does the underlined expression “sound trap” in Para. 2 refer to?",
+    "options": {
+     "A": "An object for placing batteries.",
+     "B": "A device for recording sounds.",
+     "C": "A tool for catching blue whales.",
+     "D": "A machine for attracting blue whales."
+    },
+    "a": "B",
+    "quote": "The discovery was made with the help of a “sound trap,” an object that was fitted with recording devices and batteries and placed on the seafloor in November 2021. It was left there for a year, recording 15 minutes every hour.",
+    "why": "逗号后同位语解释设备装有录音装置，下句说明它每小时录音十五分钟。",
+    "reject": {
+     "A": "电池用于供电。",
+     "C": "它采集声音，不捕捉动物。",
+     "D": "没有说它发声吸引蓝鲸。"
+    }
+   },
+   {
+    "n": 4,
+    "stem": "When were the whale songs detected?",
+    "options": {
+     "A": "In July.",
+     "B": "In May.",
+     "C": "In March.",
+     "D": "In November."
+    },
+    "a": "C",
+    "quote": "The whale songs were detected between December and April, a common time for blue whales to breed and nurse their young.",
+    "why": "观测期为十二月至四月，四个选项中只有三月落在其中。",
+    "reject": {
+     "A": "七月超出区间。",
+     "B": "五月晚于四月。",
+     "D": "十一月是设备安放时间。"
+    }
+   },
+   {
+    "n": 5,
+    "stem": "What’s the purpose of the government’s major work since 2015?",
+    "options": {
+     "A": "To build a nice home for blue whales.",
+     "B": "To protect the waters around the islands.",
+     "C": "To make the appearance of the place different.",
+     "D": "To prevent many big ships from sailing nearby."
+    },
+    "a": "B",
+    "quote": "The government of the Seychelles has been making major efforts to protect the oceans around the islands since 2015.",
+    "why": "不定式 to protect the oceans around the islands 明确给出工作的目的。",
+    "reject": {
+     "A": "安全的栖息地是可能的成效。",
+     "C": "appearance 在此指鲸出现，不是地方的外观。",
+     "D": "船少是当地已有条件。"
+    }
+   }
+  ],
+  "topic": "蓝鲸重返塞舌尔"
+ },
+ {
+  "id": "r2",
+  "title": "阅读理解",
+  "paragraphs": [
+   "You won’t be surprised to hear that sweet treats such as cakes and biscuits contain sugar, but did you know that sugar occurs naturally in most foods apart from meat and fish? We look at this remarkable substance and how it has changed the world.",
+   "Humans started growing sugar cane around 10, 000 years ago on the island of New Guinea in the Pacific Ocean. Before that, honey and juice from fruit were almost the only sweeteners people had. Over thousands of years, knowledge of how to grow sugar cane spread to China, Southeast Asia and India. Slowly, the love of sugar travelled west.",
+   "In the 11th century, soldiers who fought in the Crusades in the Middle East brought sugar back to Britain. It took a long time for it to become popular there, partly because it was very expensive. It was used sparingly as a flavor and a medicine for coughs and stomach problems.",
+   "For hundreds of years, sugar was a luxury reserved for royalty and nobles, but steadily the market grew. By the 17th century, the farms growing sugar in the Caribbean couldn’t keep up with demand. More farms to grow more sugar cane needed more people to work them. To feed this need, Europeans enslaved men, women and children from Africa and transported them to the Caribbean and Central and South America. There they were forced to work in terrible conditions. Britain’s strong desire for sugar helped drive this trade in enslaved people. Nowadays, most companies try to make sure that the farmers and workers who produce their sugar are treated fairly.",
+   "Experts say that sugar is fine when eaten in small amounts—the trouble comes when you eat too much of it. They suggest that you enjoy sugar as an occasional treat and brush your teeth twice a day."
+  ],
+  "questions": [
+   {
+    "n": 6,
+    "stem": "Who started growing sugar cane first?",
+    "options": {
+     "A": "Chinese.",
+     "B": "British.",
+     "C": "New Guineans.",
+     "D": "Southeast Asians."
+    },
+    "a": "C",
+    "quote": "Humans started growing sugar cane around 10, 000 years ago on the island of New Guinea in the Pacific Ocean. Over thousands of years, knowledge of how to grow sugar cane spread to China, Southeast Asia and India.",
+    "why": "最初的种植地点是新几内亚，之后技术才传播到其他地区。",
+    "reject": {
+     "A": "中国是技术传入地。",
+     "B": "英国是后来接收糖的地方。",
+     "D": "东南亚出现在传播路线中。"
+    }
+   },
+   {
+    "n": 7,
+    "stem": "Sugar was used sparingly in Britain in the 11th century because it was ________.",
+    "options": {
+     "A": "natural",
+     "B": "unknown",
+     "C": "unhealthy",
+     "D": "expensive"
+    },
+    "a": "D",
+    "quote": "It took a long time for it to become popular there, partly because it was very expensive. It was used sparingly as a flavor and a medicine for coughs and stomach problems.",
+    "why": "前句解释价格很高，后句的 sparingly 是“节省地、少量地”，体现价格带来的限制。",
+    "reject": {
+     "A": "天然存在不能解释为何节省。",
+     "B": "把糖带回来以后已经知道它。",
+     "C": "当时糖还被当药使用。"
+    }
+   },
+   {
+    "n": 8,
+    "stem": "What was the result of Britain’s growing need for sugar in the 17th century?",
+    "options": {
+     "A": "Sugar producers were treated fairly.",
+     "B": "The trade in slaves began to develop.",
+     "C": "People could make a fortune from trading sugar.",
+     "D": "Sugar became a luxury reserved for royalty and nobles."
+    },
+    "a": "B",
+    "quote": "More farms to grow more sugar cane needed more people to work them. To feed this need, Europeans enslaved men, women and children from Africa and transported them to the Caribbean and Central and South America. Britain’s strong desire for sugar helped drive this trade in enslaved people.",
+    "why": "需求增加带来种植园劳力需求，文中直接说这推动了奴隶贸易。",
+    "reject": {
+     "A": "公平对待是当代的改善。",
+     "C": "发财不是这段明确叙述的后果。",
+     "D": "贵族专享是市场扩大以前的情况。"
+    }
+   },
+   {
+    "n": 9,
+    "stem": "What is experts’ attitude toward eating sugar?",
+    "options": {
+     "A": "Neutral.",
+     "B": "Negative.",
+     "C": "Supportive.",
+     "D": "Indifferent."
+    },
+    "a": "A",
+    "quote": "Experts say that sugar is fine when eaten in small amounts—the trouble comes when you eat too much of it. They suggest that you enjoy sugar as an occasional treat and brush your teeth twice a day.",
+    "why": "专家接受偶尔少量食糖，也提醒过量的危害。在这些选项中 neutral 最能表达有条件、持平的看法。",
+    "reject": {
+     "B": "没有否定所有食糖行为。",
+     "C": "没有笼统鼓励多吃。",
+     "D": "专家给出了具体建议，态度并非冷漠。"
+    }
+   },
+   {
+    "n": 10,
+    "stem": "What does the passage mainly talk about?",
+    "options": {
+     "A": "How sugar came to Britain.",
+     "B": "How sugar has changed the world.",
+     "C": "When people started growing sugar.",
+     "D": "What benefits people get from sugar."
+    },
+    "a": "B",
+    "quote": "We look at this remarkable substance and how it has changed the world. Britain’s strong desire for sugar helped drive this trade in enslaved people.",
+    "why": "首段预告“糖如何改变世界”，下文从种植、传播谈到贸易及今天的饮食。",
+    "reject": {
+     "A": "只概括了传播到英国的一段。",
+     "C": "最早种植只是起点。",
+     "D": "文章没有以健康益处为中心。"
+    }
+   }
+  ],
+  "topic": "糖如何改变世界"
+ },
+ {
+  "id": "r3",
+  "title": "阅读理解",
+  "paragraphs": [
+   "We're all familiar with the sound of birds, but how do they get that perfect pitch?",
+   "Songbirds do indeed have perfect pitch. A scientific study has shown that various songbirds are much better at determining, distinguishing and remembering isolated pitches than human beings.",
+   "The birds wake up at a very particular time in the morning and begin to sing. This is because each type has its own specific waking stimulus, which is linked to the brightness of the dawn light. These waking times are so precise that we can even tell the time by them.",
+   "Just as human beings have to learn to speak, so birds have to learn how to sing. They do this in several stages. First, they practice tones and sounds, which is similar to the baby stage in human language development. During the second stage, the birds practice their song for eight to nine months, until memory and practice match up. The singing is strengthened and polished during the final phase. Humans and birds both appear to go through a phase when the brain is particularly receptive to learning language or song. This is why birds have to hear other birds of their own type sing while they are still young. Otherwise, they won’t be able to produce much more than a whistle later on.",
+   "Birds don’t all sing the same songs, not even within a type. The song of a robin in London will be quite different from that of a robin in Paris. Although the members of each bird type share a system of sounds, dialect differences are quite common. Some bird types have more than 60 dialects. Males that master several dialects have a better chance of finding a mate since females prefer mates from the same dialect family. Bird dialects also help to drive evolution, because different songs lead to the formation of groups."
+  ],
+  "questions": [
+   {
+    "n": 11,
+    "stem": "According to the scientific study, songbirds are NOT good at different pitches.",
+    "options": {
+     "A": "telling.",
+     "B": "explaining.",
+     "C": "memorizing.",
+     "D": "determining."
+    },
+    "a": "B",
+    "quote": "A scientific study has shown that various songbirds are much better at determining, distinguishing and remembering isolated pitches than human beings.",
+    "why": "题干问未涉及的能力。原文列出辨定、区分、记住音高，没有“解释音高”。",
+    "reject": {
+     "A": "telling 对应 distinguishing，即辨别。",
+     "C": "memorizing 对应 remembering。",
+     "D": "determining 是原词。"
+    }
+   },
+   {
+    "n": 12,
+    "stem": "What does the underlined word “stimulus” in Para. 3 refer to?",
+    "options": {
+     "A": "Color.",
+     "B": "Smell.",
+     "C": "Sound.,",
+     "D": "Light."
+    },
+    "a": "D",
+    "quote": "This is because each type has its own specific waking stimulus, which is linked to the brightness of the dawn light.",
+    "why": "which 后说明这种唤醒刺激与晨光亮度相关，具体刺激来自光。",
+    "reject": {
+     "A": "没有指定某种颜色。",
+     "B": "气味未提。",
+     "C": "鸟鸣是醒来后的行为。"
+    }
+   },
+   {
+    "n": 13,
+    "stem": "Which of the following is true about birds learning how to sing?",
+    "options": {
+     "A": "They learn to sing in three stages.",
+     "B": "They polish their sounds for 8 months.",
+     "C": "They begin to practice songs in the first stage.",
+     "D": "They match memory with practice in the third stage."
+    },
+    "a": "A",
+    "quote": "First, they practice tones and sounds, which is similar to the baby stage in human language development. During the second stage, the birds practice their song for eight to nine months, until memory and practice match up. The singing is strengthened and polished during the final phase.",
+    "why": "文中依次写 First、second stage 和 final phase，可数出三个阶段。",
+    "reject": {
+     "B": "八九个月用来练习，不是最后润色阶段。",
+     "C": "第一阶段练音调和声音，第二阶段才练完整歌声。",
+     "D": "记忆与练习吻合出现在第二阶段。"
+    }
+   },
+   {
+    "n": 14,
+    "stem": "A male bird singing __can find a mate more easily.",
+    "options": {
+     "A": "at spring dawn",
+     "B": "at perfect pitch",
+     "C": "in a strong sound",
+     "D": "in different dialects"
+    },
+    "a": "D",
+    "quote": "Males that master several dialects have a better chance of finding a mate since females prefer mates from the same dialect family.",
+    "why": "master several dialects 对应 in different dialects，这样更可能遇到同方言群体的雌鸟。",
+    "reject": {
+     "A": "春日黎明并非择偶条件。",
+     "B": "完美音高不是这里给的比较条件。",
+     "C": "发音响亮没有被提及。"
+    }
+   },
+   {
+    "n": 15,
+    "stem": "What is the best title of the passage?",
+    "options": {
+     "A": "Dialects of Birds.",
+     "B": "Research on Pitch.",
+     "C": "Science of Birdsong.",
+     "D": "Process of Learning to Sing."
+    },
+    "a": "C",
+    "quote": "We're all familiar with the sound of birds, but how do they get that perfect pitch? Just as human beings have to learn to speak, so birds have to learn how to sing. Bird dialects also help to drive evolution, because different songs lead to the formation of groups.",
+    "why": "全文涵盖鸟鸣的音高、学习、方言及演化，Science of Birdsong 范围最合适。",
+    "reject": {
+     "A": "方言只占末段。",
+     "B": "音高只是开端。",
+     "D": "学习过程只是其中一部分。"
+    }
+   }
+  ],
+  "topic": "鸟儿怎样学会歌唱"
+ },
+ {
+  "id": "r4",
+  "title": "阅读理解",
+  "paragraphs": [
+   "Generations of parents have told their children to practice their musical instruments. But does musicality improve their cognition later in life? A recent study in an international journal investigated this question by asking middle-aged and older people to complete a questionnaire on their lifetime musical experience before completing cognitive tests. The results showed that musical people had better memory and executive function—the ability to stay focused on tasks, plan and have self-control—than those with less or no musicality.",
+   "A good memory is important for playing a musical instrument and this seems to translate to people’s cognitive performance. Similarly, executive function is required when people play an instrument, and this also translates to improved cognitive performance. This finding was similar, regardless of which instrument people played or the level of musical proficiency people acquired—although most people in the study played an instrument for only a few years of their lives.",
+   "What made a difference, however, was whether people still played an instrument or only played in the past. This makes sense as continued engagement in cognitively stimulating activities, such as playing an instrument, should result in continued brain health benefits. In contrast, having played the piano for three years at primary school might not have such a big impact on our cognitive performance later in life.",
+   "According to the study, singing can result in better executive function but not memory, suggesting that playing an instrument has additional brain health benefits. Why singing would help us with our executive function is not clear and requires further investigation. However, singing has a strong social benefit when done in choirs, and there is good evidence that being engaged in social activity is good for our brain health. Sadly, the current study found no association between listening to music and cognitive performance. Cognitive stimulation depends on us being actively engaged in activities, so passively listening to music doesn’t seem to provide any cognitive benefits."
+  ],
+  "questions": [
+   {
+    "n": 16,
+    "stem": "What is the finding of the recent study in Para. 1?",
+    "options": {
+     "A": "Older people can control themselves better.",
+     "B": "Musical people usually have better memory.",
+     "C": "Musical people should pay more attention to their tasks.",
+     "D": "Middle-aged people have greater ability to carry out plans."
+    },
+    "a": "B",
+    "quote": "The results showed that musical people had better memory and executive function—the ability to stay focused on tasks, plan and have self-control—than those with less or no musicality.",
+    "why": "结果把有较多音乐经历的人与音乐经历少的人比较，前者记忆表现更好。",
+    "reject": {
+     "A": "比较的依据是音乐经历，不是年龄。",
+     "C": "文中报告测试结果，不是劝他们更专注。",
+     "D": "没有得出中年组计划能力更强的结论。"
+    }
+   },
+   {
+    "n": 17,
+    "stem": "What does the underlined word “translate” probably mean in Para. 2?",
+    "options": {
+     "A": "Give in return for another.",
+     "B": "Express in another language.",
+     "C": "Move from one place to another.",
+     "D": "Change from one form into another."
+    },
+    "a": "D",
+    "quote": "A good memory is important for playing a musical instrument and this seems to translate to people’s cognitive performance. Similarly, executive function is required when people play an instrument, and this also translates to improved cognitive performance.",
+    "why": "演奏需要的能力也体现在认知表现中，translate to 表示从一种活动中的能力转化为另一领域的表现。",
+    "reject": {
+     "A": "没有交换或报答。",
+     "B": "这里不涉及语言翻译。",
+     "C": "没有物理位置的移动。"
+    }
+   },
+   {
+    "n": 18,
+    "stem": "What made a difference in improving people’s brain health?",
+    "options": {
+     "A": "Learning music at an early age.",
+     "B": "Playing an instrument in the past.",
+     "C": "Playing an instrument continuously.",
+     "D": "Listening to music for several years."
+    },
+    "a": "C",
+    "quote": "What made a difference, however, was whether people still played an instrument or only played in the past. This makes sense as continued engagement in cognitively stimulating activities, such as playing an instrument, should result in continued brain health benefits.",
+    "why": "whether people still played 是真正带来差异的条件，continued engagement 进一步解释了原因。",
+    "reject": {
+     "A": "单凭小时候学过不够。",
+     "B": "只在过去练过与持续练习形成对照。",
+     "D": "被动聆听没有显示出同样益处。"
+    }
+   },
+   {
+    "n": 19,
+    "stem": "Singing in choirs is good for people’s brain health because itcan_",
+    "options": {
+     "A": "improve their memory",
+     "B": "stimulate their creativity",
+     "C": "result in great self-control",
+     "D": "have a strong social benefit"
+    },
+    "a": "D",
+    "quote": "However, singing has a strong social benefit when done in choirs, and there is good evidence that being engaged in social activity is good for our brain health.",
+    "why": "问合唱情境的特殊好处，原句强调 social benefit，参与社交活动对大脑有益。",
+    "reject": {
+     "A": "前文说唱歌没有显示记忆改善。",
+     "B": "创造力未作为理由。",
+     "C": "执行功能虽被提及，合唱这一细节对应社交。"
+    }
+   },
+   {
+    "n": 20,
+    "stem": "What does the passage mainly talk about?",
+    "options": {
+     "A": "How musicality improves people’s cognition.",
+     "B": "How music practice is associated with self-control.",
+     "C": "How musical instruments change people’s memory.",
+     "D": "How singing songs contributes to executive function."
+    },
+    "a": "A",
+    "quote": "But does musicality improve their cognition later in life? The results showed that musical people had better memory and executive function—the ability to stay focused on tasks, plan and have self-control—than those with less or no musicality. Cognitive stimulation depends on us being actively engaged in activities, so passively listening to music doesn’t seem to provide any cognitive benefits.",
+    "why": "文章比较演奏、歌唱、聆听与认知表现的联系，A 涵盖了这些内容。",
+    "reject": {
+     "B": "自控只是执行功能的一部分。",
+     "C": "记忆只是其中一项测试指标。",
+     "D": "唱歌只是被考察的一种音乐活动。"
+    }
+   }
+  ],
+  "topic": "音乐练习与认知能力"
+ },
+ {
+  "id": "gap",
+  "title": "七选五",
+  "topic": "去电影院怎样省钱",
+  "paragraphs": [
+   "There is nothing quite like seeing a new movie on the big screen! But with cinemas not being the cheapest day out, here’s how to save some money.",
+   "{{21}} The most expensive tickets are going to be on peak times, which will usually run from Friday night until Sunday evening. But if you can go midweek or in the daytime, you’ll hopefully find lower prices. There might also be certain days when all tickets are reduced further. Besides, you’d also ask yourself whether you really need to pay extra for a good seat or 3D screening. If you don’t think it'll make much of a difference, go for the cheaper option instead.",
+   "{{22}} Some cinema memberships also offer free tickets and then discounts on future visits, so they’re worth looking at if you know you’ll get the money back. But if you are going at least twice a month, then the all-you-can-watch memberships can be wonderful value. There is sometimes also a free membership option which could save you a little on things such as online booking fees, so it’s well worth signing up!",
+   "{{23}} Most cinemas also run special screenings for families with young kids at a lower price. They’re normally at the same time each week and might even come with an extra like a free cup of tea!",
+   "{{24}} If you live somewhere with many cinemas, check what ticket prices are at each one. Often you'll find that one is far cheaper than the other.",
+   "{{25}} You can also save by buying cinema gift cards. You'll often see some cinemas cutting 15% to 20%. You can also use cash-back apps to buy the gift cards and get a percentage back. What’s good about these is that they stack with other offers, so you can save twice."
+  ],
+  "options": {
+   "A": "Get free tickets online.",
+   "B": "Avoid expensive tickets.",
+   "C": "Consider a membership.",
+   "D": "Use discounted gift cards.",
+   "E": "Compare different cinemas.",
+   "F": "Look for special screenings.",
+   "G": "Bring some food to the cinema."
+  },
+  "questions": [
+   {
+    "n": 21,
+    "a": "B",
+    "quote": "if you can go midweek or in the daytime, you’ll hopefully find lower prices.",
+    "why": "本段把周末、好座位、3D 等较贵选择与便宜选择并列。避开贵票能统领这些做法，B 比“网上领票”更能概括。",
+    "reject": {
+     "A": "A 说上网领取免费票，文中提到的免费票是部分会员的权益，未说网上免费领取。",
+     "C": "C 讨论是否办会员，属于第 22 空及其之后的费用和权益比较。",
+     "D": "D 说使用打折礼品卡，和第 25 空的 gift cards、返现优惠相连。",
+     "E": "E 让读者比较不同影院，需接第 24 空多家影院的价格比较。",
+     "F": "F 指特定场次，能引出第 23 空的家庭场和固定放映时间。",
+     "G": "G 是自带食品，文章没有讨论影院食品价格或相关安排。"
+    }
+   },
+   {
+    "n": 22,
+    "a": "C",
+    "quote": "the all-you-can-watch memberships can be wonderful value.",
+    "why": "前后出现 cinema memberships、会员折扣和免费会员。计算观影频率能否抵回会员费，是决定是否办会员的问题，对应 C。",
+    "reject": {
+     "A": "A 说上网领取免费票，文中提到的免费票是部分会员的权益，未说网上免费领取。",
+     "B": "B 建议避开贵票，和第 21 空关于周末、好座位和 3D 加价的讨论吻合。",
+     "D": "D 说使用打折礼品卡，和第 25 空的 gift cards、返现优惠相连。",
+     "E": "E 让读者比较不同影院，需接第 24 空多家影院的价格比较。",
+     "F": "F 指特定场次，能引出第 23 空的家庭场和固定放映时间。",
+     "G": "G 是自带食品，文章没有讨论影院食品价格或相关安排。"
+    }
+   },
+   {
+    "n": 23,
+    "a": "F",
+    "quote": "special screenings for families with young kids at a lower price.",
+    "why": "这段只谈面向带孩子家庭的特定场次及其低价，有时还送茶。F 里的 special screenings 是与原文重合的关键词。",
+    "reject": {
+     "A": "A 说上网领取免费票，文中提到的免费票是部分会员的权益，未说网上免费领取。",
+     "B": "B 建议避开贵票，和第 21 空关于周末、好座位和 3D 加价的讨论吻合。",
+     "C": "C 讨论是否办会员，属于第 22 空及其之后的费用和权益比较。",
+     "D": "D 说使用打折礼品卡，和第 25 空的 gift cards、返现优惠相连。",
+     "E": "E 让读者比较不同影院，需接第 24 空多家影院的价格比较。",
+     "G": "G 是自带食品，文章没有讨论影院食品价格或相关安排。"
+    }
+   },
+   {
+    "n": 24,
+    "a": "E",
+    "quote": "check what ticket prices are at each one.",
+    "why": "住处附近有多家影院时，要逐家查价，often one is far cheaper。所比较的对象是不同影院，E 准确概括这一做法。",
+    "reject": {
+     "A": "A 说上网领取免费票，文中提到的免费票是部分会员的权益，未说网上免费领取。",
+     "B": "B 建议避开贵票，和第 21 空关于周末、好座位和 3D 加价的讨论吻合。",
+     "C": "C 讨论是否办会员，属于第 22 空及其之后的费用和权益比较。",
+     "D": "D 说使用打折礼品卡，和第 25 空的 gift cards、返现优惠相连。",
+     "F": "F 指特定场次，能引出第 23 空的家庭场和固定放映时间。",
+     "G": "G 是自带食品，文章没有讨论影院食品价格或相关安排。"
+    }
+   },
+   {
+    "n": 25,
+    "a": "D",
+    "quote": "You can also save by buying cinema gift cards.",
+    "why": "先说礼品卡有折扣，再说购买时可用返现、还能叠加优惠。各句都围绕同一种付款方式，D 直接点明 discounted gift cards。",
+    "reject": {
+     "A": "A 说上网领取免费票，文中提到的免费票是部分会员的权益，未说网上免费领取。",
+     "B": "B 建议避开贵票，和第 21 空关于周末、好座位和 3D 加价的讨论吻合。",
+     "C": "C 讨论是否办会员，属于第 22 空及其之后的费用和权益比较。",
+     "E": "E 让读者比较不同影院，需接第 24 空多家影院的价格比较。",
+     "F": "F 指特定场次，能引出第 23 空的家庭场和固定放映时间。",
+     "G": "G 是自带食品，文章没有讨论影院食品价格或相关安排。"
+    }
+   }
+  ]
+ },
+ {
+  "id": "bank",
+  "title": "选词填空",
+  "topic": "用新眼光探索住处周边",
+  "paragraphs": [
+   "It’s easy to get so busy in your daily life. You {{26}} notice the exciting world where you live. With the weather outside {{27}} up, now is a good time to go exploring with a friend. Maybe there’s a {{28}} building you can tour, or a new ice cream store you’ve been wanting to try.",
+   "One way is to do some research {{29}}. A local museum might have a new {{30}} you haven’t seen since the last time you visited. You can also find out whether any TV {{31}} or movies have been filmed near you and visit the location. Look up walking tours for a whole new way to explore your city. Some cities {{32}} walking tours focused on a theme, like food or local parks. You can also search for free self-guided working tours in your area.",
+   "Another way to see whether you live with {{33}} eyes is to go exploring with your camera. Pick a theme for your {{34}}, whether it’s architecture, or birds and other wildlife in your area. These things make your city {{35}} apart from the others—and at the end of the day, you can look back on all your adventures close to home."
+  ],
+  "options": {
+   "A": "shows",
+   "B": "purpose",
+   "C": "stand",
+   "D": "barely",
+   "E": "looking",
+   "F": "warming",
+   "G": "exhibit",
+   "H": "offer",
+   "I": "mostly",
+   "J": "historic",
+   "K": "hear",
+   "L": "online",
+   "M": "photos",
+   "N": "fresh",
+   "O": "fall"
+  },
+  "questions": [
+   {
+    "n": 26,
+    "a": "D",
+    "quote": "You barely notice the exciting world where you live.",
+    "why": "You 作主语，notice 作谓语，the exciting world 是宾语，空处可用副词修饰 notice。首句说日常太忙，结果是几乎没注意身边的精彩，选 barely。",
+    "reject": {
+     "I": "mostly notice 会说成“大多能注意到”，和下文建议重新发现身边城市的起因相反。"
+    }
+   },
+   {
+    "n": 27,
+    "a": "F",
+    "quote": "With the weather outside warming up, now is a good time to go exploring with a friend.",
+    "why": "主句是 now is a good time …，前面的 with 结构为 with＋the weather outside＋分词。天气在主动变暖，用 warming 和 up 组成 warming up。",
+    "reject": {
+     "E": "looking up 可表示形势好转或抬头看，与此处天气逐渐暖和的春季出游背景不如 warming up 直接。"
+    }
+   },
+   {
+    "n": 28,
+    "a": "J",
+    "quote": "Maybe there’s a historic building you can tour, or a new ice cream store you’ve been wanting to try.",
+    "why": "there’s 后是单数名词短语 a … building，空处要形容词作定语。附近可以参观的一处建筑，historic 指有历史意义，符合旅行的参观对象。",
+    "reject": {
+     "N": "fresh 可形容食物或眼光，不通常用 fresh building 表达值得参观的地点。"
+    }
+   },
+   {
+    "n": 29,
+    "a": "L",
+    "quote": "One way is to do some research online.",
+    "why": "主语 One way 后接 is to do some research。research 的宾语关系已完整，空处接副词说明查找信息的渠道。后面让人查询活动和取景地，online 表示在网上。",
+    "reject": {
+     "K": "hear 是动词，不能直接放在 do some research 后说明查询渠道。"
+    }
+   },
+   {
+    "n": 30,
+    "a": "G",
+    "quote": "A local museum might have a new exhibit you haven’t seen since the last time you visited.",
+    "why": "A local museum 是主语，might have 是谓语，a new … 作宾语。后面的从句意为“你上次来后还没看过的”，指博物馆新展品或新展览，故选 exhibit。",
+    "reject": {
+     "A": "shows 为复数，不能跟在 a new 后作单数名词。"
+    }
+   },
+   {
+    "n": 31,
+    "a": "A",
+    "quote": "You can also find out whether any TV shows or movies have been filmed near you and visit the location.",
+    "why": "whether 从句的主语由 any TV … or movies 并列，谓语 have been filmed。空处要能被拍摄并与电影并列的复数名词，TV shows 即电视节目。",
+    "reject": {
+     "M": "photos 是照片，不与 have been filmed 搭配来表示拍摄电视剧或电影。"
+    }
+   },
+   {
+    "n": 32,
+    "a": "H",
+    "quote": "Some cities offer walking tours focused on a theme, like food or local parks.",
+    "why": "Some cities 为复数主语，walking tours 是宾语，空处缺一般现在时谓语。各城市提供不同主题的步行游览，offer 表示“提供”。",
+    "reject": {
+     "K": "hear 表示听到，城市不能“听到步行路线”。"
+    }
+   },
+   {
+    "n": 33,
+    "a": "N",
+    "quote": "Another way to see whether you live with fresh eyes is to go exploring with your camera.",
+    "why": "主句主语 Another way 后接 is to go exploring，with … eyes 写观察城市的方式。eyes 前需形容词，with fresh eyes 表示把熟悉的地方当作新地方再看一次。",
+    "reject": {
+     "J": "historic 形容有历史意义的人事物，不能形容看待熟悉街区的眼光。"
+    }
+   },
+   {
+    "n": 34,
+    "a": "M",
+    "quote": "Pick a theme for your photos, whether it’s architecture, or birds and other wildlife in your area.",
+    "why": "祈使句省略主语 you，谓语 Pick，宾语 a theme，for your … 说明给什么确定主题。上句的 camera 和后列的建筑、飞鸟都指拍摄对象，因此是 photos。",
+    "reject": {
+     "B": "purpose 指目的，不能作为此处按题材分类拍摄的具体成品。"
+    }
+   },
+   {
+    "n": 35,
+    "a": "C",
+    "quote": "These things make your city stand apart from the others—and at the end of the day, you can look back on all your adventures close to home.",
+    "why": "These things 是主语，make 作使役动词，your city 是宾语。其后要动词原形作宾补；stand apart from 表示“区别于、与众不同”，正好说明城市特色。",
+    "reject": {
+     "O": "fall apart 是破碎或崩溃，不能说明本地与别城相比的独特之处。"
+    }
+   }
+  ]
+ },
+ {
+  "id": "cloze",
+  "title": "完形填空",
+  "topic": "早餐对精力与记忆的作用",
+  "paragraphs": [
+   "“Finish your breakfast!” is the phrase I often hear {{36}} my mom in the morning. But why is the {{37}} of breakfast so emphasized?",
+   "Firstly, breakfast can provide individuals {{38}} enough energy to get through the day. Some days are just slower than {{39}}, and you may find {{40}} more difficult to get out of bed and {{41}} the day.",
+   "Healthy breakfasts can also {{42}} the chance of illness. Research has shown that {{43}} who do not eat breakfast regularly are found to be {{44}} higher risk of various {{45}}. As heart disease is currently the {{46}} cause of death across all groups in the United States, it is more important than ever to {{47}} care of your heart. If one is concerned about cardiovascular health, foods such as bacon {{48}} are processed and contain high amounts of fat and sugar should be stayed {{49}} from.",
+   "{{50}} that I found to be very useful is {{51}} a delicious breakfast can actually {{52}} memory throughout the day. {{53}} special days that may contain things such as job {{54}}, or competition, it is important to eat a healthy breakfast in the morning to {{55}} you to make full use of your abilities."
+  ],
+  "questions": [
+   {
+    "n": 36,
+    "options": {
+     "A": "of",
+     "B": "from",
+     "C": "upon",
+     "D": "about"
+    },
+    "a": "B",
+    "why": "主句把引语称作 the phrase，后面省略关系词的定语从句是 I often hear … my mom。空处指出这句话的来源「从妈妈那里听到」，选 from。"
+   },
+   {
+    "n": 37,
+    "options": {
+     "A": "time",
+     "B": "space",
+     "C": "action",
+     "D": "importance"
+    },
+    "a": "D",
+    "why": "疑问句还原为 the … of breakfast is so emphasized。下文逐一列出精力、身体健康与记忆方面的益处，被强调的是早餐的重要性 importance。"
+   },
+   {
+    "n": 38,
+    "options": {
+     "A": "for",
+     "B": "with",
+     "C": "upon",
+     "D": "into"
+    },
+    "a": "B",
+    "why": "主语 breakfast，谓语 can provide，individuals 指接受者，enough energy 指所供给之物。provide someone with something 的介词是 with。"
+   },
+   {
+    "n": 39,
+    "options": {
+     "A": "any",
+     "B": "other",
+     "C": "others",
+     "D": "another"
+    },
+    "a": "C",
+    "why": "主语 Some days，系动词 are 后有比较级 slower than。比较的是一些日子和其他日子，后面不再出现 days，故用可以独立指代复数个体的 others。"
+   },
+   {
+    "n": 40,
+    "options": {
+     "A": "it",
+     "B": "them",
+     "C": "that",
+     "D": "this"
+    },
+    "a": "A",
+    "why": "主语 you，谓语 may find，more difficult 是宾补。真正觉得难的是 to get out of bed and …，不定式后置，先用 it 作形式宾语。"
+   },
+   {
+    "n": 41,
+    "options": {
+     "A": "start",
+     "B": "starts",
+     "C": "started",
+     "D": "starting"
+    },
+    "a": "A",
+    "why": "to get out of bed 与后面的动词共享一个 to，是觉得难做的两件事。因此另一个动词也用原形，start the day 即「开始一天的生活」。"
+   },
+   {
+    "n": 42,
+    "options": {
+     "A": "mean",
+     "B": "lower",
+     "C": "cause",
+     "D": "create"
+    },
+    "a": "B",
+    "why": "主语 Healthy breakfasts，can 后面要有原形谓语，宾语是 the chance of illness。下句说不规律吃早餐的人风险较高，说明健康早餐能降低风险，选 lower。"
+   },
+   {
+    "n": 43,
+    "options": {
+     "A": "this",
+     "B": "that",
+     "C": "these",
+     "D": "those"
+    },
+    "a": "D",
+    "why": "that 后面的从句缺主语，who do not eat breakfast … 是说明这个人群的定语从句。those who … 表示「那些……的人」，与后面的复数谓语 are 一致。"
+   },
+   {
+    "n": 44,
+    "options": {
+     "A": "at",
+     "B": "below",
+     "C": "above",
+     "D": "beyond"
+    },
+    "a": "A",
+    "why": "those … are found to be 后面说这些人「处于更高风险之中」。英语说 be at risk of，higher 修饰 risk，不改变介词 at。"
+   },
+   {
+    "n": 45,
+    "options": {
+     "A": "mistakes",
+     "B": "failures",
+     "C": "diseases",
+     "D": "accidents"
+    },
+    "a": "C",
+    "why": "主语是那些不规律吃早餐的人，at higher risk of 需要接风险所涉及的对象。various 后接复数，后句又以心脏病为例，选 diseases「疾病」。"
+   },
+   {
+    "n": 46,
+    "options": {
+     "A": "final",
+     "B": "major",
+     "C": "natural",
+     "D": "practical"
+    },
+    "a": "B",
+    "why": "主语 heart disease，系动词 is 后说它是哪一种 cause of death。这是作者呼吁关注心脏的理由，major cause 指「主要原因」。"
+   },
+   {
+    "n": 47,
+    "options": {
+     "A": "get",
+     "B": "pay",
+     "C": "look",
+     "D": "take"
+    },
+    "a": "D",
+    "why": "主句 it is … important to … 用不定式说明什么很重要。care of your heart 前少动词，take care of 是「照顾、保护」，to 后填原形 take。"
+   },
+   {
+    "n": 48,
+    "options": {
+     "A": "when",
+     "B": "what",
+     "C": "where",
+     "D": "which"
+    },
+    "a": "D",
+    "why": "主干是 foods … should be stayed away from。中间从句 … are processed and contain … 缺主语，先行词 foods 是物，用 which 作关系代词。"
+   },
+   {
+    "n": 49,
+    "options": {
+     "A": "away",
+     "B": "down",
+     "C": "around",
+     "D": "beyond"
+    },
+    "a": "A",
+    "why": "主语 foods，谓语为带情态动词的被动结构 should be stayed … from，表达要避免这些高脂高糖食品。主动说法是 stay away from such foods，填 away。"
+   },
+   {
+    "n": 50,
+    "options": {
+     "A": "Nothing",
+     "B": "Anything",
+     "C": "Something",
+     "D": "Everything"
+    },
+    "a": "C",
+    "why": "句子主语是 … that I found to be very useful，系动词是 is。空处需能被 that 从句修饰的不定代词，作者要介绍具体一项益处，用 Something「有一点、有件事」。"
+   },
+   {
+    "n": 51,
+    "options": {
+     "A": "how",
+     "B": "why",
+     "C": "that",
+     "D": "whether"
+    },
+    "a": "C",
+    "why": "主干是 Something … is …，系动词后从句 a delicious breakfast can … memory 成分完整，肯定地陈述有这样的益处。用 that 引导表语从句。"
+   },
+   {
+    "n": 52,
+    "options": {
+     "A": "form",
+     "B": "bring",
+     "C": "examine",
+     "D": "improve"
+    },
+    "a": "D",
+    "why": "表语从句主语 a delicious breakfast，can 后需原形谓语，宾语 memory。作者在介绍早餐的益处，表达改善记忆用 improve memory。"
+   },
+   {
+    "n": 53,
+    "options": {
+     "A": "On",
+     "B": "In",
+     "C": "At",
+     "D": "To"
+    },
+    "a": "A",
+    "why": "主句是 it is important to eat …，开头空格处引出时间状语。指明是在一些特殊的日子「当天」，用 on special days。"
+   },
+   {
+    "n": 54,
+    "options": {
+     "A": "reward",
+     "B": "market",
+     "C": "interview",
+     "D": "requirement"
+    },
+    "a": "C",
+    "why": "that … contain things such as … 举例说明什么日子尤其需要充分发挥能力。能与 competition 并列、要当场表现的是 job interview「求职面试」。汇编选项用单数，表达泛指时常写 job interviews。"
+   },
+   {
+    "n": 55,
+    "options": {
+     "A": "ask",
+     "B": "call",
+     "C": "order",
+     "D": "enable"
+    },
+    "a": "D",
+    "why": "不定式 to … you to make full use … 写吃早餐的目的。enable someone to do 表示「使某人能够做……」，恰合充分发挥能力的句义。"
+   }
+  ]
+ },
+ {
+  "id": "short",
+  "title": "简答题",
+  "topic": "居里夫人的求学与发现",
+  "paragraphs": [
+   "Marie Curie might have lived a long time ago, but she is still inspiring people today. This superstar scientist won two Nobel Prizes and discovered two new chemical elements. She was also one of the first researchers to investigate radioactivity and organized mobile X-Ray units during the First World War. She did this just a few years after women were first allowed to study at universities. Let’s take a look at this remarkable scientist’s life story.",
+   "In 1867, when Marie was born, Poland was part of the Russian Empire. Around the world, women were only just beginning to be accepted into universities. The first French woman to gain a degree graduated in August 1861. In 1868, the first women were admitted to university in Britain. In Poland, however, women were not allowed to enroll in universities, so the young Marie took lessons with the Flying University, a secret college that gave lessons in changing locations such as private houses around the country.",
+   "Marie moved to Paris in 1891 to further her studies. Unable to afford heat in her small apartment, she kept warm by wearing all her clothes at once. Studying hard, she earned her first degree in physics in 1893 and then another one in mathematics. In 1894, she met another young scientist, Pierre Curie, and on 26 July 1895, Marie and Pierre got married. Marie Curie began researching radiation. Her husband, seeing the progress she was making, gave up his own research to work with her. In 1898, the Curies published two papers announcing the discovery of two new chemical elements—polonium and radium.",
+   "In recognition of their work, the 1903 Nobel Prize for physics was awarded to Marie and Pierre Curie. This was the first time a husband-and-wife team had ever won the prize."
+  ],
+  "questions": [
+   {
+    "n": 56,
+    "stem": "What are the two chemical elements that Marie discovered?",
+    "answerText": "Polonium and radium.",
+    "quote": "two new chemical elements—polonium and radium",
+    "why": "第三段末句的破折号引出两种元素的名字，即钋和镭。"
+   },
+   {
+    "n": 57,
+    "stem": "When were British women first admitted to university?",
+    "answerText": "In 1868.",
+    "quote": "In 1868, the first women were admitted to university in Britain.",
+    "why": "问题限定 Britain。1861 对应法国，英国首次录取女大学生的年份是 1868。"
+   },
+   {
+    "n": 58,
+    "stem": "The Flying University was a secret college that gave lessons ____________________.",
+    "answerText": "in changing locations such as private houses",
+    "quote": "gave lessons in changing locations such as private houses",
+    "why": "that gave lessons 后缺授课地点。流动大学会更换地点，私人住宅是文中的例子。"
+   },
+   {
+    "n": 59,
+    "stem": "How did Marie keep warm in her apartment while studying in Paris?",
+    "answerText": "By wearing all her clothes at once.",
+    "quote": "she kept warm by wearing all her clothes at once",
+    "why": "how 问保暖方式，原句的 by 短语可以直接回答。"
+   },
+   {
+    "n": 60,
+    "stem": "Why did Marie’s husband give up his own research to work with her?",
+    "answerText": "Because he saw the progress she was making.",
+    "quote": "seeing the progress she was making",
+    "why": "seeing 这一分词短语交代丈夫放下自己研究的原因。改用 because 从句要补回主语 he。"
+   }
+  ],
+  "directions": "每题用不超过 10 个英语单词回答问题或补全句子。"
+ },
+ {
+  "id": "c2e",
+  "title": "汉译英",
+  "topic": "原因、目的与假设",
+  "paragraphs": [],
+  "questions": [
+   {
+    "n": 61,
+    "stem": "________________（由于天气恶劣）, all the flights were canceled.",
+    "answerText": "Because of the bad weather, all the flights were canceled.",
+    "fill": "Because of the bad weather",
+    "why": "逗号后已有完整主句，前面说明取消航班的原因。the bad weather 为名词短语，前面用 because of。",
+    "mapping": [
+     [
+      "由于",
+      "Because of",
+      "表示原因的介词短语"
+     ],
+     [
+      "天气恶劣",
+      "the bad weather",
+      "介词宾语"
+     ]
+    ]
+   },
+   {
+    "n": 62,
+    "stem": "Communication is necessary ________________（以免误解）.",
+    "answerText": "Communication is necessary to avoid misunderstandings.",
+    "fill": "to avoid misunderstandings",
+    "why": "Communication is necessary 后接不定式说明沟通的目的。avoid 为及物动词，直接带名词 misunderstandings。",
+    "mapping": [
+     [
+      "以免",
+      "to avoid",
+      "目的不定式"
+     ],
+     [
+      "误解",
+      "misunderstandings",
+      "avoid 的宾语"
+     ]
+    ]
+   },
+   {
+    "n": 63,
+    "stem": "Shanghai is one of the cities ________________（举办国际会议最多）in China per year.",
+    "answerText": "Shanghai is one of the cities that host the most international conferences in China per year.",
+    "fill": "that host the most international conferences",
+    "why": "从句修饰 one of the cities 中的复数 cities，意思是上海属于每年举办国际会议最多的那一类城市。关系词在从句作主语，用 host 与 cities 呼应。",
+    "mapping": [
+     [
+      "举办",
+      "that host",
+      "定语从句谓语"
+     ],
+     [
+      "最多",
+      "the most",
+      "限定会议数量"
+     ],
+     [
+      "国际会议",
+      "international conferences",
+      "宾语"
+     ]
+    ]
+   },
+   {
+    "n": 64,
+    "stem": "If he were here, I ________________（就可以亲自向他解释了）.",
+    "answerText": "If he were here, I could explain it to him in person.",
+    "fill": "could explain it to him in person",
+    "why": "If he were here 假设他现在在场。主句需表达“就能够”，用 could 加动词原形，explain something to somebody。",
+    "mapping": [
+     [
+      "就可以解释",
+      "could explain it",
+      "与现在事实相反的条件结果"
+     ],
+     [
+      "向他",
+      "to him",
+      "解释的对象"
+     ],
+     [
+      "亲自",
+      "in person",
+      "方式状语"
+     ]
+    ]
+   },
+   {
+    "n": 65,
+    "stem": "As students, we should ________________（尽可能努力学习）.",
+    "answerText": "As students, we should study as hard as possible.",
+    "fill": "study as hard as possible",
+    "why": "should 后接原形 study。修饰动作的“努力”是副词 hard，放进 as … as possible 表示尽可能。",
+    "mapping": [
+     [
+      "学习",
+      "study",
+      "情态动词后的原形"
+     ],
+     [
+      "尽可能努力",
+      "as hard as possible",
+      "修饰 study 的程度"
+     ]
+    ]
+   }
+  ],
+  "directions": "把括号内的中文译成英语，补全句子。"
+ },
+ {
+  "id": "e2c",
+  "title": "英译汉",
+  "topic": "做一名尊重当地的游客",
+  "paragraphs": [
+   "Being a respectful tourist starts with understanding the traditions, customs, and values of the places you visit. 66. Before you begin your journey, do some research about the local culture. Learn basic greetings, dining manners and dress codes. By showing respect for the customs and traditions of your destination, you’ll not only make a positive impression but also enrich your travel experience.",
+   "As the saying goes, “67. Take only pictures, and leave only footprints.” You should try your best not to cause damage to the local ecosystem, for example, reducing plastic waste by using reusable water bottles and shopping bags, respecting local wildlife by observing them from a distance, and supporting local businesses. By doing so, you not only contribute to the local economy but also gain a deeper understanding of the place and its people.",
+   "When you’re travelling to a new place, it’s easy to get excited. However, it’s important to remember that 68. for the locals, these places are their homes. Being a respectful tourist means treating these places with the same politeness you’d expect from visitors in your own hometown. One of the key aspects of respecting residents is to avoid loud noises. This includes not shouting in public spaces. Besides, respect private property and people’s personal space. Always ask for permission before taking photos of individuals, especially in countries with strong privacy traditions. Follow the golden rule: 69. treat others as you'd like to be treated, and you'll quickly become a cherished guest in any destination.",
+   "Souvenirs are a fun way to remember your travels, but 70. you should make responsible choices. Avoid buying products made from protected animals, which promotes sustainable development. Remember, the best souvenirs are the memories you create and the cultural experiences you have."
+  ],
+  "questions": [
+   {
+    "n": 66,
+    "stem": "Before you begin your journey, do some research about the local culture.",
+    "answerText": "出发之前，先了解一下当地文化。",
+    "why": "Before 引出时间，主句是省略 you 的祈使句。do some research 在旅行建议中可译作“做些功课、了解一下”。",
+    "mapping": [
+     [
+      "Before you begin your journey",
+      "出发之前",
+      "时间从句"
+     ],
+     [
+      "do some research",
+      "先了解一下",
+      "祈使句"
+     ],
+     [
+      "about the local culture",
+      "当地文化",
+      "了解的对象"
+     ]
+    ]
+   },
+   {
+    "n": 67,
+    "stem": "Take only pictures, and leave only footprints.",
+    "answerText": "只带走照片，只留下脚印。",
+    "why": "两个并列祈使句结构对称，分别强调游客能带走什么、留下什么。take pictures 本可译为“拍照”，结合环保格言用“只带走照片”更能照应后句。",
+    "mapping": [
+     [
+      "Take only pictures",
+      "只带走照片",
+      "第一个祈使句"
+     ],
+     [
+      "leave only footprints",
+      "只留下脚印",
+      "第二个祈使句"
+     ]
+    ]
+   },
+   {
+    "n": 68,
+    "stem": "for the locals, these places are their homes.",
+    "answerText": "对当地人来说，这些地方是他们的家。",
+    "why": "for the locals 说明从谁的角度看，these places 指旅游目的地。把角度放在判断句前面即可。",
+    "mapping": [
+     [
+      "for the locals",
+      "对当地人来说",
+      "观察角度"
+     ],
+     [
+      "these places",
+      "这些地方",
+      "主语"
+     ],
+     [
+      "are their homes",
+      "是他们的家",
+      "系表"
+     ]
+    ]
+   },
+   {
+    "n": 69,
+    "stem": "treat others as you'd like to be treated",
+    "answerText": "你希望别人怎样对待你，就怎样对待别人。",
+    "why": "主干是祈使句 treat others，as 引出方式。后半的 be treated 是被动，中文可补出“别人”转为主动表达。",
+    "mapping": [
+     [
+      "treat others",
+      "对待别人",
+      "主句"
+     ],
+     [
+      "as you’d like",
+      "照你希望的方式",
+      "方式从句"
+     ],
+     [
+      "to be treated",
+      "别人怎样对待你",
+      "不定式被动"
+     ]
+    ]
+   },
+   {
+    "n": 70,
+    "stem": "you should make responsible choices.",
+    "answerText": "你应当作出负责任的选择。",
+    "why": "主语 you 后用 should 表示应尽的责任。make choices 组成动宾搭配，responsible 限定选择的性质。",
+    "mapping": [
+     [
+      "you should",
+      "你应当",
+      "主语和情态"
+     ],
+     [
+      "make responsible choices",
+      "作出负责任的选择",
+      "动宾搭配"
+     ]
+    ]
+   }
+  ],
+  "directions": "结合文章上下文，将第 66—70 题对应的英文译成中文。"
+ },
+ {
+  "id": "writing",
+  "title": "写作",
+  "topic": "身边人怎样影响彼此",
+  "essayTitle": "My View on Mutual Influence",
+  "prompt": [
+   "Directions: For this part, you are allowed 30 minutes to write a composition on the topic My View on Mutual Influence. You should write about 120 words following the outline given below. Please write your composition on The Answer Sheet. (30 points)",
+   "1. 相互影响在家人、朋友、同学之间非常普遍；",
+   "2. 这种影响可能是积极的，也可能是消极的；",
+   "3. 请谈谈你的看法。"
+  ],
+  "plan": [
+   {
+    "title": "从身边的细节切入",
+    "body": "先写一个人的习惯怎样变成全家人或同学的习惯，让“相互影响很普遍”有一个容易想象的起点。"
+   },
+   {
+    "title": "用同一个人写好坏两面",
+    "body": "让同一位朋友既带来每天开口练英语的习惯，也曾经在考试前抱怨，让作者跟着灰心。两个例子放在一起，比较更自然。"
+   },
+   {
+    "title": "把观点写成判断方法",
+    "body": "结尾说明如何决定哪些影响值得接受。可用一个问题检查某个习惯会让自己更接近目标还是更难行动。"
+   }
+  ],
+  "model": [
+   [
+    {
+     "en": "People who spend time together often pick up one another's habits without realizing it.",
+     "zh": "经常相处的人往往会不知不觉地学来彼此的习惯。",
+     "analysis": "People 是主语，who spend time together 修饰它。pick up 指逐渐学会，without 后用动名词 realizing。"
+    },
+    {
+     "en": "When my father started walking after dinner, the rest of the family soon joined him.",
+     "zh": "爸爸开始在饭后散步时，家里其他人很快也跟着去了。",
+     "analysis": "When 从句交代起因，主句 the rest of the family ... joined him 写习惯在家里传开的结果。"
+    }
+   ],
+   [
+    {
+     "en": "At college, my roommate persuaded me to read an English paragraph aloud with her every morning.",
+     "zh": "在大学里，室友说服我每天早晨和她一起朗读一段英语。",
+     "analysis": "主句是 my roommate persuaded me。persuade someone to do 表示说服某人做某事，aloud 修饰 read。"
+    },
+    {
+     "en": "After a month, both of us felt more confident speaking in class.",
+     "zh": "一个月后，我们两个人在课堂上发言都更有信心了。",
+     "analysis": "both of us 作主语，felt 后用比较级 more confident 作表语。speaking in class 说明信心体现在哪个方面。"
+    },
+    {
+     "en": "Yet when she began to complain that our next exam was impossible, I started putting off my revision too.",
+     "zh": "可是，当她开始抱怨下一场考试难得根本没法过时，我也开始拖延复习。",
+     "analysis": "主句 I started putting off my revision，put off 指推迟。when 从句里的 that 引出她抱怨的内容。"
+    }
+   ],
+   [
+    {
+     "en": "That experience taught me to pay attention to the effect of a habit before I follow it.",
+     "zh": "这次经历让我学会，在效仿一种习惯之前先想想它会带来什么影响。",
+     "analysis": "That experience 是主语，teach someone to do 指使某人学会做某事。before 引出判断和行动的先后。"
+    },
+    {
+     "en": "Now, when either of us feels discouraged, we choose one small task and finish it together.",
+     "zh": "现在，我俩只要有一个人泄气，就会选一个小任务一起完成。",
+     "analysis": "either of us 指两人中的任意一个，搭配单数 feels。主句 we 后的 choose 和 finish 是并列谓语。"
+    },
+    {
+     "en": "In that way, each of us can be the friend who gets the other moving again.",
+     "zh": "这样一来，我们每个人都可以成为让对方重新行动起来的那个朋友。",
+     "analysis": "each of us 是主语。who 引导定语从句修饰 friend，get someone moving 指让某人行动起来。"
+    }
+   ]
+  ]
+ }
+]

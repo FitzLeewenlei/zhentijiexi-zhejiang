@@ -1,0 +1,1241 @@
+[
+ {
+  "id": "r1",
+  "title": "阅读理解",
+  "paragraphs": [
+   "A quality education is the ultimate liberator. It can free people form poverty, giving them the power to greatly improve their lives and take a productive place in society. It can also free communities and countries, allowing them to leap forward into periods of wealth and social unity that otherwise would not be possible. For this reason, the international community has committed itself to getting all the world's children into primary school by 2015, a commitment known as Education for All.",
+   "Can Education for All be achieved by 2015? The answer is definitely “yes”, although it is a difficult task. If we now measure the goal in terms of children successfully completing a minimum of five years of primary school, instead of just enrolling for classes, which used to be the measuring stick for education, the challenge will become even more difficult. Only 32 countries were formerly believed to be at risk of not achieving education for all on the basis of enrollment rates. The number rises to 88 if completion rates are used as the standard. Still, the goal is achievable with the right policies and the right support from the international community. 59 of the 88 countries at risk can reach universal primary completion by 2015 if they bring the efficiency and quality of their education systems into line with standards observed in higher-performing systems. They also need significant increases in external financing and technical support. The 29 countries lagging farthest behind will not reach the goal without unprecedented rates of progress. But this is attainable with creative solutions, including the use of information technologies, flexible and targeted foreign aid, and fewer people living in poverty.",
+   "A key lesson of experience about what makes development effective is that a country's capacity to use aid well depends heavily on its policies, institutions and management. Where a country scores well on these standards, foreign assistance can be highly effective."
+  ],
+  "questions": [
+   {
+    "n": 1,
+    "stem": "It can be inferred from the passage that a quality education has the function of ________.",
+    "options": {
+     "A": "helping a country free from foreign rule",
+     "B": "making people become wealthy",
+     "C": "giving people more power and freedom",
+     "D": "speeding up the progress of society"
+    },
+    "a": "D",
+    "quote": "allowing them to leap forward into periods of wealth and social unity",
+    "why": "leap forward 的主体是 communities and countries。教育让整个社会更快走向富足与团结，对应 D 的 speeding up the progress of society。",
+    "reject": {
+     "A": "段中说摆脱贫困，没有谈摆脱外国统治。",
+     "B": "改善生活并不保证人人变得富有。",
+     "C": "power 在这里指改善生活的能力，文中未说个人获得更多政治权力或自由。"
+    }
+   },
+   {
+    "n": 2,
+    "stem": "The goal of Education for All is ________.",
+    "options": {
+     "A": "to get all the children in the world to go to primary school by 2015",
+     "B": "to let poor children have the same chances to go to school as rich ones",
+     "C": "to support those countries determined to reform their education systems",
+     "D": "to help the poor countries improve productivity and achieve unity"
+    },
+    "a": "A",
+    "quote": "getting all the world's children into primary school by 2015",
+    "why": "a commitment known as Education for All 给前面的承诺命名，因此直接回看 getting 的内容即可确定目标。",
+    "reject": {
+     "B": "机会平等和普及小学入学相关，但此处有明确的对象和截止时间。",
+     "C": "改革教育系统是可能的手段。",
+     "D": "提高生产力和凝聚力是教育的社会效益。"
+    }
+   },
+   {
+    "n": 3,
+    "stem": "What used to be the standard of measuring a country's education?",
+    "options": {
+     "A": "The rate of pupils being admitted by high school.",
+     "B": "The percentage of children enrolling for classes.",
+     "C": "The rate of school children who successfully passed the required courses.",
+     "D": "The percentage of children who successfully completed primary school."
+    },
+    "a": "B",
+    "quote": "instead of just enrolling for classes, which used to be the measuring stick for education",
+    "why": "which 就近回指 enrolling for classes。过去衡量的是有多少孩子入学，后文也用 enrollment rates 复述。",
+    "reject": {
+     "A": "学段被换成高中。",
+     "C": "通过必修课程是学业结果。",
+     "D": "小学完成率是文中与旧标准比较的新标准。"
+    }
+   },
+   {
+    "n": 4,
+    "stem": "Which of the following will help achieve the goal of Education for All?",
+    "options": {
+     "A": "Setting up more primary schools in poor regions.",
+     "B": "Establishing higher-performing education systems.",
+     "C": "Taking advantage of information technologies.",
+     "D": "Significantly increasing the national financing."
+    },
+    "a": "C",
+    "quote": "including the use of information technologies, flexible and targeted foreign aid, and fewer people living in poverty",
+    "why": "including 后列出的办法直接包含 use of information technologies，和 taking advantage of information technologies 同义。",
+    "reject": {
+     "A": "原文没有提出增设小学。",
+     "B": "原文要求现有系统的效率与质量对标表现好的系统，未具体提出另行建立系统。",
+     "D": "文中说增加外部资金，national financing 换成了国内资金。"
+    }
+   },
+   {
+    "n": 5,
+    "stem": "The efficiency of using foreign aid is mostly determined by ________.",
+    "options": {
+     "A": "the government's policies and management",
+     "B": "the country's wealth and economy",
+     "C": "people's awareness of developing education",
+     "D": "students ' performance in school exams"
+    },
+    "a": "A",
+    "quote": "a country's capacity to use aid well depends heavily on its policies, institutions and management",
+    "why": "depends heavily on 后列出政策、制度和管理。A 抓住了直接决定援助使用效果的条件。",
+    "reject": {
+     "B": "国家的富裕程度没有列为条件。",
+     "C": "原文没有把公众的教育意识作为决定因素。",
+     "D": "考试成绩并非这里评价援助效果的依据。"
+    }
+   }
+  ],
+  "topic": "普及基础教育"
+ },
+ {
+  "id": "r2",
+  "title": "阅读理解",
+  "paragraphs": [
+   "This thanksgiving,many families are closer than they've been in years. An increasing number of extended families across the USA are under the same roof living together These arrangements are multigenerational, with adult children, grandchildren or an elderly parent sharing quarters. The reasons are economic and social.",
+   "“This is a pattern that will continue,’predicts Neil Howe, a historian and economist.” High rates of multigenerational family living had been a norm until after World War II, when the emphasis shifted to the nuclear family enabled by construction of interstate highways, the rise of suburbs and the affluence of young adults. But by the late 1950s and 1970s, there was a generation gap and almost generation war,” Howe says. “There was a time in the 1970s when no one wanted to live together. Seniors were moving to Leisure World to get away from the culture of the kids. Couples were divorcing and youngsters wanted to strike out on their own. But now, many young adults do return home, at least temporarily.”",
+   "Michele Beatty, 54, of Waynesville, Ohio, and her husband, Cordon, 56, had an empty nest between the time the youngest of their three sons went to college and the return of their oldest, Patrick, who left his job as a graphic designer.",
+   "“They said, 'you can come home to your old room and continue to look for employment, '’says Patrick Beatty,28. “I was stuck there. We were all brought up with the cultural expectation that once you leave the nest, you are not supposed to return.. I feel part of the time like a burden,” he says. “I try to contribute to the house when I can. I try to stay out of their way as much as possible. It's home, but not the home I'd be building for myself if I had my way.”",
+   "A survey of 2,226 adults, done by Narris Interactive for the non-profit Generations United, found that of those in a multigenerational home, 40% reported that job loss, changes in job status or unemployment was a reason for the living arrangement."
+  ],
+  "questions": [
+   {
+    "n": 6,
+    "stem": "Which of the following arrangements is multigenerational in the USA?",
+    "options": {
+     "A": "Nuclear families.",
+     "B": "Extended families.",
+     "C": "Single parent families.",
+     "D": "Families of seniors."
+    },
+    "a": "B",
+    "quote": "These arrangements are multigenerational, with adult children, grandchildren or an elderly parent sharing quarters.",
+    "why": "extended families 指由父母子女以外的亲属共同组成的大家庭。列举的成年子女、孙辈和老人共同居住，正说明多代同堂。",
+    "reject": {
+     "A": "核心家庭通常指父母与未成年子女组成的小家庭。",
+     "C": "单亲只说明由一位父母抚养子女，不能说明多代同住。",
+     "D": "只有老人也不能构成多代同堂。"
+    }
+   },
+   {
+    "n": 7,
+    "stem": "In the USA, multigenerational home is regarded as a norm ________.",
+    "options": {
+     "A": "between 1950s and 1970s",
+     "B": "before World War II",
+     "C": "ever since 1950s",
+     "D": "until late 1970s"
+    },
+    "a": "B",
+    "quote": "High rates of multigenerational family living had been a norm until after World War II",
+    "why": "until after World War II 给出了习惯发生变化的时间。二战以前多代同居已是常态，战后核心家庭逐渐成为主流。",
+    "reject": {
+     "A": "五十至七十年代正是代际隔阂突出的时期。",
+     "C": "ever since 表示从五十年代一直持续，与转变方向相反。",
+     "D": "常态的转折在二战后，不能延至七十年代末。"
+    }
+   },
+   {
+    "n": 8,
+    "stem": "According to the writer, families are closer than before because ________.",
+    "options": {
+     "A": "interstate highways make going home easier",
+     "B": "relatives tend to live close by in the suburbs",
+     "C": "more people return home for holidays",
+     "D": "family members now live together"
+    },
+    "a": "D",
+    "quote": "An increasing number of extended families across the USA are under the same roof",
+    "why": "under the same roof 就是住在同一屋檐下。首段的 closer 强调家庭成员重新共同生活。",
+    "reject": {
+     "A": "州际公路在下一段解释战后核心家庭的兴起。",
+     "B": "郊区的发展不能推出亲属都住得近。",
+     "C": "感恩节是开头的场景，重点是持续同住。"
+    }
+   },
+   {
+    "n": 9,
+    "stem": "What do the underlined words “strike out on their own” in Paragraph 2 most probably mean?",
+    "options": {
+     "A": "Develop a new relationship with their employers.",
+     "B": "Get away from the culture of the kids.",
+     "C": "Start to live an independent life.",
+     "D": "Build their own houses"
+    },
+    "a": "C",
+    "quote": "There was a time in the 1970s when no one wanted to live together.",
+    "why": "把 youngsters 和前面的分居、离开孩子文化圈放在一起看，on their own 强调年轻人想离家独立生活。",
+    "reject": {
+     "A": "上下文没有涉及与雇主的关系。",
+     "B": "避开年轻人文化的是上一句的老人。",
+     "D": "独立生活不一定需要亲自建房。"
+    }
+   },
+   {
+    "n": 10,
+    "stem": "How does Patrick Beatty feel about living with his parents?",
+    "options": {
+     "A": "Excited",
+     "B": "Helpless",
+     "C": "Regretful",
+     "D": "Satisfied"
+    },
+    "a": "B",
+    "quote": "I feel part of the time like a burden",
+    "why": "他说自己像负担，又说若能自己决定就会另建家园。父母虽欢迎他，失业后的居住选择却有无奈之感。",
+    "reject": {
+     "A": "受欢迎并不能推出他兴奋。",
+     "C": "没有提到他为过去哪个具体决定后悔。",
+     "D": "“负担”以及想另建家园都不能说明他满意。"
+    }
+   }
+  ],
+  "topic": "美国的多代同堂家庭"
+ },
+ {
+  "id": "r3",
+  "title": "阅读理解",
+  "paragraphs": [
+   "Researchers at the University of Maryland's School of Nursing found that 55 percent of the 2,103 female nurses they surveyed were obese, citing job stress and the effect on sleep of long, irregular work hours as the cause.",
+   "The study, which measured obesity using estimates of body mass index, found that nursing schedules affected not only the health of the nurses but the quality of patient care.",
+   "“Health care professionals are often involved in proving advice or care to patients that relates to things that aren't totally under control in their own lives. It's not uniform for health care professionals to eat well or avoid tobacco,” said Dr. David Katz, the director of the Yale University Prevention Research Center.",
+   "Keith-Thomas Ayoob, associate professor at the Albert Einstein College of Medicine, said nurses are just as susceptible to health problems as the rest of society.",
+   "“Before we were health professionals, we were real people. Just because we became health professionals doesn't mean we stopped being members of regular society with all the problems that go along with it. It illustrates that knowledge alone isn't always enough to produce behavioral changes,” said Ayoob.",
+   "The same is true with smoking, Ayoob said.",
+   "“We all know smoking is bad. It doesn't matter if you're a doctor or a nurse or a plumber. You might assume that your interest in health would be higher if you were a health professional, but a lot of doctors and nurses smoke,” said Ayoob.",
+   "“Nurses need to understand the importance of taking care of themselves before patients or their families,’ Ayoob said.",
+   "To combat the high obesity rate among nurses, Kihye Han, the author of the study, proposed more education on good sleep habits, and better strategies for adapting work schedules. She also called for napping at work to relieve sleep deprivation, reduce fatigue and increase energy."
+  ],
+  "questions": [
+   {
+    "n": 11,
+    "stem": "One of the causes of the high obesity rate among nurses is ________.",
+    "options": {
+     "A": "heavy smoking",
+     "B": "nursing schedules",
+     "C": "less education",
+     "D": "unhealthy food"
+    },
+    "a": "B",
+    "quote": "citing job stress and the effect on sleep of long, irregular work hours as the cause",
+    "why": "cause 前列出压力和不规律长工时对睡眠的影响。nursing schedules 概括了工时和排班这个原因。",
+    "reject": {
+     "A": "吸烟用来说明有知识未必会行动。",
+     "C": "文中建议教育，但并未把受教育少列为调查所得原因。",
+     "D": "文中没有报告不健康食物是该调查找到的原因。"
+    }
+   },
+   {
+    "n": 12,
+    "stem": "By saying “It's not uniform for health care professionals to eat well or avoid tobacco”, Dr. David Katz wants to tell us ________.",
+    "options": {
+     "A": "health care professionals eat well",
+     "B": "doctors and nurses usually don't smoke",
+     "C": "health care professionals wear different uniforms",
+     "D": "doctors and nurses don't necessarily have healthy behaviors."
+    },
+    "a": "D",
+    "quote": "things that aren't totally under control in their own lives",
+    "why": "医护人员给病人建议时，自身也未必完全做到。not uniform 表示并非所有人都饮食健康、远离烟草。",
+    "reject": {
+     "A": "删掉了 not 带来的限制。",
+     "B": "文中后来明确提到很多医生和护士吸烟。",
+     "C": "uniform 在此表示“一致的”，无需解释成制服。"
+    }
+   },
+   {
+    "n": 13,
+    "stem": "The underlined words “susceptible to” in Paragraph 4 probably mean ________.",
+    "options": {
+     "A": "easily influenced by",
+     "B": "closely connected with",
+     "C": "highly sensitive to",
+     "D": "very doubtful about"
+    },
+    "a": "A",
+    "quote": "nurses are just as susceptible to health problems as the rest of society",
+    "why": "as ... as 把护士同社会其他成员相比较。健康问题也容易影响护士，在此 susceptible to 即容易受到影响。",
+    "reject": {
+     "B": "仅仅“相关”缺少容易受到不利影响之意。",
+     "C": "“敏感”容易理解成感知灵敏，不能准确说明患病的可能。",
+     "D": "怀疑某事与患病风险无关。"
+    }
+   },
+   {
+    "n": 14,
+    "stem": "It can be inferred from the passage that ________",
+    "options": {
+     "A": "nurses need more professional training",
+     "B": "nurses need some help to control weight",
+     "C": "doctors don't have obesity problems",
+     "D": "doctors often give useless advice"
+    },
+    "a": "B",
+    "quote": "To combat the high obesity rate among nurses, Kihye Han, the author of the study, proposed more education on good sleep habits",
+    "why": "专业知识本身不足以改变行为，研究者还建议睡眠教育和调整排班，由此可以推断护士控重需要相应支持。",
+    "reject": {
+     "A": "建议针对睡眠和工作安排，未指出护士缺少执业技能训练。",
+     "C": "文章只给出护士的数据，不能排除医生有肥胖问题。",
+     "D": "自己未必做到，并不表示给出的建议无用。"
+    }
+   },
+   {
+    "n": 15,
+    "stem": "What might be helpful to solve the problem of high obesity among nurses?",
+    "options": {
+     "A": "More sleep",
+     "B": "Tighter schedule",
+     "C": "Higher income",
+     "D": "More exercise"
+    },
+    "a": "A",
+    "quote": "She also called for napping at work to relieve sleep deprivation",
+    "why": "通过工作间隙小睡缓解睡眠不足，就是增加休息和睡眠，直接对应 A。",
+    "reject": {
+     "B": "更紧的排班会与缓解疲劳的建议相冲突。",
+     "C": "研究者没有把收入作为对策。",
+     "D": "运动虽常见，但此处作者提出的是睡眠和排班对策。"
+    }
+   }
+  ],
+  "topic": "护士的工作与健康"
+ },
+ {
+  "id": "r4",
+  "title": "阅读理解",
+  "paragraphs": [
+   "A new study shows an astonishing number of people are using their cellphones on the john. From web browsing and texting to conference calls and online shopping,it seems this technology-driven word leaves no time for bathroom breaks.",
+   "11 mark, an integrated marketing agency, surveyed 1,000 American mobile users in October. Seventy-five percent of them admitted they used their phones while on the toilet--leaving no mystery as to what happens behind closed stalls.",
+   "And this doesn't just account for the technology-addicted youth. Forty-seven percent of mobile users from the Silent Generation (born 1946 or before), 65 percent of Baby Boomers(1946-1964) and 80 percent of Gen X-ers(1965-1976) use their cell phones in the bathroom.",
+   "But as expected, Generation Y has the highest percentage of multitaskers,using their phones and the john at the same time.",
+   "Did the same percentage of Gen Y wash their hands afterward? Ninety-two percent of those surveyed reported they washed their hands after using the restroom (perhaps all those “You must wash your hands before returning to work” signs have started to pay off).",
+   "But unfortunately the same cannot be said for their mobile devices--only 14 percent wash their phones after using the bathroom. Maybe this calls for a new-age health initiative, requiring public restaurants to change their signs to “You must wash your hands---and your phone—before returning to work.”",
+   "And for many, toilet talking and texting was not a just one-time thing, used only in the most dire circumstances. Twenty-four percent of mobile users reported they actually don't go to the bathroom without their phones.",
+   "In a world where you can't even have a moment of solitude on the toilet, one is forced to wonder, isn't anything sacred anymore?"
+  ],
+  "questions": [
+   {
+    "n": 16,
+    "stem": "The passage is mainly about ____.",
+    "options": {
+     "A": "a survey on how people use their mobile phones",
+     "B": "the different ages and percentages of mobile users",
+     "C": "whether people wash their hands and phones after using the bathroom",
+     "D": "how technology-driven world influences bathroom breaks"
+    },
+    "a": "D",
+    "quote": "it seems this technology-driven word leaves no time for bathroom breaks",
+    "why": "首段提出连如厕时间都被手机占据，下文的调查、代际比较和洗手标语都围绕这种变化。D 同时保留了科技及如厕这两个范围。",
+    "reject": {
+     "A": "笼统说手机使用调查，漏掉文章反复限定的场所。",
+     "B": "年龄百分比只解释哪些人在使用。",
+     "C": "清洁手机是调查引出的一项细节。"
+    }
+   },
+   {
+    "n": 17,
+    "stem": "We can learn from the passage that what happens in the bathroom used to be regarded as ________",
+    "options": {
+     "A": "funny",
+     "B": "enjoyable",
+     "C": "ridiculous",
+     "D": "Mysterious"
+    },
+    "a": "D",
+    "quote": "leaving no mystery as to what happens behind closed stalls",
+    "why": "no mystery 说明如今调查揭开了隔间里的行为，反推它原本属于私人、旁人不了解的事情。",
+    "reject": {
+     "A": "原句没有评价这些行为好笑。",
+     "B": "没有说明人们过去觉得如厕愉快。",
+     "C": "调侃今天的现象，并非说过去的行为荒唐。"
+    }
+   },
+   {
+    "n": 18,
+    "stem": "It can be inferred from the passage that ________.",
+    "options": {
+     "A": "the older people are more addicted to technology",
+     "B": "the younger people are better multitaskers",
+     "C": "technology has the same influence on different people",
+     "D": "technology has a destructive power"
+    },
+    "a": "B",
+    "quote": "Generation Y has the highest percentage of multitaskers",
+    "why": "调查把同时上厕所和用手机的人称为 multitaskers，Y 世代比例最高。四项中 B 最接近，证据直接说明的是这种同时操作更常见。",
+    "reject": {
+     "A": "文中年长群体的使用比例较低。",
+     "C": "各代的比例有明显差别。",
+     "D": "这里调查的是使用习惯，未证明科技具有破坏力。"
+    }
+   },
+   {
+    "n": 19,
+    "stem": "The underlined words “pay off” in Paragraph 5 probably means ________.",
+    "options": {
+     "A": "deserve nothing",
+     "B": "cost much",
+     "C": "influence people",
+     "D": "go unnoticed"
+    },
+    "a": "C",
+    "quote": "Ninety-two percent of those surveyed reported they washed their hands after using the restroom",
+    "why": "作者由 92% 的洗手率想到提醒标语开始“奏效”，即标语对人的行为产生影响。",
+    "reject": {
+     "A": "奏效表示有作用，非毫无价值。",
+     "B": "这里没有讨论金钱成本。",
+     "D": "人们留意并响应提醒才可能出现效果。"
+    }
+   },
+   {
+    "n": 20,
+    "stem": "What is the tone of this passage?",
+    "options": {
+     "A": "ironic",
+     "B": "humorous",
+     "C": "optimistic",
+     "D": "Doubtful"
+    },
+    "a": "B",
+    "quote": "requiring public restaurants to change their signs to “You must wash your hands---and your phone—before returning to work.”",
+    "why": "作者把熟悉的“回去工作前请洗手”改成连手机也要洗，再用反问收尾。这样的夸张和改写使整体口吻轻松幽默。",
+    "reject": {
+     "A": "有轻微揶揄，但全文主要靠玩笑形成趣味。",
+     "C": "作者并未展望科技的美好前景。",
+     "D": "末句虽是疑问，作者并没有质疑调查结论。"
+    }
+   }
+  ],
+  "topic": "手机改变如厕习惯"
+ },
+ {
+  "id": "gap",
+  "title": "七选五",
+  "topic": "人口增长带来的挑战",
+  "paragraphs": [
+   "This year the world’s population ticked over to 7 billion. {{21}} They forecast dramatic changes unless significant steps are taken to control population growth. Here are some challenges a population of 7 billion must confront.",
+   "Water is probably going to be the first real threat that we bump into. Access to fresh water becomes incredibly difficult. We’re seeing the impacts of overuse of water resources and that sort of pressure mounts as the world population increases. {{22}} What we’re putting into the atmosphere is going to lead to changes that haven’t been seen in millions of years. As the whole world warms up, a lot of places become very unpleasant to live in. {{23}} We have to find less polluting sources of energy and be much more careful in the way that we make use of the remaining non-renewable fuels we’ve got. If we continue to tap the resources to meet the immediate economic demands, the supplies will run out in time. We still can’t imagine that one day we have to run the world from renewable energy resources.",
+   "{{24}} We’ve got some major health problems with the medical services to actually attack the diseases of old age. But the real problem is that the world population is growing fastest in the developing countries. How can we cope with a double of the population when they’re already dirt poor and only just getting enough to live on? {{25}} Is it all doom and gloom as the experts suggest, or do we have a brighter future?"
+  ],
+  "options": {
+   "A": "Challenges range from water shortages to rising sea levels.",
+   "B": "Experts have painted a depressing future for life on Earth.",
+   "C": "All countries in the world will face the challenge of population aging.",
+   "D": "Agriculture, a main consumer of water, may have to change its whole structure.",
+   "E": "If we hang on to them for a little bit, they’ll get more and more valuable in the future.",
+   "F": "The challenge of meeting the food needs of its ever-growing population is enormous.",
+   "G": "There will be much hotter temperatures, summer-time heat stress and rising sea levels."
+  },
+  "questions": [
+   {
+    "n": 21,
+    "a": "B",
+    "quote": "They forecast dramatic changes unless significant steps are taken to control population growth.",
+    "why": "紧接空后的 They 是谁？人口数字不能作“作出预测”的人。B 先引入 Experts，They 便有了指代对象。depressing future 又引出下文的各项挑战。",
+    "reject": {
+     "A": "A 把缺水、海平面上升并列成总清单，原文已经用 Here are some challenges 总领，随后按不同问题分别展开。",
+     "C": "C 说人口老龄化，第 24 空下一句用 diseases of old age 接续这个主题。",
+     "D": "D 专讲农业耗水，需要接在水资源过度使用之后，位于第 22 空。",
+     "E": "E 中 them 指尚可留待未来的资源，不能直接回指泛指的人口、疾病或气候。",
+     "F": "F 讨论怎样满足增加的粮食需求，第 25 空前正说贫穷人口已有糊口之忧。",
+     "G": "G 列举升温及海平面变化，紧接第 23 空前的 whole world warms up。"
+    }
+   },
+   {
+    "n": 22,
+    "a": "D",
+    "quote": "We’re seeing the impacts of overuse of water resources and that sort of pressure mounts as the world population increases.",
+    "why": "前面两次提到用水压力。D 把话题缩小到耗水大户农业，给出水资源短缺会迫使哪一行业改变的具体后果。后一句才转入大气和变暖。",
+    "reject": {
+     "A": "A 把缺水、海平面上升并列成总清单，原文已经用 Here are some challenges 总领，随后按不同问题分别展开。",
+     "B": "B 要先引出作预测的专家，紧跟代词 They 才能连成一组，这在第 21 空出现。",
+     "C": "C 说人口老龄化，第 24 空下一句用 diseases of old age 接续这个主题。",
+     "E": "E 中 them 指尚可留待未来的资源，不能直接回指泛指的人口、疾病或气候。",
+     "F": "F 讨论怎样满足增加的粮食需求，第 25 空前正说贫穷人口已有糊口之忧。",
+     "G": "G 列举升温及海平面变化，紧接第 23 空前的 whole world warms up。"
+    }
+   },
+   {
+    "n": 23,
+    "a": "G",
+    "quote": "As the whole world warms up, a lot of places become very unpleasant to live in.",
+    "why": "上句说全球升温会让许多地方不再宜居，空格要解释“不宜居”会怎样。更高的气温、夏季热应激和海平面上升都是例子，G 把这个判断落到了具体后果。",
+    "reject": {
+     "A": "A 把缺水、海平面上升并列成总清单，原文已经用 Here are some challenges 总领，随后按不同问题分别展开。",
+     "B": "B 要先引出作预测的专家，紧跟代词 They 才能连成一组，这在第 21 空出现。",
+     "C": "C 说人口老龄化，第 24 空下一句用 diseases of old age 接续这个主题。",
+     "D": "D 专讲农业耗水，需要接在水资源过度使用之后，位于第 22 空。",
+     "E": "E 中 them 指尚可留待未来的资源，不能直接回指泛指的人口、疾病或气候。",
+     "F": "F 讨论怎样满足增加的粮食需求，第 25 空前正说贫穷人口已有糊口之忧。"
+    }
+   },
+   {
+    "n": 24,
+    "a": "C",
+    "quote": "We’ve got some major health problems with the medical services to actually attack the diseases of old age.",
+    "why": "空在段首，下一句突出 diseases of old age。先说各国都要面对人口老龄化，再谈老年疾病给医疗服务带来的难题，由总到分就通了。",
+    "reject": {
+     "A": "A 把缺水、海平面上升并列成总清单，原文已经用 Here are some challenges 总领，随后按不同问题分别展开。",
+     "B": "B 要先引出作预测的专家，紧跟代词 They 才能连成一组，这在第 21 空出现。",
+     "D": "D 专讲农业耗水，需要接在水资源过度使用之后，位于第 22 空。",
+     "E": "E 中 them 指尚可留待未来的资源，不能直接回指泛指的人口、疾病或气候。",
+     "F": "F 讨论怎样满足增加的粮食需求，第 25 空前正说贫穷人口已有糊口之忧。",
+     "G": "G 列举升温及海平面变化，紧接第 23 空前的 whole world warms up。"
+    }
+   },
+   {
+    "n": 25,
+    "a": "F",
+    "quote": "How can we cope with a double of the population when they’re already dirt poor and only just getting enough to live on?",
+    "why": "先有“目前所获仅够维生”，再设问人口翻番怎么办。F 的 food needs 和 ever-growing population 分别呼应这两个条件，指出不断增长的粮食需求。",
+    "reject": {
+     "A": "A 把缺水、海平面上升并列成总清单，原文已经用 Here are some challenges 总领，随后按不同问题分别展开。",
+     "B": "B 要先引出作预测的专家，紧跟代词 They 才能连成一组，这在第 21 空出现。",
+     "C": "C 说人口老龄化，第 24 空下一句用 diseases of old age 接续这个主题。",
+     "D": "D 专讲农业耗水，需要接在水资源过度使用之后，位于第 22 空。",
+     "E": "E 中 them 指尚可留待未来的资源，不能直接回指泛指的人口、疾病或气候。",
+     "G": "G 列举升温及海平面变化，紧接第 23 空前的 whole world warms up。"
+    }
+   }
+  ]
+ },
+ {
+  "id": "bank",
+  "title": "选词填空",
+  "topic": "不同年龄的阅读偏好",
+  "paragraphs": [
+   "A good deal of fascinating research has been done about the reading patterns of young people, and it is surprising to discover at what an early age children start expressing preferences for particular kind of books. A recent report, which {{26}} in detail the reading habits of primary-school children, showed that even seven-year-old boys and girls have {{27}} views about what they want to read. Girls, in general, read more, and {{28}} more girls than boys preferred reading stories. Boys were showing a {{29}} for the more instant appeal of picture stories, or else books about their hobbies.",
+   "These tastes continue {{30}} until the children are teenagers. Apparently girls read more in general, but more fiction in particular. You could say that there are more {{31}} for girls to read fiction: magazines {{32}} the fiction habit in girls in their early teens, and by their late teens they have probably moved on to the adult women’s magazines. Teenage boys {{33}} to buy magazines about their hobbies: motorcycles, heavy transport and so on.",
+   "Adult reading tastes are also the {{34}} of research. Again the number of women who read for pleasure is {{35}} higher than the number of men. It seems that the majority of women still want love stories. There has also been some analysis of what men actually read. Apparently only 38 per cent of men read anything, but 50 per cent of what they read is fiction in the form of action-packed stories of space or gunmen."
+  ],
+  "options": {
+   "A": "cautiously",
+   "B": "examined",
+   "C": "discovered",
+   "D": "considerably",
+   "E": "unchanged",
+   "F": "far",
+   "G": "taste",
+   "H": "claim",
+   "I": "tend",
+   "J": "clear",
+   "K": "encourage",
+   "L": "circumstances",
+   "M": "subject",
+   "N": "opportunities",
+   "O": "equivalent"
+  },
+  "questions": [
+   {
+    "n": 26,
+    "a": "B",
+    "quote": "A recent report, which examined in detail the reading habits of primary-school children, showed that even seven-year-old boys and girls have clear views about what they want to read.",
+    "why": "主句是 A recent report showed that …。两逗号间的 which 指 report，在定语从句里作主语，空处应是带宾语 the reading habits 的过去式谓语。in detail 说的是调查的深入程度，examined 正是“研究、考察”。",
+    "reject": {
+     "C": "discovered 偏重发现某件以前未知的事，不能像 examined 一样自然地表达“详细考察阅读习惯”。"
+    }
+   },
+   {
+    "n": 27,
+    "a": "J",
+    "quote": "A recent report, which examined in detail the reading habits of primary-school children, showed that even seven-year-old boys and girls have clear views about what they want to read.",
+    "why": "that 从句的主语是 seven-year-old boys and girls，谓语 have，宾语是 views。空在名词前作定语，要形容词。连七岁儿童也清楚自己爱读什么，故用 clear 修饰 views。",
+    "reject": {
+     "O": "equivalent 需要有一个“与什么相当”的比较对象，此处谈的是偏好是否明确。"
+    }
+   },
+   {
+    "n": 28,
+    "a": "F",
+    "quote": "Girls, in general, read more, and far more girls than boys preferred reading stories.",
+    "why": "第二个分句的主语是 more girls than boys，谓语 preferred。空处修饰 more，表示两组人数差得多，far more girls 即“多得多的女生”。本组常见参考配法是第 28 题 far、第 35 题 considerably。",
+    "reject": {
+     "D": "considerably more 在英语中也成立。按本题词库分配，considerably 留给第 35 题的 higher，不宜把这里判成语法禁用。"
+    }
+   },
+   {
+    "n": 29,
+    "a": "G",
+    "quote": "Boys were showing a taste for the more instant appeal of picture stories, or else books about their hobbies.",
+    "why": "Boys 作主语，were showing 作谓语，a 后要用单数可数名词作宾语。picture stories 是男孩喜欢的一类读物，show a taste for 表示“对……显出喜爱”。",
+    "reject": {
+     "H": "a claim for 表示诉求或索赔，不能表达对读物的偏爱。"
+    }
+   },
+   {
+    "n": 30,
+    "a": "E",
+    "quote": "These tastes continue unchanged until the children are teenagers.",
+    "why": "These tastes 作主语，continue 表示某种状态持续。空处补出“这些偏好以什么状态持续”，用过去分词形容词 unchanged 作主语补语，意思是一直没有变化。",
+    "reject": {
+     "A": "cautiously 描述人行事谨慎，不能说明阅读偏好所保持的状态。"
+    }
+   },
+   {
+    "n": 31,
+    "a": "N",
+    "quote": "You could say that there are more opportunities for girls to read fiction: magazines encourage the fiction habit in girls in their early teens, and by their late teens they have probably moved on to the adult women’s magazines.",
+    "why": "there are 表示存在，后面的 more 后需要复数名词。再往后是 for girls to read fiction，正是“女孩读小说的机会”，选 opportunities。",
+    "reject": {
+     "L": "circumstances 指情形或环境，不能像 opportunities 一样自然地接 for sb. to do 表示做某事的机会。"
+    }
+   },
+   {
+    "n": 32,
+    "a": "K",
+    "quote": "You could say that there are more opportunities for girls to read fiction: magazines encourage the fiction habit in girls in their early teens, and by their late teens they have probably moved on to the adult women’s magazines.",
+    "why": "magazines 是复数主语，the fiction habit 是宾语，两者中间缺一般现在时的谓语。前句说女孩接触小说机会多，杂志会进一步培养这种习惯，故用 encourage。",
+    "reject": {
+     "H": "claim 表示声称或主张，杂志不能“声称这种阅读习惯”来解释习惯的养成。"
+    }
+   },
+   {
+    "n": 33,
+    "a": "I",
+    "quote": "Teenage boys tend to buy magazines about their hobbies: motorcycles, heavy transport and so on.",
+    "why": "Teenage boys 是主语，空后已有 to buy，所以要找能接不定式的谓语动词。作者在概括男孩通常的购买偏好，tend to buy 正是“倾向于购买”。",
+    "reject": {
+     "H": "claim to buy 会变成“声称自己购买”，上下文没有转述谁的说法。"
+    }
+   },
+   {
+    "n": 34,
+    "a": "M",
+    "quote": "Adult reading tastes are also the subject of research.",
+    "why": "Adult reading tastes 作主语，are 作系动词。the … of research 是表语，说明成人的阅读偏好同样是研究的对象，名词 subject 符合这一关系。",
+    "reject": {
+     "L": "circumstances of research 指研究所处的环境，成人的阅读偏好是被研究的内容。"
+    }
+   },
+   {
+    "n": 35,
+    "a": "D",
+    "quote": "Again the number of women who read for pleasure is considerably higher than the number of men.",
+    "why": "主语中心是 the number，谓语 is，表语 higher 已经表示比较。空处用程度副词修饰 higher，considerably higher 表示女性人数高出相当一截。",
+    "reject": {
+     "F": "far higher 也合语法，但按词库一次使用的参考搭配，far 已用于第 28 题。"
+    }
+   }
+  ]
+ },
+ {
+  "id": "cloze",
+  "title": "完形填空",
+  "topic": "餐厅噪声与被忽略的听力风险",
+  "paragraphs": [
+   "It’s lunch time at a popular restaurant in Hong Kong and the place is quite buzzing. The {{36}} from the 50 or more diners makes {{37}} hard to have a conversation. When customers are asked if they find it noisy, the most {{38}} response is “Sorry, what did you say?”",
+   "And it’s {{39}} wonder. Five minutes inside the restaurant is {{40}} eating in a factory and {{41}} dining at a live rock concert —a noise level that can cause permanent harm {{42}} less than ten minutes.",
+   "“OK, yes, it’s noisy,” says a waitress, who has to lean in close to hear us ask {{43}} she can work in this noisy place eight hours each day, “but I’m so {{44}} to it I don’t even notice it any more.”",
+   "From restaurants to public transport, shopping malls to schoolyards, we all live, work and play {{45}} by noise loud enough to cause hearing loss. {{46}} like the restaurant waitress, most of us are not {{47}} about the harm noise pollution is doing to us {{48}}. So to raise the {{49}} about just how loud it is out there, we {{50}} the noise level with a certified sound level meter in various public spaces. {{51}} we found was deafening. Everywhere the noise was well above what the World Health Organization considers the {{52}} limit of 70 decibels — and some places were loud enough to cause severe hearing and {{53}} health problems after just a few minutes. {{54}} the noise around you seems less bothersome, it’s {{55}} because you are slowly losing your hearing."
+  ],
+  "questions": [
+   {
+    "n": 36,
+    "options": {
+     "A": "speech",
+     "B": "scream",
+     "C": "noise",
+     "D": "talk"
+    },
+    "a": "C",
+    "why": "主干是 The … makes … hard，缺的是主语的中心名词。from the 50 or more diners 指五十多位食客共同产生的声音；后面又问 noisy，故选 noise，指妨碍交谈的嘈杂声。"
+   },
+   {
+    "n": 37,
+    "options": {
+     "A": "that",
+     "B": "it",
+     "C": "those",
+     "D": "them"
+    },
+    "a": "B",
+    "why": "主语是 The noise，谓语是 makes，hard 是宾语补足语。真正困难的事是 to have a conversation，这个长成分后移，先用形式宾语 it 占位。"
+   },
+   {
+    "n": 38,
+    "options": {
+     "A": "doubtful",
+     "B": "regular",
+     "C": "exceptional",
+     "D": "common"
+    },
+    "a": "D",
+    "why": "主句主语是 the most … response，谓语是 is。空格要用形容词与 most 组成最高级。顾客反复出现同一种反应「抱歉，你说什么？」，所以这是最常见的回答，选 common。"
+   },
+   {
+    "n": 39,
+    "options": {
+     "A": "no",
+     "B": "any",
+     "C": "a",
+     "D": "so"
+    },
+    "a": "A",
+    "why": "主干是 it’s … wonder，回指顾客听不清对话。下句拿工厂和摇滚现场作比较，说明有这样的反应完全可以理解。It’s no wonder 表示「难怪」。"
+   },
+   {
+    "n": 40,
+    "options": {
+     "A": "as",
+     "B": "like",
+     "C": "beyond",
+     "D": "between"
+    },
+    "a": "B",
+    "why": "主语是 Five minutes inside the restaurant，系动词是 is。后面用 eating in a factory 作比较的对象，意思是「仿佛在工厂吃饭」，介词 like 可直接接动名词。"
+   },
+   {
+    "n": 41,
+    "options": {
+     "A": "already",
+     "B": "always",
+     "C": "at once",
+     "D": "at times"
+    },
+    "a": "D",
+    "why": "与 eating 并列的另一项是 dining at a live rock concert，空处修饰 dining。噪声有时甚至堪比演唱会，at times 表示「有时」，与程度变化相合。"
+   },
+   {
+    "n": 42,
+    "options": {
+     "A": "on",
+     "B": "for",
+     "C": "in",
+     "D": "from"
+    },
+    "a": "C",
+    "why": "定语从句的主语 that 指 noise level，谓语是 can cause。less than ten minutes 说明在多短的时间之内就能造成损害，应用 in。for 强调持续多久。"
+   },
+   {
+    "n": 43,
+    "options": {
+     "A": "how",
+     "B": "that",
+     "C": "whether",
+     "D": "who"
+    },
+    "a": "A",
+    "why": "主句里 us 是 ask 的动作执行者，ask 后接疑问从句。服务员接着解释自己已经习惯，回答的是「你怎样每天在这里工作八小时」，所以用 how。"
+   },
+   {
+    "n": 44,
+    "options": {
+     "A": "related",
+     "B": "alert",
+     "C": "used",
+     "D": "prone"
+    },
+    "a": "C",
+    "why": "引语的主语是 I，系动词 am 后缺表语。后面的 I don’t even notice it 说明她已经习惯这种声音。be used to it 表示「习惯它」，to 在这里是介词。"
+   },
+   {
+    "n": 45,
+    "options": {
+     "A": "replaced",
+     "B": "reserved",
+     "C": "modified",
+     "D": "surrounded"
+    },
+    "a": "D",
+    "why": "主语 we 已有三个并列谓语 live、work、play，空处补充人们所处的状态。noise 是包围人的事物，人与 surround 为被动关系，用过去分词 surrounded 与 by 连用。"
+   },
+   {
+    "n": 46,
+    "options": {
+     "A": "Thus",
+     "B": "And",
+     "C": "But",
+     "D": "Otherwise"
+    },
+    "a": "C",
+    "why": "主句主语 most of us，下一空所在的谓语说明人们不太担心危害。前文刚说日常噪声足以损害听力，这里写人们却不在意，用 But 转折。"
+   },
+   {
+    "n": 47,
+    "options": {
+     "A": "prepared",
+     "B": "touched",
+     "C": "concerned",
+     "D": "obliged"
+    },
+    "a": "C",
+    "why": "主语 most of us，系动词 are 与否定词 not 后需要表语。人们像已经习惯噪声的服务员一样，对伤害缺少担忧，be concerned about 表示「担心、关注」。"
+   },
+   {
+    "n": 48,
+    "options": {
+     "A": "all",
+     "B": "altogether",
+     "C": "at least",
+     "D": "as well"
+    },
+    "a": "B",
+    "why": "主干是 most of us are not concerned，the harm 后的成分解释噪声造成的危害。此题常见参考解取 altogether，连同 not 表示「并不十分在意」。若把 all 紧接 us 理解为「我们所有人」，语法也通，重心会落在受影响的人群上。"
+   },
+   {
+    "n": 49,
+    "options": {
+     "A": "level",
+     "B": "suspicion",
+     "C": "point",
+     "D": "alarm"
+    },
+    "a": "D",
+    "why": "主句是 we … the noise level，开头 to raise … 交代测量的目的。研究者要提醒公众注意危险，固定说法 raise the alarm about … 是「就……发出警报」。"
+   },
+   {
+    "n": 50,
+    "options": {
+     "A": "obtain",
+     "B": "measure",
+     "C": "discover",
+     "D": "control"
+    },
+    "a": "B",
+    "why": "主语 we，宾语是 the noise level，空处缺谓语。with a certified sound level meter 指所用仪器，可以用它测量声级，故用 measure。"
+   },
+   {
+    "n": 51,
+    "options": {
+     "A": "Where",
+     "B": "When",
+     "C": "What",
+     "D": "Which"
+    },
+    "a": "C",
+    "why": "全句真正的谓语是 was，前面的 … we found 整体作主语。found 自己也缺宾语，What 可同时引导主语从句并充当 found 的宾语，意为「我们发现的情况」。"
+   },
+   {
+    "n": 52,
+    "options": {
+     "A": "expected",
+     "B": "safe",
+     "C": "required",
+     "D": "proper"
+    },
+    "a": "B",
+    "why": "主句 the noise was well above … 表示实测值远高于某条线。what 从句里 considers 后要说明那是怎样的 limit，70 分贝在文中被作为衡量风险的安全上限，用 safe。"
+   },
+   {
+    "n": 53,
+    "options": {
+     "A": "further",
+     "B": "little",
+     "C": "other",
+     "D": "another"
+    },
+    "a": "C",
+    "why": "主干是 some places were loud enough to cause …。宾语写的是听力方面以及其他健康问题，other 可直接修饰复数名词 problems，another 通常接单数。"
+   },
+   {
+    "n": 54,
+    "options": {
+     "A": "If",
+     "B": "Until",
+     "C": "Though",
+     "D": "Unless"
+    },
+    "a": "A",
+    "why": "后半句 it’s … because … 给出解释。前半句设定条件「如果你觉得周围的噪声没以前那么烦人」，需要引导条件从句的 If。"
+   },
+   {
+    "n": 55,
+    "options": {
+     "A": "hardly",
+     "B": "simply",
+     "C": "Carefully",
+     "D": "unconsciously"
+    },
+    "a": "B",
+    "why": "前句说噪声听起来不那么烦人，后半句 it’s … because … 点明缘由。simply 放在 because 前加强语气，即「这可能只是因为你的听力正在下降」。"
+   }
+  ]
+ },
+ {
+  "id": "short",
+  "title": "简答题",
+  "topic": "生活方式如何改变商业",
+  "paragraphs": [
+   "Lifestyle is the way a person lives; it includes work, leisure time, hobbies, other interests, and personal philosophy. One person’s lifestyle may be dominated by work with few social activities. Another’s may involve hobbies, recreational activities or personal philosophy.",
+   "There is little doubt that lifestyles are changing and that these changes will have an impact on the way business operates in the years ahead. Several cases are causing lifestyle changes in some developed countries.",
+   "First, there is more leisure time than ever before. The workweek is now less than forty hours, as compared with seventy hours a century ago. Some experts believe it will be twenty-five hours or less in a few decades. Several firms have adopted four-day workweeks with more hours per day. Others have cut down on the number of working hours each week. Reduced work schedules mean increased leisure time.",
+   "Second, families have fewer children than before—and young couples are postponing childbirth instead of having children early in the marriage. This trend has forced many businesses to modify their competitive — strategies. Gerber Products Company used to advertise “babies are our business — our only business”. Now Gerber products include infant and toddler clothing, stuffed animals and accessories such as bottles, baby powder and soon..",
+   "Third, people are better educated and more prosperous now than they were earlier. These advantages bring with them the freedom to question current lifestyles and examine new ones. Inquiries of this nature have sometimes led to personal lifestyle changes. Today’s youth, for example,are not only better educated but more independent and individualistic than past generations.",
+   "The business world is only beginning to realize how people’s lifestyles can influence their behavior as employees, consumers and members of society."
+  ],
+  "questions": [
+   {
+    "n": 56,
+    "stem": "How many hours did people work a century ago according to the passage?",
+    "answerText": "Seventy hours a week.",
+    "quote": "seventy hours a century ago",
+    "why": "题目问 a century ago，应从对比句中取过去的数据。forty 是现在的每周工时，twenty-five 是对未来的估计。"
+   },
+   {
+    "n": 57,
+    "stem": "Why have some businesses dealing with baby items changed their promotion strategies?",
+    "answerText": "Families have fewer children, and couples are postponing childbirth.",
+    "quote": "families have fewer children than before—and young couples are postponing childbirth",
+    "why": "问经营婴儿用品的商家为何调整策略。第二个原因同时说家庭子女减少、年轻夫妇推迟生育，两点合在一起才把市场变化说清。"
+   },
+   {
+    "n": 58,
+    "stem": "Why are the people in some developed countries more critical about their lifestyles?",
+    "answerText": "They are better educated and more prosperous.",
+    "quote": "people are better educated and more prosperous now",
+    "why": "These advantages 指前一句的两项优势。教育水平和富裕程度提高，使人们有余地审视自己的生活方式。"
+   },
+   {
+    "n": 59,
+    "stem": "What does the writer say about today’s young people?",
+    "answerText": "They are better educated, more independent and more individualistic.",
+    "quote": "not only better educated but more independent and individualistic",
+    "why": "从 not only 和 but more 两侧提取三项特点。题目问年轻人本身，答案主语可直接写 They。"
+   },
+   {
+    "n": 60,
+    "stem": "Why is it important for the business world to realize the changes in people’s lifestyles?",
+    "answerText": "Lifestyles influence their behavior as employees, consumers and society members.",
+    "quote": "influence their behavior as employees, consumers and members of society",
+    "why": "最后一段说明生活方式会影响人在三种社会身份中的行为。这正是商界需要关注这些变化的原因。"
+   }
+  ],
+  "directions": "每题用不超过 10 个英语单词回答问题或补全句子。"
+ },
+ {
+  "id": "c2e",
+  "title": "汉译英",
+  "topic": "时态、从句与固定表达",
+  "paragraphs": [],
+  "questions": [
+   {
+    "n": 61,
+    "stem": "While people may refer to the Internet for up-to-the-minute news, ________________（网络完全替代报纸是不可能的）.",
+    "answerText": "While people may refer to the Internet for up-to-the-minute news, it is impossible for the Internet to replace newspapers completely.",
+    "fill": "it is impossible for the Internet to replace newspapers completely",
+    "why": "While 已引出让步从句，逗号后要补完整主句。用 it 占主语位置，把真正要评价的动作 to replace newspapers 放在形容词后。",
+    "mapping": [
+     [
+      "是不可能的",
+      "it is impossible",
+      "形式主语加形容词"
+     ],
+     [
+      "网络",
+      "for the Internet",
+      "下文动作的逻辑主语"
+     ],
+     [
+      "完全替代报纸",
+      "to replace newspapers completely",
+      "不定式说明哪件事不可能"
+     ]
+    ]
+   },
+   {
+    "n": 62,
+    "stem": "________________（过去认为不可能的事）has now become a reality.",
+    "answerText": "What was once thought impossible has now become a reality.",
+    "fill": "What was once thought impossible",
+    "why": "空后已有 has become，缺的整个成分是主语。What 同时表示“……的事”并在从句中作主语。过去的看法用 was thought，与现在的 has become 形成对照。",
+    "mapping": [
+     [
+      "……的事",
+      "What",
+      "引导主语从句"
+     ],
+     [
+      "过去认为",
+      "was once thought",
+      "过去时被动，事情是被人认为的"
+     ],
+     [
+      "不可能",
+      "impossible",
+      "说明当时对该事的判断"
+     ]
+    ]
+   },
+   {
+    "n": 63,
+    "stem": "The teacher asked a difficult question, but finally Ted ________________（想出了一个好的答案）.",
+    "answerText": "The teacher asked a difficult question, but finally Ted came up with a good answer.",
+    "fill": "came up with a good answer",
+    "why": "but 后已有主语 Ted，补谓语和宾语。前半句 asked 确定过去时，把 come up with 的 come 变为 came。",
+    "mapping": [
+     [
+      "想出",
+      "came up with",
+      "过去时谓语，with 不省略"
+     ],
+     [
+      "一个好的答案",
+      "a good answer",
+      "介词 with 的宾语"
+     ]
+    ]
+   },
+   {
+    "n": 64,
+    "stem": "I can’t afford to rent a house like that, ________________（更不用说买了）.",
+    "answerText": "I can’t afford to rent a house like that, let alone buy one.",
+    "fill": "let alone buy one",
+    "why": "前文说租都负担不起，后文进一步说买更困难。let alone 后用 buy 与 rent 的动作对应，one 指代同类的一所房子。",
+    "mapping": [
+     [
+      "更不用说",
+      "let alone",
+      "递进到更难做到的事"
+     ],
+     [
+      "买一所这样的房子",
+      "buy one",
+      "one 指代前面的 a house like that"
+     ]
+    ]
+   },
+   {
+    "n": 65,
+    "stem": "Hurry up, or ________________（我们到那儿时票都卖完了）.",
+    "answerText": "Hurry up, or the tickets will have sold out by the time we get there.",
+    "fill": "the tickets will have sold out by the time we get there",
+    "why": "or 后要有完整分句。先找终点“我们到那儿时”，用 by the time we get there，再用将来完成时表示在该时点前票就卖完了。",
+    "mapping": [
+     [
+      "票都卖完了",
+      "the tickets will have sold out",
+      "sell out 可用票作主语"
+     ],
+     [
+      "我们到那儿时",
+      "by the time we get there",
+      "时间从句用一般现在时表将来"
+     ]
+    ]
+   }
+  ],
+  "directions": "把括号内的中文译成英语，补全句子。"
+ },
+ {
+  "id": "e2c",
+  "title": "英译汉",
+  "topic": "人与动物的日常接触",
+  "paragraphs": [
+   "Have you ever been bitten? Of course you have. You are surrounded by creatures that might, or do, bite. Even as you rest your head on your pillow, bedbugs are probably nibbling away at you. They live happily inside most pillows.",
+   "Take a walk outside and you are a target for “man’s best friend.” 66) Hundreds of dog-bile victims visit US emergency rooms daily. Many bites are terrible. A vicious attack on a young woman in France led to the first face transplant. 67) To avoid the dogs in your neighborhood, you might want to hike into the desert or the woods. There, you run the risk of bites from rattlesnakes, scorpions, and blood-sucking ticks. Not to mention bears, wolves, and mountain lions. Even as they are becoming a threatened species, mountain lions are a growing threat in southern California as man continues to reduce their hunting areas by building housing tract after housing tract.",
+   "68) Speaking of housing, watch where you go in your house or garage. Shy but deadly, the black widow spider and the brown recluse spider make themselves comfortable in quiet areas of your closets or garage. One bite from either of them can make you very sick: occasionally, people die from such bites.",
+   "69) Unfortunately, many people fear all spiders, not just the few dangerous ones. They squash them or run from them at first sight, not realizing that most spiders are actually beneficial to man.",
+   "If you’re concerned about bites, don’t forget about rabid animal bites. Any warm-blooded animal can get infected with rabies. Although humans in the US rarely get attacked by rabid animals, the disease is painful and dangerous.",
+   "70) You will most likely die if you are not treated properly within 48 hours of being bitten."
+  ],
+  "questions": [
+   {
+    "n": 66,
+    "stem": "Hundreds of dog-bile victims visit US emergency rooms daily.",
+    "answerText": "在美国，每天有数百名被狗咬伤的人去看急诊。",
+    "why": "主语是 Hundreds of … victims，visit 是谓语。把频率 daily 提到中文句首。汇编中的 dog-bile 与上下文 many bites 及所附译文相照，应按 dog-bite（狗咬伤）理解。",
+    "mapping": [
+     [
+      "Hundreds of dog-bile victims",
+      "数百名被狗咬伤的人",
+      "数量和受伤者组成主语"
+     ],
+     [
+      "visit US emergency rooms",
+      "在美国去看急诊",
+      "看病语境下 visit 指就诊"
+     ],
+     [
+      "daily",
+      "每天",
+      "频率状语"
+     ]
+    ],
+    "sourceTranslation": "在美国，每天都有许多被恶狗咬伤的人去看急诊。"
+   },
+   {
+    "n": 67,
+    "stem": "To avoid the dogs in your neighborhood, you might want to hike into the desert or the woods.",
+    "answerText": "为了避开社区里的狗，你或许会想到沙漠或树林里徒步。",
+    "why": "前面的 To avoid 表示这样做的目的。主句用 might want to，语气是推测对方的想法。into 表示走进这两种地方。",
+    "mapping": [
+     [
+      "To avoid the dogs in your neighborhood",
+      "为了避开社区里的狗",
+      "目的状语前置"
+     ],
+     [
+      "you might want to hike",
+      "你或许会想去徒步",
+      "保留可能的语气"
+     ],
+     [
+      "into the desert or the woods",
+      "到沙漠或树林里",
+      "两个并列去处"
+     ]
+    ],
+    "sourceTranslation": "除非躲得远远的，躲到荒漠或森林里去，否则就有可能成为社区的恶狗的攻击目标。"
+   },
+   {
+    "n": 68,
+    "stem": "Speaking of housing, watch where you go in your house or garage.",
+    "answerText": "说到住处，在家里或车库里走动时，也要留意自己走到哪里。",
+    "why": "Speaking of 用来转换话题，可先译“说到……”。主句是省略 you 的祈使句，where 从句说明需要留意的内容。",
+    "mapping": [
+     [
+      "Speaking of housing",
+      "说到住处",
+      "话题转换"
+     ],
+     [
+      "watch where you go",
+      "留意自己走到哪里",
+      "祈使句中 where 从句作宾语"
+     ],
+     [
+      "in your house or garage",
+      "在家里或车库里",
+      "地点状语"
+     ]
+    ],
+    "sourceTranslation": "再来说说室内的情况。无论你在家里还是车库里走动，都得留意可能的危险。"
+   },
+   {
+    "n": 69,
+    "stem": "Unfortunately, many people fear all spiders, not just the few dangerous ones.",
+    "answerText": "遗憾的是，许多人害怕所有蜘蛛，而不只害怕少数几种危险的蜘蛛。",
+    "why": "用“遗憾的是”表达句首评注，再译主谓宾。ones 指前文 spiders，few 表示数量少。",
+    "mapping": [
+     [
+      "Unfortunately",
+      "遗憾的是",
+      "对全句的评注"
+     ],
+     [
+      "many people fear all spiders",
+      "许多人害怕所有蜘蛛",
+      "主句主谓宾"
+     ],
+     [
+      "not just the few dangerous ones",
+      "而不只是少数几种危险的蜘蛛",
+      "补充说明范围"
+     ]
+    ],
+    "sourceTranslation": "悲哀的是，许多人惧怕所有的蜘蛛，而不仅仅局限于有威胁的那几种。"
+   },
+   {
+    "n": 70,
+    "stem": "You will most likely die if you are not treated properly within 48 hours of being bitten.",
+    "answerText": "如果被咬后四十八小时内没得到适当治疗，你很可能会丧命。",
+    "why": "先译 if 引出的条件，再译后果。within 的起算点是 being bitten，most likely 说明可能性很高。",
+    "mapping": [
+     [
+      "if you are not treated properly",
+      "如果没得到适当治疗",
+      "被动转为中文“得到治疗”"
+     ],
+     [
+      "within 48 hours of being bitten",
+      "被咬后四十八小时内",
+      "交代时限"
+     ],
+     [
+      "You will most likely die",
+      "你很可能会丧命",
+      "主句表示后果"
+     ]
+    ],
+    "sourceTranslation": "万一被动物咬伤，得在 48 小时内及时得到治疗，否则很有可能会因此丧命。"
+   }
+  ],
+  "directions": "结合文章上下文，将第 66—70 题对应的英文译成中文。"
+ },
+ {
+  "id": "writing",
+  "title": "写作",
+  "topic": "传统学校还是网络学校",
+  "essayTitle": "Traditional Schools or Online Schools",
+  "prompt": [
+   "Directions: For this part, you are allowed 30 minutes to write a composition on the topic Traditional Schools or Online Schools. You should write about 120 words following the Chinese outline given below.",
+   "（1）有人喜欢传统学校……",
+   "（2）有人喜欢网络学校……",
+   "（3）我的选择及理由"
+  ],
+  "plan": [
+   {
+    "title": "看清三个任务",
+    "body": "第一段分别把两种学校写出一个具体好处。最后一条提纲要求作出选择，所以还要说明哪一点对自己最重要。"
+   },
+   {
+    "title": "用一节课作为例子",
+    "body": "从学英语时读错单词写起，依次写老师怎样发现问题、同桌怎样帮忙练习。一个课堂场景就能支撑选择传统学校的理由。"
+   },
+   {
+    "title": "给结尾留一句比较",
+    "body": "可以承认自己也喜欢线上复习，再交代为什么仍选择实体课堂。这样结尾能照应题目中的 or。"
+   }
+  ],
+  "model": [
+   [
+    {
+     "en": "Some students prefer traditional schools because they can ask a teacher a question the moment they get stuck.",
+     "zh": "有些学生喜欢传统学校，因为一遇到难题，他们就能当面问老师。",
+     "analysis": "Some students 是主语，prefer 是谓语，traditional schools 是宾语。because 引出理由，其中 the moment 引出时间，意思是“一……就……”。"
+    },
+    {
+     "en": "Others would rather study online, where they can pause a difficult lesson and watch it again after work.",
+     "zh": "另一些人更愿意上网学习。他们可以把难懂的课程暂停，下班后再看一遍。",
+     "analysis": "Others 指另一些学生。would rather 后接动词原形 study。where 引出线上学习环境中的细节，pause 和 watch 共用 can。"
+    }
+   ],
+   [
+    {
+     "en": "Given the choice, I would attend a traditional school.",
+     "zh": "如果可以选择，我会去传统学校。",
+     "analysis": "主干是 I would attend a traditional school。句首 Given the choice 压缩了“如果能让我选择”这个条件。"
+    },
+    {
+     "en": "In my English class last week, I kept pronouncing the same word incorrectly without realizing it.",
+     "zh": "上周英语课上，我一直读错同一个词，自己却没有察觉。",
+     "analysis": "I kept pronouncing 是主干的开头。keep doing 表示反复做，without 后用 realizing，it 指前面说的发音错误。"
+    },
+    {
+     "en": "My teacher heard me, showed me where to place my tongue, and gave me time to try again.",
+     "zh": "老师听到了我的读音，告诉我舌头该放在哪里，还给我时间再试一次。",
+     "analysis": "My teacher 同时发出 heard、showed、gave 三个动作。where to place my tongue 作 showed 的内容，to try again 修饰 time。"
+    },
+    {
+     "en": "A classmate then practiced the word with me on our way to lunch.",
+     "zh": "后来去吃午饭的路上，一位同学又陪我练了这个词。",
+     "analysis": "A classmate 是主语，practiced 是谓语。with me 说明和谁一起练，on our way to lunch 交代场景。"
+    }
+   ],
+   [
+    {
+     "en": "I enjoy the freedom of online lessons, especially when I review for exams.",
+     "zh": "我喜欢网课带来的自由，尤其是备考复习时。",
+     "analysis": "I enjoy the freedom 是主干，of online lessons 限定 freedom。when 从句说明这种自由在哪个时候尤其有用。"
+    },
+    {
+     "en": "For my daily learning, however, a room full of people who notice when I need help suits me better.",
+     "zh": "不过，就平时的学习而言，一间教室里有人能留意到我何时需要帮助，这样的环境更适合我。",
+     "analysis": "主句是 a room suits me better。full of people 修饰 room，who 修饰 people，when I need help 是 notice 的宾语从句。"
+    }
+   ]
+  ]
+ }
+]

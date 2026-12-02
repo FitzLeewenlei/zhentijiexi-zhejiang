@@ -1,0 +1,1231 @@
+[
+ {
+  "id": "r1",
+  "title": "阅读理解",
+  "paragraphs": [
+   "A Chinese company called DeepSeek has surprised many experts by releasing its own artificial intelligence (AI) software. AI is a computer system that can learn from experience and do things that usually take human intelligence.",
+   "DeepSeek uses generative AI, which is a type of software that can generate content such as text and images based on the prompt a person types in. For example, you could ask the software to write a shopping list, create computer code, make up a story, or you could use it to have a chat. Other popular generative AI tools, most of which were created in the US, include Open AI's Chat GPT and Google's Gemini.",
+   "The company behind DeepSeek's new app is based in China. It has fewer than 200 people working for it. DeepSeek said it cost £ 4. 8 million to develop its software. This isn't much compared with the £ 80 million that the boss of Open AI said it cost to develop its latest ChatGPT model. Within a few days of the release of DeepSeek's new software, it became the most downloaded free app in the US. It quickly shot to number one on Apple's App Store chart.",
+   "The low cost of developing DeepSeek has made people ask whether US-based technology companies really need to spend so much on their AI software. What's more, DeepSeek is open source, which means that anyone can access the computer code that was used to make it. Especially say DeepSeek's success could mean the US might no longer be the global leader in AI It might mean that other companies will try to make their own cheap AI technology.",
+   "AI expert Ghiuseppe Sette told CBS News that DeepSeek has taken technology companies“Storm”. He said, \"This shows that with AI, the surprises will keep on coming in the next few years,\""
+  ],
+  "questions": [
+   {
+    "n": 1,
+    "stem": "Generative AI is ________.",
+    "options": {
+     "A": "apiece of text",
+     "B": "a shopping list",
+     "C": "a type of software",
+     "D": "a sort of computer code"
+    },
+    "a": "C",
+    "quote": "DeepSeek uses generative AI, which is a type of software that can generate content such as text and images based on the prompt a person types in.",
+    "why": "which 后直接给出定义，生成式 AI 是能依据提示生成内容的一类软件。",
+    "reject": {
+     "A": "文本是产物。",
+     "B": "购物清单是使用示例。",
+     "D": "代码是它能生成的内容之一。"
+    }
+   },
+   {
+    "n": 2,
+    "stem": "How much did it cost Open AI to develop its latest Chat GPT model?",
+    "options": {
+     "A": "£1 million.",
+     "B": "£ 80 million.",
+     "C": "£ 4.8 million.",
+     "D": "£ 200 million."
+    },
+    "a": "B",
+    "quote": "This isn't much compared with the £ 80 million that the boss of Open AI said it cost to develop its latest ChatGPT model.",
+    "why": "题目指 Open AI 的最新模型，应找与 DeepSeek 对比的第二笔金额，即八千万英镑。",
+    "reject": {
+     "A": "原文没有一百万这一数字。",
+     "C": "四百八十万是 DeepSeek 的开发费用。",
+     "D": "不到二百指开发团队人数。"
+    }
+   },
+   {
+    "n": 3,
+    "stem": "What might be implied in the experts' words in Para. 4?",
+    "options": {
+     "A": "China might lead the world in AI in the future.",
+     "B": "Other companies might use DeepSeek's software.",
+     "C": "US might be the global leader in AI in the future.",
+     "D": "More expensive AI technology might be developed."
+    },
+    "a": "A",
+    "quote": "Especially say DeepSeek's success could mean the US might no longer be the global leader in AI It might mean that other companies will try to make their own cheap AI technology.",
+    "why": "专家推测美国可能失去领先地位。联系中国公司的这次突破，四项中 A 对应这种格局变化，might 保留了推测语气。",
+    "reject": {
+     "B": "其他企业可能开发自己的技术，并未说明采用 DeepSeek 的软件。",
+     "C": "原文谈的是美国可能失去领先地位。",
+     "D": "预测方向是低成本。"
+    }
+   },
+   {
+    "n": 4,
+    "stem": "Which of the following is NOT a type of software in the passage?",
+    "options": {
+     "A": "Gemini.",
+     "B": "ChatGPT.",
+     "C": "DeepSeek.",
+     "D": "CBS News."
+    },
+    "a": "D",
+    "quote": "Other popular generative AI tools, most of which were created in the US, include Open AI's Chat GPT and Google's Gemini. AI expert Ghiuseppe Sette told CBS News that DeepSeek has taken technology companies“Storm”.",
+    "why": "CBS News 出现在专家接受采访的语境中，是媒体。",
+    "reject": {
+     "A": "Gemini 是生成式工具。",
+     "B": "ChatGPT 也是文中列举的工具。",
+     "C": "DeepSeek 是全文报道的软件。"
+    }
+   },
+   {
+    "n": 5,
+    "stem": "Which of the following might be the best title for the passage?",
+    "options": {
+     "A": "Low Cost of Developing AI Apps.",
+     "B": "Surprise Caused by DeepSeek Launch.",
+     "C": "Development of DeepSeek's New Software.",
+     "D": "AI Tools' Ability to Learn from Experience."
+    },
+    "a": "B",
+    "quote": "A Chinese company called DeepSeek has surprised many experts by releasing its own artificial intelligence (AI) software. The low cost of developing DeepSeek has made people ask whether US-based technology companies really need to spend so much on their AI software.",
+    "why": "首句点出发布引发惊讶，后文从成本、下载量和业界反应展开，所以 B 覆盖全文。",
+    "reject": {
+     "A": "成本只是原因之一。",
+     "C": "文章没有讲开发过程。",
+     "D": "从经验中学习是对 AI 的背景介绍。"
+    }
+   }
+  ],
+  "topic": "DeepSeek 引发的关注"
+ },
+ {
+  "id": "r2",
+  "title": "阅读理解",
+  "paragraphs": [
+   "Rail travel can be troublesome, but for one seven-year-old boy it was actually delay-free as he visited every city in England by train in 2024.",
+   "Austin from Felixstowe, Suffolk, visited all 55 cities with his father, Ashley. The pair began with a visit to Brighton in January and completed their list with a trip to Ely on December 22. They travelled north to Carlisle and west to Truro. York was a particular favorite.",
+   "\"For me, it's the time with Austin,\" Ashley told BBC Radio Suffolk. “I spent a bit of time with my dad on the trains when I was younger, so it brings back memories for me. ” Ashley, who will soon take up a new job on the railway, said his son had loved trains since he was two. The family had taken so many day trips that Ashley realized they must have visited 25 English cities in 2023.",
+   "When he told his son this, Austin asked: \"Well, how many are there?\" Ashley looked it up and told him there were 55. Auatin said:“Well, we should visit them all.”So he agreed and did some planning. He thought this might be possible and then they got started.",
+   "During their journey, the pair were able to visit train stations and try train driver simulations. The challenge also introduction them to other father-and-son railway fans whom they plan meet again. \"We’ve made friends along the way,\" Ashley said,“It’s given us an excuse to meet up with family and it’s great to see Austin’s confidence grow.”",
+   "Over the years, the pair faced delays from weather and strikes, with Ashley sometimes wondering if the challenge was possible.We were so lucky that we were only significantly late on one train.”"
+  ],
+  "questions": [
+   {
+    "n": 6,
+    "stem": "What does the underlined word \"delay-free\" in Pars. I probably mean?",
+    "options": {
+     "A": "Safe.",
+     "B": "Boring.",
+     "C": "Painful.",
+     "D": "Pleasant."
+    },
+    "a": "D",
+    "quote": "Rail travel can be troublesome, but for one seven-year-old boy it was actually delay-free as he visited every city in England by train in 2024. We were so lucky that we were only significantly late on one train.”",
+    "why": "delay-free 字面是“没有延误的”。四项都不是严格同义词，按 but 与 troublesome 的对照，D 所说的愉快、顺利最接近这趟旅行的体验。",
+    "reject": {
+     "A": "文中没有拿安全和延误作对比。",
+     "B": "boring 不能体现转折后的积极体验。",
+     "C": "painful 与前面的麻烦同向。"
+    }
+   },
+   {
+    "n": 7,
+    "stem": "Which city was Austin's favorite during his train travel?",
+    "options": {
+     "A": "York.",
+     "B": "Truro.",
+     "C": "Carlisle.",
+     "D": "Brighton."
+    },
+    "a": "A",
+    "quote": "York was a particular favorite.",
+    "why": "a particular favorite 紧跟 York，点明特别喜爱的城市。",
+    "reject": {
+     "B": "Truro 说明向西的路线。",
+     "C": "Carlisle 说明向北的路线。",
+     "D": "Brighton 是第一站。"
+    }
+   },
+   {
+    "n": 8,
+    "stem": "What can we learn from Para. 3?",
+    "options": {
+     "A": "Austin fell in love with trains at the age of two.",
+     "B": "Ashley had been working in the railway station.",
+     "C": "Ashley visited 25 English cities in his childhood.",
+     "D": "Austin had most of the rail travel with his friends."
+    },
+    "a": "A",
+    "quote": "” Ashley, who will soon take up a new job on the railway, said his son had loved trains since he was two.",
+    "why": "had loved trains since he was two 表示他对火车的喜爱从两岁延续至今。",
+    "reject": {
+     "B": "父亲是即将就职。",
+     "C": "25 座城市指他们在 2023 年的行程。",
+     "D": "同行者是父亲。"
+    }
+   },
+   {
+    "n": 9,
+    "stem": "What was one of the benefits Austin got from the train travel?",
+    "options": {
+     "A": "He could plan a new trip.",
+     "B": "He could drive a train well.",
+     "C": "He gained more confidence.",
+     "D": "He got an excuse to meet his fans."
+    },
+    "a": "C",
+    "quote": "\"We’ve made friends along the way,\" Ashley said,“It’s given us an excuse to meet up with family and it’s great to see Austin’s confidence grow.”",
+    "why": "父亲用 see Austin’s confidence grow 描述旅行带来的变化，正对应 gained more confidence。",
+    "reject": {
+     "A": "计划旅行并未列为孩子得到的益处。",
+     "B": "模拟驾驶不等于会开真火车。",
+     "D": "原文说借机会与家人相聚。"
+    }
+   },
+   {
+    "n": 10,
+    "stem": "Which of the following is NOT true about Ashley and Austin?",
+    "options": {
+     "A": "They visited train stations.",
+     "B": "They were affected by strikes.",
+     "C": "They had many serious delays.",
+     "D": "They tried train driver simulations."
+    },
+    "a": "C",
+    "quote": "Over the years, the pair faced delays from weather and strikes, with Ashley sometimes wondering if the challenge was possible. We were so lucky that we were only significantly late on one train.”",
+    "why": "题干问不符合的一项。only significantly late on one train 明说严重晚点只有一次，与 many 冲突。",
+    "reject": {
+     "A": "参观车站在旅程记录里。",
+     "B": "strikes 确实影响行程。",
+     "D": "他们确实体验过模拟驾驶。"
+    }
+   }
+  ],
+  "topic": "父子的英格兰铁路之旅"
+ },
+ {
+  "id": "r3",
+  "title": "阅读理解",
+  "paragraphs": [
+   "When Stella Davidsen Olsen was 12 years old, her father gave her and her twin sister a choice.",
+   "Her family owned sled dogs, which can be expensive and a lot of work. Her father asked the girls whether they'd like to take care of the dogs. She and her sister immediately jumped into action, hunting and fishing to feed the dogs, and working to train them to pull sleds across Greenland's snow and ice. Now, 14 years later, she's raising sled dogs of her own. Her dogs are like family.",
+   "For generations, people in Greenland have relied on sled dogs for transportation and hunting. It's a proud tradition. Today, dogsled rides are a popular activity for tourists who travel to the island. But it's also a part of Greenland's unique culture that is under threat. The number of sled dogs has been cut in half over the last 20 years ----from 25,000 to 13,000, according to researchers at the University of Greenland. One of the reasons is that the traditional fishing and hunting culture is changing.Sled dogs are not as common in small settlements, and people are using other types of transportation.",
+   "Those who have long relied on dog-sledding also have to adapt to a warming climate.“This means that sea ice is not as common and as widespread as it was earlier on. And so,in that sleds dogs on the ice is limited,”a professor at the University of Greenland said.“And so, in that way, the sled dog population is declining because of the warming of the Aretic. *This means mushers like Olsen have to adapt in order to keep this tradition alive. She’s considering buying a sled with wheels to train her dogs,to account for the fact that there is less snow lately."
+  ],
+  "questions": [
+   {
+    "n": 11,
+    "stem": "Olsen's father asked his daughters whether they would like to ________.",
+    "options": {
+     "A": "feed the whole family",
+     "B": "ski across snow and ice",
+     "C": "look after their sled dogs",
+     "D": "raise dogs for Greenland"
+    },
+    "a": "C",
+    "quote": "Her father asked the girls whether they'd like to take care of the dogs. She and her sister immediately jumped into action, hunting and fishing to feed the dogs, and working to train them to pull sleds across Greenland's snow and ice.",
+    "why": "父亲让她们选择是否照顾家里的狗，take care of 与 look after 同义。",
+    "reject": {
+     "A": "她们捕猎是为狗找食物。",
+     "B": "拉雪橇过冰雪是狗的训练。",
+     "D": "题干说家庭的狗，范围并非整个格陵兰。"
+    }
+   },
+   {
+    "n": 12,
+    "stem": "It's a proud tradition for people in Greenland to use sled dogs for. ________.",
+    "options": {
+     "A": "entertaining tourists",
+     "B": "taking care of people",
+     "C": "training other animals",
+     "D": "hunting and transportation"
+    },
+    "a": "D",
+    "quote": "For generations, people in Greenland have relied on sled dogs for transportation and hunting. It's a proud tradition.",
+    "why": "for transportation and hunting 点出世代用途，下一句直接称其为引以为豪的传统。",
+    "reject": {
+     "A": "旅游是当今新增的用途。",
+     "B": "照顾人不是原文所列用途。",
+     "C": "文中是人训练狗。"
+    }
+   },
+   {
+    "n": 13,
+    "stem": "Why has the number of sled dogs been cut in half over the last 20 years?",
+    "options": {
+     "A": "Because it is too expensive to own sled dogs.",
+     "B": "Because the settlements have become smaller.",
+     "C": "Because training sled dogs involves a lot of work.",
+     "D": "Because the traditional fishing and hunting culture is changing."
+    },
+    "a": "D",
+    "quote": "The number of sled dogs has been cut in half over the last 20 years ----from 25,000 to 13,000, according to researchers at the University of Greenland. One of the reasons is that the traditional fishing and hunting culture is changing.",
+    "why": "数字之后用 One of the reasons 明说传统渔猎文化在变化，这正是问到的原因。",
+    "reject": {
+     "A": "养狗花钱在开头提及，未在这里解释数量变化。",
+     "B": "文中说小型定居点里狗变少，而非定居点变小。",
+     "C": "训练费力属于个人经历。"
+    }
+   },
+   {
+    "n": 14,
+    "stem": "What did Olsen consider doing in order to keep the tradition alive?",
+    "options": {
+     "A": "Pulling a sled by herself.",
+     "B": "Fishing in a different place.",
+     "C": "Cutting the number of sled dogs.",
+     "D": "Buying a sled with wheels to train dogs."
+    },
+    "a": "D",
+    "quote": "She’s considering buying a sled with wheels to train her dogs,to account for the fact that there is less snow lately.",
+    "why": "consider doing 表示正在考虑。冰雪减少，她打算用有轮子的雪橇继续训练狗。",
+    "reject": {
+     "A": "她没有提自己拉雪橇。",
+     "B": "换捕鱼地点不在计划里。",
+     "C": "没有提出减少养狗数目。"
+    }
+   },
+   {
+    "n": 15,
+    "stem": "The underlined word \"mushers\" in para.4 means people who ________.",
+    "options": {
+     "A": "buy a dog sled",
+     "B": "drive a dog sled",
+     "C": "travel around Greenland",
+     "D": "hunt animals in Greenland"
+    },
+    "a": "B",
+    "quote": "*This means mushers like Olsen have to adapt in order to keep this tradition alive. She’s considering buying a sled with wheels to train her dogs,to account for the fact that there is less snow lately.",
+    "why": "Olsen 是 musher 的例子，她训练狗拉雪橇。结合交通传统，这个词指驾驭狗拉雪橇的人。",
+    "reject": {
+     "A": "购买雪橇是一项决定，不能定义身份。",
+     "C": "在格陵兰旅行的游客范围太宽。",
+     "D": "捕猎是雪橇的一种用途。"
+    }
+   }
+  ],
+  "topic": "格陵兰的雪橇犬"
+ },
+ {
+  "id": "r4",
+  "title": "阅读理解",
+  "paragraphs": [
+   "According to Kopf, the lead author of a newly published review and ecologist at Gate Derwin University, Australia, older animals provide greater stability to their populations and ecosystem For instance, some older fish mothers lay more eggs in a better place than their younger counterparts. Certain deep-sea corals that live for thousands of years provide critical food and shelter for a wide range of ocean animals.",
+   "The review also stressed how older animals contribute valuable“wisdom’or knowledge acquired over their lifetime to their societies. Animals like whales, elephants, and some migratorybirds and fish, for example, rely on older individuals for guidance to find food and better breeding areas. In contrast, in species with strong social structures, like wolves, the death of older leaders can make such a structure unstable. Kopf said.",
+   "The review is comprehensive and convincing.\" said Tim Coulson, a zoology professor at the University of Oxford, U. K., not invalved in the study. He also emphasized that \" our strong Interest in harvesting large, elderly fish, or the tallest, oldest trees is seriously misguided.\"",
+   "The authors recommend that commercial management of species should protect older individuals. They also recommend that the IUCN (the International Union for the Conservation of Nature and Natural Resources) Red List include \"age class\" in its assessments of species' status. currently not the practice. This is similar to an old-growth forest. Kopf said: \"You can chop down all of the big trees and still have a huge number of really young trees. But it doesn't mean that the population or that species is necessarily in good shape.\" Coulson said that while a \"nice thought experiment,\" including the status of older individuals into IUCN assessments is an “unrealistic expectation”, considering the information needed to firmly capture the impact of such individuals in varying population."
+  ],
+  "questions": [
+   {
+    "n": 16,
+    "stem": "What does the underlined word \"counterparts\" in Para. I refer to?",
+    "options": {
+     "A": "Authors.",
+     "B": "Ecologists.",
+     "C": "Fish fathers.",
+     "D": "Fish mothers."
+    },
+    "a": "D",
+    "quote": "According to Kopf, the lead author of a newly published review and ecologist at Gate Derwin University, Australia, older animals provide greater stability to their populations and ecosystem For instance, some older fish mothers lay more eggs in a better place than their younger counterparts.",
+    "why": "their younger counterparts 与前面的 older fish mothers 比较。比较对象身份相同，区别在年龄。",
+    "reject": {
+     "A": "作者没有参与这种比较。",
+     "B": "生态学家是研究者。",
+     "C": "前文讲的是产卵的母鱼。"
+    }
+   },
+   {
+    "n": 17,
+    "stem": "How can older animals help younger ones with their '\" wisdom! according to Para. 2?",
+    "options": {
+     "A": "By building shelter.",
+     "B": "By forming social structures.",
+     "C": "By guiding them to find food.",
+     "D": "By providing breeding places."
+    },
+    "a": "C",
+    "quote": "Animals like whales, elephants, and some migratorybirds and fish, for example, rely on older individuals for guidance to find food and better breeding areas.",
+    "why": "rely on older individuals for guidance to find food 明确说，老年个体帮助年轻动物找到食物。",
+    "reject": {
+     "A": "庇护所出现在珊瑚的例子。",
+     "B": "社会结构不是题干问的帮助形式。",
+     "D": "老年动物引路寻找繁殖地，不是提供场地。"
+    }
+   },
+   {
+    "n": 18,
+    "stem": "What is Coulson's attitude towards the review according to Para. 3?",
+    "options": {
+     "A": "Positive.",
+     "B": "Doubtful.",
+     "C": "Negative.",
+     "D": "Indifferent."
+    },
+    "a": "A",
+    "quote": "The review is comprehensive and convincing.\" said Tim Coulson, a zoology professor at the University of Oxford, U.",
+    "why": "comprehensive 和 convincing 都是肯定评价。题目限定第三段，后文他另有保留的是一项实施建议。",
+    "reject": {
+     "B": "第三段没有质疑这项综述。",
+     "C": "negative 与 convincing 相反。",
+     "D": "他明确评价，谈不上漠不关心。"
+    }
+   },
+   {
+    "n": 19,
+    "stem": "What is recommended by the authors of the review in Para. 4?",
+    "options": {
+     "A": "Assessing the species' status.",
+     "B": "Chopping down the old big trees.",
+     "C": "Cutting down most of the young trees. _",
+     "D": "Including “age class” in the IUCN Red List."
+    },
+    "a": "D",
+    "quote": "They also recommend that the IUCN (the International Union for the Conservation of Nature and Natural Resources) Red List include \"age class\" in its assessments of species' status. currently not the practice.",
+    "why": "recommend 后的宾语从句说，建议红色名录评估物种状况时纳入年龄级别。",
+    "reject": {
+     "A": "只说评估物种状况漏掉新增的指标。",
+     "B": "砍老树是说明损害的反例。",
+     "C": "没有建议砍年轻树木。"
+    }
+   },
+   {
+    "n": 20,
+    "stem": "What is the passage mainly about?",
+    "options": {
+     "A": "The survival of younger trees.",
+     "B": "The protection of older individuals.",
+     "C": "The current status of older animals.",
+     "D": "The learning process of younger animals."
+    },
+    "a": "B",
+    "quote": "According to Kopf, the lead author of a newly published review and ecologist at Gate Derwin University, Australia, older animals provide greater stability to their populations and ecosystem For instance, some older fish mothers lay more eggs in a better place than their younger counterparts. The authors recommend that commercial management of species should protect older individuals.",
+    "why": "开头说明老年个体的生态贡献，后面由这些证据引出保护建议，B 能贯穿全文。",
+    "reject": {
+     "A": "年轻树木只是类比。",
+     "C": "文章还讲到了保护措施，超出单纯现状。",
+     "D": "年轻动物如何学习只是一处例子。"
+    }
+   }
+  ],
+  "topic": "老年动物的生态价值"
+ },
+ {
+  "id": "gap",
+  "title": "七选五",
+  "topic": "旅行时怎样保持联网",
+  "paragraphs": [
+   "Staying connected while traveling is easier than ever. Here’s a guide to the best ways to stay online and in touch no matter where your adventures take you.",
+   "{{21}} Your best friend, a local SIM card, is easy, affordable, and widely available in most countries. Local SIMs are great if you’re travelling in a single country or region for an extended period. Not only do they give you a local number, which is helpful for booking accommodations or restaurant reservations, but they also keep your internet speed fast and reliable.",
+   "{{22}} For those who don’t want to deal with switching SIM cards, international roaming plans can save you the trouble. Many carriers offer plans specifically designed for travelers that let you use your phone abroad just as you would at home. Be sure to check with your carrier for their roaming rates before you travel.",
+   "{{23}} Imagine having a personal, pocket-sized, Wi-Fi router wherever you go. That’s exactly what a portable Wi-Fi hotspot provides. These devices connect to local mobile networks and broadcast a secure Wi-Fi signal that can be shared across multiple devices. They’re ideal for those who need reliable internet access while travelling to remote areas.",
+   "{{24}} Not staying in one country? An international SIM card could be your perfect travel companion. Unlike local SIMs, these cards work across multiple countries, allowing you to travel from one place to another without changing cards.",
+   "{{25}} Nowadays, free Wi-Fi is everywhere. It’s convenient, no doubt, and perfect for checking maps or sending emails. But be cautious. Public Wi-Fi can also be a hotspot for hackers. To protect yourself, always use a Virtual Private Network (VPN) which keeps your online activity private.",
+   "In a word, staying connected abroad is easier and cheaper than you might think, and knowing your options is essential."
+  ],
+  "options": {
+   "A": "Try messaging apps.",
+   "B": "Buy a local SIM card.",
+   "C": "Download maps in advance.",
+   "D": "Use Public Wi-Fi with caution.",
+   "E": "Purchase an international SIM card.",
+   "F": "Make use of a portable Wi-Fi hotspot.",
+   "G": "Choose an international roaming plan."
+  },
+  "questions": [
+   {
+    "n": 21,
+    "a": "B",
+    "quote": "Local SIMs are great if you’re travelling in a single country or region for an extended period.",
+    "why": "限定条件是长期停留在一个国家或地区。下文还提到能拿到当地号码，B 的 local SIM 正好满足这两个特点。",
+    "reject": {
+     "A": "A 说使用即时通信软件，文章比较的是海外联网方式，没有一段讲选择聊天软件。",
+     "C": "C 说事先下载地图；地图只作为联网后的用途举例，没有提前下载的段落。",
+     "D": "D 要谨慎使用公共 Wi-Fi，与第 25 空的隐私保护和公共热点风险呼应。",
+     "E": "E 是使用国际 SIM 卡，正合第 24 空无需在不同国家换卡的特征。",
+     "F": "F 是随身 Wi-Fi 热点，能引出第 23 空对便携路由器的说明。",
+     "G": "G 是国际漫游套餐，第 22 空才提到向自己的运营商查询费率。"
+    }
+   },
+   {
+    "n": 22,
+    "a": "G",
+    "quote": "For those who don’t want to deal with switching SIM cards, international roaming plans can save you the trouble.",
+    "why": "不换 SIM 卡、出境后照常使用手机，并向现有运营商查询费用。这都是开通国际漫游套餐的细节，选 G。",
+    "reject": {
+     "A": "A 说使用即时通信软件，文章比较的是海外联网方式，没有一段讲选择聊天软件。",
+     "B": "B 是购买当地卡，适用于第 21 空在一个国家或地区久留的情况。",
+     "C": "C 说事先下载地图；地图只作为联网后的用途举例，没有提前下载的段落。",
+     "D": "D 要谨慎使用公共 Wi-Fi，与第 25 空的隐私保护和公共热点风险呼应。",
+     "E": "E 是使用国际 SIM 卡，正合第 24 空无需在不同国家换卡的特征。",
+     "F": "F 是随身 Wi-Fi 热点，能引出第 23 空对便携路由器的说明。"
+    }
+   },
+   {
+    "n": 23,
+    "a": "F",
+    "quote": "These devices connect to local mobile networks and broadcast a secure Wi-Fi signal that can be shared across multiple devices.",
+    "why": "本段的关键词是能装进口袋的路由器和可供多台设备共享的信号。只有便携热点同时具备这两个特征，选 F。",
+    "reject": {
+     "A": "A 说使用即时通信软件，文章比较的是海外联网方式，没有一段讲选择聊天软件。",
+     "B": "B 是购买当地卡，适用于第 21 空在一个国家或地区久留的情况。",
+     "C": "C 说事先下载地图；地图只作为联网后的用途举例，没有提前下载的段落。",
+     "D": "D 要谨慎使用公共 Wi-Fi，与第 25 空的隐私保护和公共热点风险呼应。",
+     "E": "E 是使用国际 SIM 卡，正合第 24 空无需在不同国家换卡的特征。",
+     "G": "G 是国际漫游套餐，第 22 空才提到向自己的运营商查询费率。"
+    }
+   },
+   {
+    "n": 24,
+    "a": "E",
+    "quote": "these cards work across multiple countries",
+    "why": "开头的问题是“不只待在一个国家？”下文突出跨国通用、一路不用换卡。E 的 international SIM card 和前文只适合单地的 local SIM 形成对照。",
+    "reject": {
+     "A": "A 说使用即时通信软件，文章比较的是海外联网方式，没有一段讲选择聊天软件。",
+     "B": "B 是购买当地卡，适用于第 21 空在一个国家或地区久留的情况。",
+     "C": "C 说事先下载地图；地图只作为联网后的用途举例，没有提前下载的段落。",
+     "D": "D 要谨慎使用公共 Wi-Fi，与第 25 空的隐私保护和公共热点风险呼应。",
+     "F": "F 是随身 Wi-Fi 热点，能引出第 23 空对便携路由器的说明。",
+     "G": "G 是国际漫游套餐，第 22 空才提到向自己的运营商查询费率。"
+    }
+   },
+   {
+    "n": 25,
+    "a": "D",
+    "quote": "But be cautious. Public Wi-Fi can also be a hotspot for hackers.",
+    "why": "先承认免费无线网络很方便，but 随即转入安全风险和保护隐私。D 中 with caution 是本段区别于其他上网方案的重点。",
+    "reject": {
+     "A": "A 说使用即时通信软件，文章比较的是海外联网方式，没有一段讲选择聊天软件。",
+     "B": "B 是购买当地卡，适用于第 21 空在一个国家或地区久留的情况。",
+     "C": "C 说事先下载地图；地图只作为联网后的用途举例，没有提前下载的段落。",
+     "E": "E 是使用国际 SIM 卡，正合第 24 空无需在不同国家换卡的特征。",
+     "F": "F 是随身 Wi-Fi 热点，能引出第 23 空对便携路由器的说明。",
+     "G": "G 是国际漫游套餐，第 22 空才提到向自己的运营商查询费率。"
+    }
+   }
+  ]
+ },
+ {
+  "id": "bank",
+  "title": "选词填空",
+  "topic": "看见并庆祝小小的成功",
+  "paragraphs": [
+   "Whether it’s working hard at your favorite subject or baking a cake for your friends, putting effort into something that makes you happy is an achievement. It’s a good feeling you can get from all {{26}} of your life. You might not always notice your {{27}} successes. Success can be something that no one else sees but you feel, such as making it through a {{28}} day or speaking up in class.",
+   "Recognizing small successes {{29}} you feel you can achieve bigger things, says Melanie McNally, who is a psychologist. Studies shows that when you celebrate your {{30}}, the of your brain lights up and boosts bow you feel about your self. This makes you feel motivated and helps you to {{31}} challenges in the future.",
+   "Celebrating your successes, even small ones, is important. McNally says, if you have {{32}} such as learning a musical instrument, make a sticker chart to show how {{33}} you practice. When the chart is full, {{34}} yourself with what McNally calls “victory” treats. These could be fun things such as a bike ride with friends, playing games or a {{35}} bath. Share your wins with family and friends too, so they can support you."
+  ],
+  "options": {
+   "A": "confident",
+   "B": "reward",
+   "C": "makes",
+   "D": "often",
+   "E": "goal",
+   "F": "achievements",
+   "G": "habit",
+   "H": "areas",
+   "I": "Usually",
+   "J": "relaxing",
+   "K": "overcome",
+   "L": "difficult",
+   "M": "save",
+   "N": "small",
+   "O": "takes"
+  },
+  "questions": [
+   {
+    "n": 26,
+    "a": "H",
+    "quote": "It’s a good feeling you can get from all areas of your life.",
+    "why": "It 是主语，is a good feeling 是主干；you can get from … 说明这种感受来自何处。all 后需要复数名词，“生活的各个方面”说 all areas of your life。",
+    "reject": {
+     "F": "achievements 表示成就，把它再作为“生活的各方面”会混淆例子和范围。"
+    }
+   },
+   {
+    "n": 27,
+    "a": "N",
+    "quote": "You might not always notice your small successes.",
+    "why": "You 是主语，might not always notice 是谓语，your … successes 是宾语。后面的例子都是旁人未必注意的日常小事，形容词 small 修饰 successes，也和下段 small successes 对应。",
+    "reject": {
+     "A": "confident 一般描述有自信的人或表现，不能说明成功的规模。"
+    }
+   },
+   {
+    "n": 28,
+    "a": "L",
+    "quote": "Success can be something that no one else sees but you feel, such as making it through a difficult day or speaking up in class.",
+    "why": "Success can be something 是主干，such as 后以 making it through a … day 为例，day 前需形容词。make it through 表示艰难地撑过去，difficult 才能说明为何这也算成功。",
+    "reject": {
+     "J": "relaxing 指轻松愉快的一天，缺少使“撑过这一天”成为成就的困难。"
+    }
+   },
+   {
+    "n": 29,
+    "a": "C",
+    "quote": "Recognizing small successes makes you feel you can achieve bigger things, says Melanie McNally, who is a psychologist.",
+    "why": "Recognizing small successes 是动名词短语，作一件事看，谓语用第三人称单数。you 是宾语，feel 是无 to 不定式作宾补，make you feel 表示“让你觉得”，应选 makes。",
+    "reject": {
+     "O": "takes 虽是第三人称单数，却没有 take sb. feel 这个使役结构。"
+    }
+   },
+   {
+    "n": 30,
+    "a": "F",
+    "quote": "Studies shows that when you celebrate your achievements, the of your brain lights up and boosts bow you feel about your self.",
+    "why": "when 从句中 you 作主语，celebrate 作谓语，your 后需名词宾语。前后一直说庆祝小成功，achievements 是“取得的成绩”。汇编这一空后的主句有缺词，但空本身仍可由 celebrate 和上下文确定。",
+    "reject": {
+     "H": "areas 只是领域，不能作为本段所说值得庆祝的成果。"
+    }
+   },
+   {
+    "n": 31,
+    "a": "K",
+    "quote": "This makes you feel motivated and helps you to overcome challenges in the future.",
+    "why": "主句 This makes … and helps …，在 helps you to 后要动词原形，宾语是 challenges。得到激励后能“克服挑战”，故选 overcome。",
+    "reject": {
+     "M": "save 表挽救或保存，说 save challenges 不能表达成功应对它们。"
+    }
+   },
+   {
+    "n": 32,
+    "a": "E",
+    "quote": "McNally says, if you have goal such as learning a musical instrument, make a sticker chart to show how often you practice.",
+    "why": "条件从句 you have … 后面的 such as 用“学乐器”举例，这里要能长期努力实现的目标。后文用贴纸表记录练习，指向 goal。汇编在这个单数可数名词前漏了冠词，完整表达通常是 have a goal。",
+    "reject": {
+     "G": "habit 强调已形成的习惯，若填单数同样需要冠词，而且不能像 goal 一样解释追踪练习进度的目的。"
+    }
+   },
+   {
+    "n": 33,
+    "a": "D",
+    "quote": "McNally says, if you have goal such as learning a musical instrument, make a sticker chart to show how often you practice.",
+    "why": "make a sticker chart 是祈使句，to show 后的宾语从句为 how … you practice。主语 you、谓语 practice 都在，空处与 how 合起来询问练习频率，应为 how often。",
+    "reject": {
+     "I": "usually 单独表示“通常”，不组成惯用的频率问语 how often。"
+    }
+   },
+   {
+    "n": 34,
+    "a": "B",
+    "quote": "When the chart is full, reward yourself with what McNally calls “victory” treats.",
+    "why": "时间从句后是祈使句，省略主语 you，yourself 是宾语，空中须为动词原形。表格贴满后用喜欢的活动犒赏自己，reward yourself with … 是相应搭配。",
+    "reject": {
+     "M": "save yourself 表示自救，和本段庆祝成就的活动不合。"
+    }
+   },
+   {
+    "n": 35,
+    "a": "J",
+    "quote": "These could be fun things such as a bike ride with friends, playing games or a relaxing bath.",
+    "why": "These could be fun things 是主干，a … bath 是举出的奖励之一。bath 前要形容词描述让人获得何种感受，relaxing bath 指能使人放松的沐浴。",
+    "reject": {
+     "A": "confident 表示有信心，不能描述洗澡这种活动带给人的放松体验。"
+    }
+   }
+  ]
+ },
+ {
+  "id": "cloze",
+  "title": "完形填空",
+  "topic": "从山间雾气中收集饮用水",
+  "paragraphs": [
+   "Fog is cloud that forms near the Earth’s surface. Given that you cannot even grab it, the {{36}} of collecting fog might seem far-fetched. {{37}}, it’s already happening in parts of the world. Researchers have {{38}} that collecting fog on a large scale could be an {{39}} way of supplying water to places {{40}} really need it.",
+   "To find out more {{41}} the possibility of fog collecting, researchers {{42}} out a study in Alto Hospicio, a city in Chile. There’s very {{43}} rainfall there, and not many people have easy {{44}} to water. Most residents depend {{45}} trucks to deliver it. However, fog forms {{46}} in the mountains around Alto Hospicio — and the researchers thought they could use {{47}}.",
+   "For the study, they {{48}} the amount of fog they collected. They then combined the data with other {{49}} including weather forecasts, to work {{50}} how much fog Alto Hospicio would need to {{51}} its water demands.",
+   "The researchers say that, {{52}} fog collecting to work well, there needs to {{53}} a way of storing and distributing large amounts of water. They hope their work will inspire {{54}} people to explore fog collecting {{55}} a way of supplying water to areas with similar conditions."
+  ],
+  "questions": [
+   {
+    "n": 36,
+    "options": {
+     "A": "idea",
+     "B": "theory",
+     "C": "meaning",
+     "D": "definition"
+    },
+    "a": "A",
+    "why": "主句是 the … of collecting fog might seem far-fetched。空处作主语中心词，seem far-fetched 评价的是「收集雾气」这个主意听来不切实际，选 idea。"
+   },
+   {
+    "n": 37,
+    "options": {
+     "A": "Besides",
+     "B": "However",
+     "C": "Therefore",
+     "D": "Moreover"
+    },
+    "a": "B",
+    "why": "主句 it’s already happening 说这个主意已在一些地方成为现实，与上句「似乎异想天开」构成转折，句首用 However。"
+   },
+   {
+    "n": 38,
+    "options": {
+     "A": "replied",
+     "B": "promised",
+     "C": "suggested",
+     "D": "complained"
+    },
+    "a": "C",
+    "why": "主语 Researchers，have 后接过去分词，接下来的 that 从句陈述一种由研究提出的可能办法。用 suggested 表示「提出、指出可能……」。"
+   },
+   {
+    "n": 39,
+    "options": {
+     "A": "old",
+     "B": "poor",
+     "C": "harmful",
+     "D": "effective"
+    },
+    "a": "D",
+    "why": "从句主语 collecting fog，could be 后的名词 way 需要形容词修饰。文章随后研究是否能用它给缺水地区供水，所以是 effective「有效的」。"
+   },
+   {
+    "n": 40,
+    "options": {
+     "A": "how",
+     "B": "that",
+     "C": "what",
+     "D": "where"
+    },
+    "a": "B",
+    "why": "前面的 places 是先行词，从句 really need it 缺主语。尽管 places 指地点，这里需要在从句里作主语的关系代词 that，where 只能作状语。"
+   },
+   {
+    "n": 41,
+    "options": {
+     "A": "along",
+     "B": "about",
+     "C": "above",
+     "D": "across"
+    },
+    "a": "B",
+    "why": "主句是 researchers … out a study，句首 to find out more … 交代目的。the possibility 是想多了解的对象，find out more about something 表示「进一步了解某事」。"
+   },
+   {
+    "n": 42,
+    "options": {
+     "A": "took",
+     "B": "drew",
+     "C": "carried",
+     "D": "pointed"
+    },
+    "a": "C",
+    "why": "主语 researchers，空后已有 out a study。开展研究用 carry out a study，故事描述已进行的研究，用过去式 carried。"
+   },
+   {
+    "n": 43,
+    "options": {
+     "A": "much",
+     "B": "many",
+     "C": "small",
+     "D": "little"
+    },
+    "a": "D",
+    "why": "there is 句型中的主语是 rainfall，very … 修饰不可数的「降雨量」。后文得靠卡车送水，说明当地雨很少，应用 little。汇编把相邻两题 D 项对调，little 原排在第 44 题，此处按词义与另一题对照归位。",
+    "sourceOptions": {
+     "A": "much",
+     "B": "many",
+     "C": "small",
+     "D": "access"
+    }
+   },
+   {
+    "n": 44,
+    "options": {
+     "A": "way",
+     "B": "exit",
+     "C": "visit",
+     "D": "access"
+    },
+    "a": "D",
+    "why": "主语 not many people，谓语 have，easy … to water 需要一个名词。have access to water 是「能够获得水」，easy 修饰 access。汇编把 access 排在第 43 题 D 项，与该题应填的 little 对调。",
+    "sourceOptions": {
+     "A": "way",
+     "B": "exit",
+     "C": "visit",
+     "D": "little"
+    }
+   },
+   {
+    "n": 45,
+    "options": {
+     "A": "to",
+     "B": "in",
+     "C": "on",
+     "D": "of"
+    },
+    "a": "C",
+    "why": "主语 Most residents，谓语 depend，trucks 是依靠的对象。depend on trucks to deliver it 表示「靠卡车把水运来」，介词选 on。"
+   },
+   {
+    "n": 46,
+    "options": {
+     "A": "hardly",
+     "B": "regularly",
+     "C": "absolutely",
+     "D": "occasionally"
+    },
+    "a": "B",
+    "why": "主语 fog，谓语 forms，空处缺修饰形成频率的副词。转折 However 引出当地虽然少雨、山区却经常起雾的有利条件，选 regularly。"
+   },
+   {
+    "n": 47,
+    "options": {
+     "A": "it",
+     "B": "them",
+     "C": "itself",
+     "D": "themselves"
+    },
+    "a": "A",
+    "why": "从句主语 they 指研究人员，use 缺宾语，代词回指前面不可数名词 fog。研究人员想利用的是雾气，用单数 it。"
+   },
+   {
+    "n": 48,
+    "options": {
+     "A": "proved",
+     "B": "reviewed",
+     "C": "measured",
+     "D": "indicated"
+    },
+    "a": "C",
+    "why": "主语 they，宾语 the amount of fog，后一句把结果称作 the data。因此研究人员是测量实际收集到的雾量，选 measured。"
+   },
+   {
+    "n": 49,
+    "options": {
+     "A": "interest",
+     "B": "incidents",
+     "C": "instructions",
+     "D": "information"
+    },
+    "a": "D",
+    "why": "主语 They，谓语 combined，结构是 combine the data with other …。including weather forecasts 为所补充资料举例，information 能统称这类信息。"
+   },
+   {
+    "n": 50,
+    "options": {
+     "A": "up",
+     "B": "off",
+     "C": "out",
+     "D": "down"
+    },
+    "a": "C",
+    "why": "目的状语 to work … 后接 how much fog … 这个问题。work out 表示「计算出、弄清」，说明研究者要用数据推算需求量。"
+   },
+   {
+    "n": 51,
+    "options": {
+     "A": "make",
+     "B": "meet",
+     "C": "reach",
+     "D": "handle"
+    },
+    "a": "B",
+    "why": "从句主语 Alto Hospicio，would need to 后接原形，its water demands 作宾语。「满足用水需求」是 meet its water demands，所以填 meet。"
+   },
+   {
+    "n": 52,
+    "options": {
+     "A": "for",
+     "B": "from",
+     "C": "after",
+     "D": "among"
+    },
+    "a": "A",
+    "why": "主句是 there needs to be a way …，前面的 … fog collecting to work well 是独立的不定式结构。用 for 引出不定式的逻辑主语，即「要让集雾顺利运转」。"
+   },
+   {
+    "n": 53,
+    "options": {
+     "A": "be",
+     "B": "get",
+     "C": "see",
+     "D": "have"
+    },
+    "a": "A",
+    "why": "that 从句需要表达「必须有一个……办法」，there be 句型中在 needs to 后还原动词 be。a way of storing … 是实际要存在的事物。"
+   },
+   {
+    "n": 54,
+    "options": {
+     "A": "else",
+     "B": "other",
+     "C": "others",
+     "D": "another"
+    },
+    "a": "B",
+    "why": "从句主语 their work，谓语 will inspire，宾语为 … people。要鼓励的是「其他人」，other 能直接修饰复数名词，others 不能再接 people。"
+   },
+   {
+    "n": 55,
+    "options": {
+     "A": "as",
+     "B": "by",
+     "C": "like",
+     "D": "against"
+    },
+    "a": "A",
+    "why": "不定式 to explore 的宾语是 fog collecting，后面的 a way of supplying water 说明研究它时所赋予的用途。as 表「作为」，即把集雾当作一种供水方式。"
+   }
+  ]
+ },
+ {
+  "id": "short",
+  "title": "简答题",
+  "topic": "微笑与身心感受",
+  "paragraphs": [
+   "Research reveals that showing you're happy can enhance both physical and mental health.",
+   "Smiling is a stress reliever. A University of Kansas study found that participants who were asked to smile during stressful tasks had lower heart rates during stress recovery. So it seems even forcing yourself to look happy helps to manage tricky situations.",
+   "It may lower blood pressure, The fact that smiling reduces your heart rate when you're stressed also likely to have a back-on effect on blood pressure. Other research has shown that blood pressure doesn't rise when people are exposed to humor.",
+   "Smiling boosts immunity. A smile releases certain hormones in the brain, which is associated with an improvement in immune function. If you want to stay well, it makes sense to smile more. Depression, meanwhile, can weaken your immune system.",
+   "A smile can reduce your pain, Being amused also causes the release of endorphins the brain, endorphins are the body's natural painkillers. In one study, participants who smiled while being injected reported 40 per cent less pain.",
+   "Looking happy improves positive mood. It seems smiling really can boost your mood: rather than simply being a response to feeling happy, A 2022 study of 3,878 participants in 19 countries found people's happiness rating was higher when they smiled.",
+   "Smile and live longer. A 2010 study from Washington State university found that pre-1950s major league baseball players who had the broadest smile in photos lived longer. Of course, smiling also makes you appear kind to others and helps you to connect with them. If you practice enough, it'll become second nature. Give yourself cues to remind you to smile - when you see someone laughing or you're making a cup of tea or put a note on your phone as a reminder. Think of something pleasurable, such as a favorite person, place or memory."
+  ],
+  "questions": [
+   {
+    "n": 56,
+    "stem": "What were the participants required to do in the University of Kansas study?",
+    "answerText": "Smile during stressful tasks.",
+    "quote": "participants who were asked to smile during stressful tasks",
+    "why": "题干问研究人员要求参与者做什么。原文被动语态中的 to smile 指向动作，during 引出场景。"
+   },
+   {
+    "n": 57,
+    "stem": "One research has suggested that blood pressure doesn't rise when people __________.",
+    "answerText": "are exposed to humor",
+    "quote": "blood pressure doesn't rise when people are exposed to humor",
+    "why": "题干原样保留 when people，填入被动谓语和介词宾语即可。按文中研究的描述回答。"
+   },
+   {
+    "n": 58,
+    "stem": "Why can smile improve immune function?",
+    "answerText": "Because it releases certain hormones in the brain.",
+    "quote": "A smile releases certain hormones in the brain",
+    "why": "第四段给出的解释是大脑释放某些激素，并把它与免疫功能的改善联系起来。"
+   },
+   {
+    "n": 59,
+    "stem": "What was the finding of the 2022 study?",
+    "answerText": "People rated their happiness higher when they smiled.",
+    "quote": "people's happiness rating was higher when they smiled",
+    "why": "研究比较的是受试者自己的幸福感评分。把 happiness rating was higher 改写为 rated their happiness higher。"
+   },
+   {
+    "n": 60,
+    "stem": "How can you make smiling your second nature?",
+    "answerText": "By practicing smiling often.",
+    "quote": "If you practice enough, it'll become second nature",
+    "why": "题干复现 second nature。if 从句给出条件，转换成 by 加动名词就能回答 how。"
+   }
+  ],
+  "directions": "每题用不超过 10 个英语单词回答问题或补全句子。"
+ },
+ {
+  "id": "c2e",
+  "title": "汉译英",
+  "topic": "描述特点与生活经验",
+  "paragraphs": [],
+  "questions": [
+   {
+    "n": 61,
+    "stem": "Art is great because it ________________（让你认识自己）",
+    "answerText": "Art is great because it helps you get to know yourself.",
+    "fill": "helps you get to know yourself",
+    "why": "because 引出原因，主语 it 指 art，谓语用第三人称单数 helps。get to know 表示逐渐了解，yourself 回指 you。",
+    "mapping": [
+     [
+      "让你",
+      "helps you",
+      "help 加宾语"
+     ],
+     [
+      "认识自己",
+      "get to know yourself",
+      "补充说明帮助实现的动作"
+     ]
+    ]
+   },
+   {
+    "n": 62,
+    "stem": "A wetland is an area where the land ________________（大多数时候被水覆盖）",
+    "answerText": "A wetland is an area where the land is covered with water most of the time.",
+    "fill": "is covered with water most of the time",
+    "why": "where 从句已有单数主语 the land。陆地处于被水覆盖的状态，用 is covered with，再补时间状语。",
+    "mapping": [
+     [
+      "被水覆盖",
+      "is covered with water",
+      "被动形式"
+     ],
+     [
+      "大多数时候",
+      "most of the time",
+      "时间状语"
+     ]
+    ]
+   },
+   {
+    "n": 63,
+    "stem": "________________（帮助他人）benefits the one who helps.",
+    "answerText": "Helping others benefits the one who helps.",
+    "fill": "Helping others",
+    "why": "空后是单数谓语 benefits，前面要补整个行为作主语。help 变为 helping，然后直接接宾语 others。",
+    "mapping": [
+     [
+      "帮助",
+      "Helping",
+      "动名词作主语的中心"
+     ],
+     [
+      "他人",
+      "others",
+      "helping 的宾语"
+     ]
+    ]
+   },
+   {
+    "n": 64,
+    "stem": "There can be lots of new things that ________________（发生在你的生活中）",
+    "answerText": "There can be lots of new things that happen in your life.",
+    "fill": "happen in your life",
+    "why": "that 指代复数 new things，在定语从句里作主语。因此谓语用 happen，不加 s，也不用被动。",
+    "mapping": [
+     [
+      "发生",
+      "happen",
+      "复数先行词对应的谓语"
+     ],
+     [
+      "在你的生活中",
+      "in your life",
+      "状语"
+     ]
+    ]
+   },
+   {
+    "n": 65,
+    "stem": "Dogs are ________________（不仅可爱）but also very smart.",
+    "answerText": "Dogs are not only cute but also very smart.",
+    "fill": "not only cute",
+    "why": "题干已经给出 but also very smart，前半配 not only。cute 与 smart 并列作 are 的表语。",
+    "mapping": [
+     [
+      "不仅",
+      "not only",
+      "与 but also 呼应"
+     ],
+     [
+      "可爱",
+      "cute",
+      "与 smart 并列的形容词"
+     ]
+    ]
+   }
+  ],
+  "directions": "把括号内的中文译成英语，补全句子。"
+ },
+ {
+  "id": "e2c",
+  "title": "英译汉",
+  "topic": "美国女性角色的变化",
+  "paragraphs": [
+   "Women's place in society was much different at the beginning of the 1800s than it is today. Two hundred yeas age, women were viewed being less intelligent, more emotional, and weaker than men. Customs and laws gave men head of a household the power to make all major decisions for the women in his families. Most women could not own property or pursue careers. They could not vote or hold office. 66. They could not make public speeches. In a word, women did not experience independent lives.",
+   "In the 1800s, 67. Most women were full-time mother and wives. They devoted their lives to caring, cooking, and cleaning for their family. The work was constant and routine. There were no machines or modern conveniences, such as electricity or running water, to ease the burden of the work.",
+   "Over the course of the 19th century, the United States experienced enormous changes. Change came for women, too. They formed organizations that dealt with major social problems.",
+   "68. They worked to improve the lives of the poor. In the process, they met other women, shared ideas, and found other causes to support.",
+   "Women learned how to advocate for their own rights. They demanded equal right to speak in public. They insisted on access to higher education. 69. They pursued professions in fields that interested them. Each time one woman broke down a barrier, she made it easier for the next woman.",
+   "Today, women are lawyers, doctors, and professors, They are involved in politics and government, work in police and fire departments. They make discoveries as scientists and engineers. 70. Women are the leaders of major companies and organizations. They also work as caregivers for children and the elderly, and still work as mothers and wives, but the difference today is that women have choices."
+  ],
+  "questions": [
+   {
+    "n": 66,
+    "stem": "They could not make public speeches.",
+    "answerText": "她们不能当众发表演讲。",
+    "why": "They 指前文谈到的女性。could not 在社会限制的语境中表达当时不被允许，make public speeches 是发表公开演讲。",
+    "mapping": [
+     [
+      "They",
+      "她们",
+      "代指当时的女性"
+     ],
+     [
+      "could not",
+      "不能",
+      "过去的限制"
+     ],
+     [
+      "make public speeches",
+      "当众发表演讲",
+      "动宾结构"
+     ]
+    ]
+   },
+   {
+    "n": 67,
+    "stem": "Most women were full-time mother and wives.",
+    "answerText": "大多数女性都全职在家，承担着母亲和妻子的角色。",
+    "why": "主语 Most women，were 后是并列表语。full-time 描写生活重心，结合下文照料家庭的描述译出。汇编中 mother 用了单数，按此处复数主语通常写 mothers。",
+    "mapping": [
+     [
+      "Most women",
+      "大多数女性",
+      "主语"
+     ],
+     [
+      "were full-time",
+      "都全职在家",
+      "结合家庭角色处理"
+     ],
+     [
+      "mother and wives",
+      "承担着母亲和妻子的角色",
+      "两个并列表语"
+     ]
+    ]
+   },
+   {
+    "n": 68,
+    "stem": "They worked to improve the lives of the poor.",
+    "answerText": "她们致力于改善穷人的生活。",
+    "why": "They worked to … 可译“她们努力去……”。the poor 是 the 加形容词，表示穷人这一群人。",
+    "mapping": [
+     [
+      "They worked",
+      "她们付出努力",
+      "主谓"
+     ],
+     [
+      "to improve the lives",
+      "以改善生活",
+      "目的"
+     ],
+     [
+      "of the poor",
+      "穷人的",
+      "所属关系"
+     ]
+    ]
+   },
+   {
+    "n": 69,
+    "stem": "They pursued professions in fields that interested them.",
+    "answerText": "她们投身于自己感兴趣的领域，从事其中的专业工作。",
+    "why": "主干是 They pursued professions。in fields 限定工作领域，that interested them 修饰 fields。interest 在这里是动词，可用中文“她们感兴趣”调换角度。",
+    "mapping": [
+     [
+      "They pursued professions",
+      "她们从事专业工作",
+      "主谓宾"
+     ],
+     [
+      "in fields",
+      "在……领域",
+      "范围"
+     ],
+     [
+      "that interested them",
+      "她们自己感兴趣的",
+      "定语从句"
+     ]
+    ]
+   },
+   {
+    "n": 70,
+    "stem": "Women are the leaders of major companies and organizations.",
+    "answerText": "女性也担任大型公司和机构的领导者。",
+    "why": "Women 是主语，are the leaders 表示担任领导职务。of 后面的 companies 和 organizations 并列，major 修饰这些机构。",
+    "mapping": [
+     [
+      "Women are the leaders",
+      "女性担任领导者",
+      "主系表"
+     ],
+     [
+      "of major companies and organizations",
+      "大型公司和机构的",
+      "后置修饰前移"
+     ]
+    ]
+   }
+  ],
+  "directions": "结合文章上下文，将第 66—70 题对应的英文译成中文。"
+ },
+ {
+  "id": "writing",
+  "title": "写作",
+  "topic": "限时考试是否公平",
+  "essayTitle": "My View on the Fairness of Timed Tests",
+  "prompt": [
+   "Directions: For this part, you are allowed 30 minutes to write a composition on the topic My View on the Fairness of Timed Tests. You should write about 120 words following the Chinese outline given below. Please write your composition on The Answer Sheet.",
+   "（1）限时考试是要求学生在规定时间内完成考试的一种传统方式。有人认为这种考试方式是公平的，所有学生都面临同等挑战和压力；有人认为这种考试方式不够公平，有些学生不能发挥正常水平。",
+   "（2）请阐述你的观点和理由。"
+  ],
+  "plan": [
+   {
+    "title": "先说清两种“公平”",
+    "body": "同样的题目和时间，让规则对所有人一致。另一方面，有些理解了知识的学生会在倒计时中发挥失常。开头用这两层意思引出立场。"
+   },
+   {
+    "title": "让例子回答考试测了什么",
+    "body": "选一个能解释数学方法却来不及写完的学生，与一个运算快速的学生作比较，说明完成速度和理解深度有时并不相同。"
+   },
+   {
+    "title": "提出评估办法",
+    "body": "保留限时考试可以考查的能力，同时用课堂作业或口头讲解补充证据。结尾交代两种材料如何共同支持较为公平的判断。"
+   }
+  ],
+  "model": [
+   [
+    {
+     "en": "A timed test gives everyone the same questions and the same number of minutes to answer them.",
+     "zh": "限时考试给每个人相同的题目，也给每个人同样长的作答时间。",
+     "analysis": "A timed test 是主语，gives 后接 everyone 和两个由 and 并列的名词短语。to answer them 说明这些时间的用途。"
+    },
+    {
+     "en": "This makes the rules clear, but I doubt that one score can tell the whole story.",
+     "zh": "这样一来规则很清楚，但我怀疑单凭一个分数能否反映全部情况。",
+     "analysis": "第一分句用 make 加宾语和形容词 clear。第二分句 I doubt ... 引出作者对单一分数的保留意见。"
+    }
+   ],
+   [
+    {
+     "en": "In a recent maths test, my partner found the correct method for the final problem.",
+     "zh": "在最近一次数学考试中，我的搭档找到了最后一道题的正确解法。",
+     "analysis": "主干 my partner found the correct method。In a recent maths test 交代场景，for the final problem 说明这种方法用来解决什么。"
+    },
+    {
+     "en": "The bell rang before she could write down her last two steps.",
+     "zh": "还没等她写下最后两步，铃就响了。",
+     "analysis": "主句 The bell rang。before she could ... 表示这件事还没来得及完成，时间就已经到了。"
+    },
+    {
+     "en": "The next day, she explained her reasoning so clearly that several classmates finally understood the problem.",
+     "zh": "第二天，她把思路解释得十分清楚，好几位同学终于听懂了那道题。",
+     "analysis": "she explained her reasoning 是主干。so clearly that ... 用程度和结果来说明她确实理解了这道题。"
+    }
+   ],
+   [
+    {
+     "en": "Speed matters in some tasks, so I would keep timed tests as one part of assessment.",
+     "zh": "有些任务确实讲究速度，所以我赞成把限时考试保留为评价的一部分。",
+     "analysis": "Speed matters 中 matters 是动词“有影响”。so 引出观点，as one part 限定限时考试在评价中的作用。"
+    },
+    {
+     "en": "I would also let students solve a problem at home and explain their choices in class.",
+     "zh": "我也主张让学生在家解一道题，再到课堂上解释为什么选择那些步骤。",
+     "analysis": "let students 后接两个不带 to 的并列动词 solve 和 explain，分别给出书面作答和课堂表达两个环节。"
+    },
+    {
+     "en": "Together, these results give teachers a fairer picture of what each student knows.",
+     "zh": "把这些结果合在一起，老师就能更公平地看出每个学生到底掌握了什么。",
+     "analysis": "these results 作主语。give teachers a fairer picture 是双宾语结构，what each student knows 作介词 of 的宾语。"
+    }
+   ]
+  ]
+ }
+]

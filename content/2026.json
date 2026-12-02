@@ -1,0 +1,1174 @@
+[
+ {
+  "id": "r1",
+  "title": "阅读理解",
+  "paragraphs": [
+   "Jane Goodall, a world-famous animal behavior scientist and environmental activist, died on October 1 at age 91. Known for studying chimps in the wild for 65 years, Goodall also worked tirelessly to inspire young people to be involved in animal conservation.",
+   "Goodall was born in 1934 in London, England. As a child she dreamed of living among animals, brought earthworms into her bedroom, and spent hours in her family's hen house. Her mother encouraged her curiosity about the natural world. Goodall later worked as a restaurant server to earn money so she could achieve her dream of traveling to Africa and learning more about animals.",
+   "Goodall first visited Africa at age 23. She studied families of chimps in the wild in Tanzania, and in 1960, she arrived at what is now Gombe National Park with a notebook and binoculars. Goodall spent days alone in the jungle studying the chimps and earning their trust. Goodall was also the first to observe that chimps made and used tools. This discovery, considered one of the most important ever made about animal behavior, led scientists to reconsider human history and our relationship to animals.",
+   "Goodall gained global fame through documentaries, books and articles about her work. She established the Gombe Stream Research Center in 1965 and earned a PhD in animal behavior in 1966. Her focus later expanded to protecting chimps, their habitat, and the planet. In 1977, she founded the Jane Goodall Institute, one of the world's largest nonprofit conservation organizations. Its Roots & Shoots program, established in 1991, teaches children in 75 nations about conservation. Goodall wrote 32 books, including 15 for children. Into her 90s, she continued traveling about 300 days a year. She was named a United Nations Messenger of Peace in 2002 and received the Presidential Medal of Freedom in 2025."
+  ],
+  "questions": [
+   {
+    "n": 1,
+    "stem": "How long did Goodall spend studying chimps in the wild?",
+    "options": {
+     "A": "23 years",
+     "B": "65 years",
+     "C": "75 years",
+     "D": "91 years"
+    },
+    "a": "B",
+    "quote": "Known for studying chimps in the wild for 65 years, Goodall also worked tirelessly to inspire young people to be involved in animal conservation.",
+    "why": "how long 问研究持续多久。for 65 years 紧跟在 studying chimps in the wild 后面，给出的正是这段经历的时长。",
+    "reject": {
+     "A": "23 是她第一次到非洲的年龄。",
+     "C": "75 是项目覆盖的国家数。",
+     "D": "91 是她去世时的年龄。"
+    }
+   },
+   {
+    "n": 2,
+    "stem": "What did Goodall dream of as a child?",
+    "options": {
+     "A": "Earning money",
+     "B": "Learning about people",
+     "C": "Living among animals",
+     "D": "Working as a restaurant server"
+    },
+    "a": "C",
+    "quote": "As a child she dreamed of living among animals, brought earthworms into her bedroom, and spent hours in her family's hen house.",
+    "why": "dreamed of 后面的 living among animals 直接交代童年愿望。among 强调生活在动物中间。",
+    "reject": {
+     "A": "赚钱是后来实现梦想的手段。",
+     "B": "她想了解的是动物。",
+     "D": "餐厅服务员是她后来做过的工作。"
+    }
+   },
+   {
+    "n": 3,
+    "stem": "Goodall was the first to observe that chimps ______.",
+    "options": {
+     "A": "lived in Africa",
+     "B": "made and used tools",
+     "C": "played in the jungle",
+     "D": "hunted animals in the natural world"
+    },
+    "a": "B",
+    "quote": "Goodall was also the first to observe that chimps made and used tools.",
+    "why": "observe 后的 that 引出观察到的现象，made 和 used 共用主语 chimps 和宾语 tools。",
+    "reject": {
+     "A": "非洲是研究地点。",
+     "C": "在丛林玩耍未被列为她的首次发现。",
+     "D": "定位句说的是工具的制作和使用。"
+    }
+   },
+   {
+    "n": 4,
+    "stem": "What did Goodall establish in 1965?",
+    "options": {
+     "A": "The Gombe National Park",
+     "B": "The Jane Goodall Institute",
+     "C": "The Roots & Shoots program",
+     "D": "The Gombe Stream Research Center"
+    },
+    "a": "D",
+    "quote": "She established the Gombe Stream Research Center in 1965 and earned a PhD in animal behavior in 1966.",
+    "why": "用 1965 定位，在同一句里找 established 的宾语，即贡贝溪研究中心。",
+    "reject": {
+     "A": "她到访的是公园，文中没有说由她创建。",
+     "B": "该研究所建于 1977 年。",
+     "C": "该项目始于 1991 年。"
+    }
+   },
+   {
+    "n": 5,
+    "stem": "Which of the following is NOT the focus of Goodall's work?",
+    "options": {
+     "A": "Chimps",
+     "B": "The planet",
+     "C": "Her hen house",
+     "D": "The habitat of chimps"
+    },
+    "a": "C",
+    "quote": "As a child she dreamed of living among animals, brought earthworms into her bedroom, and spent hours in her family's hen house. Her focus later expanded to protecting chimps, their habitat, and the planet.",
+    "why": "题干有 NOT。鸡舍出现在童年经历中，她后来工作的重点列在 protecting 后面。",
+    "reject": {
+     "A": "黑猩猩在保护对象之列。",
+     "B": "the planet 是明列的保护对象。",
+     "D": "their habitat 指黑猩猩的栖息地。"
+    }
+   }
+  ],
+  "topic": "珍·古道尔与黑猩猩"
+ },
+ {
+  "id": "r2",
+  "title": "阅读理解",
+  "paragraphs": [
+   "Artificial intelligence (AI) was one of the most talked-about technologies in 2025, and that isn't going to change in 2026. AI is a computer system that can perform tasks that usually require human intelligence. Although lots of AI apps and services are really helpful, it's important to realize that there are possible dangers with others.",
+   "That's why AI is the focus of this year's Safer Internet Day on 10 February – and the theme is \"Smart tech, safe choices – Exploring the safe and responsible use of AI\".",
+   "The annual event is organized by the UK Safer Internet Centre, and will involve thousands of schools, companies and websites coming together to help young people learn about how to safely use AI. \"It's important that young people have the skills and confidence to make safe choices when they are using smart technology,\" said Becca Cawthorne from Childnet, one of the charities behind the UK Safer Internet Centre.",
+   "For the 10 February event, the UK Safer Internet Centre has published some downloads with activities and quizzes for different age groups. Another activity encourages you to talk to a trusted adult (such as a teacher) about how to respond when AI is used in an unfriendly or harmful way. Cawthorne said, \"We are exploring the impact of AI on all of our lives, looking at how AI can be used for good, and giving advice and guidance that empowers people to use AI safely and responsibly.\"",
+   "The BBC will be joining in for Safer Internet Day too, with a \"live lesson\" on its CBBC channel and iPlayer streaming service on 10 February. The 30-minute stream will focus on how to stay safe when using AI services online."
+  ],
+  "questions": [
+   {
+    "n": 6,
+    "stem": "What was one of the most discussed technologies in 2025?",
+    "options": {
+     "A": "Computer use",
+     "B": "Service system",
+     "C": "Apps development",
+     "D": "Artificial intelligence"
+    },
+    "a": "D",
+    "quote": "Artificial intelligence (AI) was one of the most talked-about technologies in 2025, and that isn't going to change in 2026.",
+    "why": "most discussed 是 most talked-about 的同义替换，两处都指人工智能。",
+    "reject": {
+     "A": "计算机是解释 AI 的上位概念。",
+     "B": "没有把服务系统列作这个话题。",
+     "C": "apps 是举例提及的应用形式。"
+    }
+   },
+   {
+    "n": 7,
+    "stem": "What is the theme of Safer Internet Day this year?",
+    "options": {
+     "A": "Smart tech, safe choices",
+     "B": "Good ideas, possible change",
+     "C": "Important tasks, helpful skills",
+     "D": "Annual activities, different focus"
+    },
+    "a": "A",
+    "quote": "That's why AI is the focus of this year's Safer Internet Day on 10 February – and the theme is \"Smart tech, safe choices – Exploring the safe and responsible use of AI\".",
+    "why": "theme 后的引号直接给出活动主题，开头就是 Smart tech, safe choices。",
+    "reject": {
+     "B": "good ideas、possible change 没有出现在主题中。",
+     "C": "技能是后文提倡培养的能力。",
+     "D": "annual 说明频率，未概括主题。"
+    }
+   },
+   {
+    "n": 8,
+    "stem": "The annual event is organised to help young people learn about how to ______.",
+    "options": {
+     "A": "do quizzes",
+     "B": "give advice",
+     "C": "use AI safely",
+     "D": "run companies"
+    },
+    "a": "C",
+    "quote": "The annual event is organized by the UK Safer Internet Centre, and will involve thousands of schools, companies and websites coming together to help young people learn about how to safely use AI.",
+    "why": "to help young people learn about 后面写出目的，how to safely use AI 与 use AI safely 词序不同，意思相同。",
+    "reject": {
+     "A": "答题是活动的形式。",
+     "B": "给建议是组织者的举措。",
+     "D": "公司是参加方，不是培训内容。"
+    }
+   },
+   {
+    "n": 9,
+    "stem": "What does the underlined word \"empowers\" in Para. 4 mean?",
+    "options": {
+     "A": "Forces",
+     "B": "Enables",
+     "C": "Requires",
+     "D": "Encourages"
+    },
+    "a": "B",
+    "quote": "\"It's important that young people have the skills and confidence to make safe choices when they are using smart technology,\" said Becca Cawthorne from Childnet, one of the charities behind the UK Safer Internet Centre. Cawthorne said, \"We are exploring the impact of AI on all of our lives, looking at how AI can be used for good, and giving advice and guidance that empowers people to use AI safely and responsibly.\"",
+    "why": "建议和指导帮助人获得技能与信心，empower sb. to do 的重点是使人有能力做某事。",
+    "reject": {
+     "A": "force 有强迫意味。",
+     "C": "require 表示提出要求。",
+     "D": "encourage 强调鼓励，这里还包含使人具备行动能力。"
+    }
+   },
+   {
+    "n": 10,
+    "stem": "The BBC will be joining in for Safer Internet Day with ______.",
+    "options": {
+     "A": "an \"AI online\"",
+     "B": "a \"live lesson\"",
+     "C": "the \"CBBC website\"",
+     "D": "the \"responsible Childnet\""
+    },
+    "a": "B",
+    "quote": "The BBC will be joining in for Safer Internet Day too, with a \"live lesson\" on its CBBC channel and iPlayer streaming service on 10 February.",
+    "why": "with 引出 BBC 的参与方式，即提供一堂直播课。",
+    "reject": {
+     "A": "AI online 不是活动名称。",
+     "C": "CBBC 是播出渠道。",
+     "D": "Childnet 是慈善机构。"
+    }
+   }
+  ],
+  "topic": "青少年怎样安全使用人工智能"
+ },
+ {
+  "id": "r3",
+  "title": "阅读理解",
+  "paragraphs": [
+   "The Chinese New Year began on 17 February, 2026, and is being celebrated across the UK and the world. The festival is marked by colourful parades and dances, loud fireworks and families gathering to eat traditional food.",
+   "The date of the Chinese New Year depends on the arrival of a new Moon. It changes each year, but it is always between 21 January and 20 February. Before celebrations start, some people clean their houses and sweep away bad luck. People eat special food, such as dumplings, and nian gao (sweet rice cakes), and children often receive red envelopes filled with money, called hong bao, as a symbol of good luck for the year ahead.",
+   "This year is the Year of the Fire Horse, which symbolizes confidence and strength. It is based on the Chinese zodiac, a system in which each year is represented by one of 12 animals that repeat in a cycle. There are also five elements—wood, fire, earth, metal and water. The animal changes every year, the element every two years. The next five horse year will be in 60 years.",
+   "The celebrations for the Chinese New Year usually last for 15 days. In Manchester, England the city held its annual Chinese Dragon parade with red lanterns, dancers and a huge Chinese Dragon puppet carried through the streets. In Liverpool, England, lion dancers and another dragon puppet entertained crowds. Dragon dances are performed to welcome better times.",
+   "There are lots more celebrations planned across the UK. In London, they will take place on 22 February, including performances of Chinese pop music and dance. On 21 February, in Newport, Wales, people can try to make Chinese lanterns and do Chinese calligraphy (a traditional writing technique). In Edinburgh, there is a Chinese New Year on 21 February, with traditional food and fire horse artworks."
+  ],
+  "questions": [
+   {
+    "n": 11,
+    "stem": "The Chinese New Year is marked by all of the following EXCEPT ______.",
+    "options": {
+     "A": "huge animals",
+     "B": "loud fireworks",
+     "C": "traditional food",
+     "D": "colourful parades"
+    },
+    "a": "A",
+    "quote": "The festival is marked by colourful parades and dances, loud fireworks and families gathering to eat traditional food.",
+    "why": "EXCEPT 要找未列出的事物。文中描写龙形道具，并没有说有巨型动物参与。",
+    "reject": {
+     "B": "loud fireworks 在列举中。",
+     "C": "families gathering to eat traditional food 对应传统食物。",
+     "D": "colourful parades 是原句首项。"
+    }
+   },
+   {
+    "n": 12,
+    "stem": "What does the date of the Chinese New Year depend on?",
+    "options": {
+     "A": "The start of celebrations",
+     "B": "The gathering of a family",
+     "C": "The arrival of a new Moon",
+     "D": "The cycle of five elements"
+    },
+    "a": "C",
+    "quote": "The date of the Chinese New Year depends on the arrival of a new Moon.",
+    "why": "depends on 的宾语就是 the arrival of a new Moon，回答春节日期取决于什么。",
+    "reject": {
+     "A": "庆祝活动围绕日期安排。",
+     "B": "家庭团聚是庆祝方式。",
+     "D": "五行解释干支周期。"
+    }
+   },
+   {
+    "n": 13,
+    "stem": "What does the Year of the Fire Horse symbolizes?",
+    "options": {
+     "A": "Wood and water",
+     "B": "Luck and money",
+     "C": "Confidence and strength",
+     "D": "Lanterns and dances"
+    },
+    "a": "C",
+    "quote": "This year is the Year of the Fire Horse, which symbolizes confidence and strength.",
+    "why": "which 引导定语从句，补充说明火马年象征 confidence and strength。",
+    "reject": {
+     "A": "木、水是五行。",
+     "B": "好运与红包相联系。",
+     "D": "灯笼和舞蹈属于活动。"
+    }
+   },
+   {
+    "n": 14,
+    "stem": "How many days do the celebrations for the Chinese New Year usually last?",
+    "options": {
+     "A": "12",
+     "B": "15",
+     "C": "17",
+     "D": "21"
+    },
+    "a": "B",
+    "quote": "The celebrations for the Chinese New Year usually last for 15 days.",
+    "why": "last 在这里是动词“持续”，for 15 days 回答时长。",
+    "reject": {
+     "A": "12 对应生肖个数。",
+     "C": "17 是该年春节的二月日期。",
+     "D": "21 出现在多个活动的日期中。"
+    }
+   },
+   {
+    "n": 15,
+    "stem": "What can we learn about the Chinese New Year?",
+    "options": {
+     "A": "It is widely celebrated across the world.",
+     "B": "It is celebrated by doing calligraphy in London.",
+     "C": "There is a Chinese New Year market in Newport.",
+     "D": "There are performances of Chinese dance in Edinburgh."
+    },
+    "a": "A",
+    "quote": "The Chinese New Year began on 17 February, 2026, and is being celebrated across the UK and the world.",
+    "why": "首句从英国写到世界各地，后文列举英国不同城市的活动作为例子。",
+    "reject": {
+     "B": "书法活动在纽波特。",
+     "C": "纽波特写的是做灯笼和练书法。",
+     "D": "流行音乐与舞蹈表演写在伦敦一段。"
+    }
+   }
+  ],
+  "topic": "世界各地的春节庆祝活动"
+ },
+ {
+  "id": "r4",
+  "title": "阅读理解",
+  "paragraphs": [
+   "You make decisions every single day. They can be little things, like what you're going to eat for lunch and who you play with during break time. Sometimes, though, they are more serious, like which subjects to take or whether you want to be friends with a person and more. It can be hard to make decisions.",
+   "Why is making decisions difficult? Sometimes you have too many options, and trying to work through lots of different outcomes can feel overwhelming. Part of being able to make good decisions is also about having confidence in yourself and knowing what you want. So, having low self-confidence can play a part in finding it hard to make choices. Your friends and family are a big part of your life and it can be hard not to be influenced by their opinions when you're faced with a choice. How do you stop being influenced too much by people's opinions, and other things like the internet and social media? One way is to think about your personal identity (the different things that make you who you are) and values. By doing this, we are less likely to be influenced by other people's likes. Macaulay, an expert in psychology at the University of Derby in England. He also suggests that when making decisions, think about how the outcome will affect you and people around you. Although you shouldn't make a decision based on other people's demands, it's good to think about the bigger picture.",
+   "Everybody makes wrong decisions sometimes. That's OK. Learning to deal with the consequences of your choices is part of growing up—and anyway, very few decisions we make are permanent. If you're worried you've made the wrong choice, or you're finding it hard to make a decision, speak to an adult you trust."
+  ],
+  "questions": [
+   {
+    "n": 16,
+    "stem": "Which of the following is a more serious decision?",
+    "options": {
+     "A": "What to eat for lunch",
+     "B": "Which subjects to take",
+     "C": "Where to play every day",
+     "D": "Who to play with during break time"
+    },
+    "a": "B",
+    "quote": "They can be little things, like what you're going to eat for lunch and who you play with during break time. Sometimes, though, they are more serious, like which subjects to take or whether you want to be friends with a person and more.",
+    "why": "though 将日常小事引向更重要的选择。which subjects to take 是转折后所举的例子。",
+    "reject": {
+     "A": "午饭吃什么属于 little things。",
+     "C": "每天在哪里玩没有被举为重要决定。",
+     "D": "课间跟谁玩出现在小事的例子中。"
+    }
+   },
+   {
+    "n": 17,
+    "stem": "What does the underlined word \"options\" in Para. 2 mean?",
+    "options": {
+     "A": "Choices",
+     "B": "Decisions",
+     "C": "Opinions",
+     "D": "Outcomes"
+    },
+    "a": "A",
+    "quote": "Sometimes you have too many options, and trying to work through lots of different outcomes can feel overwhelming. So, having low self-confidence can play a part in finding it hard to make choices.",
+    "why": "这里先有许多 options，才需要比较结果并作选择。options 指可供选择的项目，即 choices。",
+    "reject": {
+     "B": "decisions 是比较以后作出的决定。",
+     "C": "opinions 是意见。",
+     "D": "outcomes 是各种选择可能带来的结果。"
+    }
+   },
+   {
+    "n": 18,
+    "stem": "What is one of the ways to stop being influenced too much?",
+    "options": {
+     "A": "To think about friends opinions",
+     "B": "To think about family's demands",
+     "C": "To think about your personal identity and values",
+     "D": "To think about things like the internet and social media"
+    },
+    "a": "C",
+    "quote": "How do you stop being influenced too much by people's opinions, and other things like the internet and social media? One way is to think about your personal identity (the different things that make you who you are) and values.",
+    "why": "问题问怎样少受影响，紧接着的 One way is to 给出方法，即考虑自己的身份认同与价值观。",
+    "reject": {
+     "A": "只想着朋友的看法容易受外界影响。",
+     "B": "文中提醒不要按别人的要求决定。",
+     "D": "网络和社交媒体是影响的来源。"
+    }
+   },
+   {
+    "n": 19,
+    "stem": "Learning to deal with the consequences of your choice is good for ______.",
+    "options": {
+     "A": "Growing up",
+     "B": "being serious",
+     "C": "being different",
+     "D": "finding a picture"
+    },
+    "a": "A",
+    "quote": "Learning to deal with the consequences of your choices is part of growing up—and anyway, very few decisions we make are permanent.",
+    "why": "主语是 Learning to deal with the consequences，谓语 is，表语 part of growing up 把这项学习和成长联系起来。",
+    "reject": {
+     "B": "serious 用来区分决定的重要程度。",
+     "C": "原文没有说承担后果使人变得不同。",
+     "D": "the bigger picture 指全局，并非寻找图片。"
+    }
+   },
+   {
+    "n": 20,
+    "stem": "Which of the following is the best title of the passage?",
+    "options": {
+     "A": "How to Be Trusted",
+     "B": "How to Be Confident",
+     "C": "How to Speak to an Adult",
+     "D": "How to Make Good Decisions"
+    },
+    "a": "D",
+    "quote": "It can be hard to make decisions. Part of being able to make good decisions is also about having confidence in yourself and knowing what you want. If you're worried you've made the wrong choice, or you're finding it hard to make a decision, speak to an adult you trust.",
+    "why": "全文从为什么难作决定谈起，接着给出摆脱干扰、衡量后果和寻求帮助的办法。D 能统领这些段落。",
+    "reject": {
+     "A": "赢得信任不是讨论对象。",
+     "B": "自信是作决定的一个因素。",
+     "C": "请成年人帮助只是末段的一条建议。"
+    }
+   }
+  ],
+  "topic": "怎样作出合适的决定"
+ },
+ {
+  "id": "gap",
+  "title": "七选五",
+  "topic": "如何增进家庭关系",
+  "paragraphs": [
+   "People in strong families feel connected. They are gradually happy with themselves and with each other. Parents meet their children's emotional, social and economic needs. Below are some ways families can strengthen their relationships.",
+   "{{21}} Families grow stronger when they show that they feel thankful for each other. Young parents probably help you every day. They might drive you places, give you an allowance, cook you meals or buy you clothes. You can also help them when they need it. A simple \"thank you\" can show others you notice their efforts.",
+   "{{22}} When your family supports you, it's easier to deal with problems. Knowing that your family believes in you means adding to your successes. It also makes a failure easier to handle. Show support for the people in your family. Take part in events that are important to them. Help them when they need it.",
+   "{{23}} When families talk about their thoughts and feelings they strengthen their relationships. Talking openly helps everyone deal with disagreements. It also helps develop trust and respect. Your discussions should not only focus on problems but on all topics important to your family.",
+   "{{24}} Speak to family members in a respectful tone of voice. Respect the privacy of family members. If the door to someone's room is closed, don't just open it. Knock first. Respect them too. Don't borrow items without permission.",
+   "{{25}} Your family has likely told you about rules that help you stay safe, such as when to be home or when you need permission to do an activity. Many families have rules about telephone television or computer use. Following the rules set by your parents helps build trust within your family."
+  ],
+  "options": {
+   "A": "Show respect",
+   "B": "Follow family rules",
+   "C": "Show responsibility",
+   "D": "Communicate effectively",
+   "E": "Show thanks for each other",
+   "F": "Spend quality time together",
+   "G": "Support other family members"
+  },
+  "questions": [
+   {
+    "n": 21,
+    "a": "E",
+    "quote": "A simple \"thank you\" can show others you notice their efforts.",
+    "why": "接送、做饭、买衣服都是前文列出的付出，本段要求家人及时表示感谢。thankful 和 thank you 都直指 E。",
+    "reject": {
+     "A": "A 指尊重他人，和第 24 空之后尊重隐私、使用礼貌语气等细节相合。",
+     "B": "B 针对家庭规则，第 25 空列举了归家时间、电子设备使用等规定。",
+     "C": "C 泛指承担责任，文中没有一段专讲分工或个人应尽的责任。",
+     "D": "D 概括沟通方式，能统领第 23 空关于公开交谈、化解分歧的内容。",
+     "F": "F 建议共度有质量的时间，文章没有围绕一起度过多长时间、做何活动来展开一段。",
+     "G": "G 表示支持家庭成员，第 22 空举的是面对成败、参加重要活动时给予支持。"
+    }
+   },
+   {
+    "n": 22,
+    "a": "G",
+    "quote": "When your family supports you, it's easier to deal with problems.",
+    "why": "家人支持你能帮你面对问题，接着作者要求你也参加对家人重要的活动、在他们需要时帮忙。G 概括了这种相互支持。",
+    "reject": {
+     "A": "A 指尊重他人，和第 24 空之后尊重隐私、使用礼貌语气等细节相合。",
+     "B": "B 针对家庭规则，第 25 空列举了归家时间、电子设备使用等规定。",
+     "C": "C 泛指承担责任，文中没有一段专讲分工或个人应尽的责任。",
+     "D": "D 概括沟通方式，能统领第 23 空关于公开交谈、化解分歧的内容。",
+     "E": "E 说互相致谢，与第 21 空反复出现的 thankful 和 thank you 相连。",
+     "F": "F 建议共度有质量的时间，文章没有围绕一起度过多长时间、做何活动来展开一段。"
+    }
+   },
+   {
+    "n": 23,
+    "a": "D",
+    "quote": "Talking openly helps everyone deal with disagreements.",
+    "why": "全段围绕谈出想法和感受、处理分歧、讨论重要话题。D 的 communicate 把这些具体行为概括为有效沟通。",
+    "reject": {
+     "A": "A 指尊重他人，和第 24 空之后尊重隐私、使用礼貌语气等细节相合。",
+     "B": "B 针对家庭规则，第 25 空列举了归家时间、电子设备使用等规定。",
+     "C": "C 泛指承担责任，文中没有一段专讲分工或个人应尽的责任。",
+     "E": "E 说互相致谢，与第 21 空反复出现的 thankful 和 thank you 相连。",
+     "F": "F 建议共度有质量的时间，文章没有围绕一起度过多长时间、做何活动来展开一段。",
+     "G": "G 表示支持家庭成员，第 22 空举的是面对成败、参加重要活动时给予支持。"
+    }
+   },
+   {
+    "n": 24,
+    "a": "A",
+    "quote": "Respect the privacy of family members.",
+    "why": "说话语气、先敲门、借东西先征得同意，是尊重言语、隐私和物品边界的三个例子。A 涵盖三者。",
+    "reject": {
+     "B": "B 针对家庭规则，第 25 空列举了归家时间、电子设备使用等规定。",
+     "C": "C 泛指承担责任，文中没有一段专讲分工或个人应尽的责任。",
+     "D": "D 概括沟通方式，能统领第 23 空关于公开交谈、化解分歧的内容。",
+     "E": "E 说互相致谢，与第 21 空反复出现的 thankful 和 thank you 相连。",
+     "F": "F 建议共度有质量的时间，文章没有围绕一起度过多长时间、做何活动来展开一段。",
+     "G": "G 表示支持家庭成员，第 22 空举的是面对成败、参加重要活动时给予支持。"
+    }
+   },
+   {
+    "n": 25,
+    "a": "B",
+    "quote": "Following the rules set by your parents helps build trust within your family.",
+    "why": "回家时间、参加活动要先请示、电话和电脑的使用都是家庭规则的例子。结尾直接提出遵守规则有助于建立信任，所以选 B。",
+    "reject": {
+     "A": "A 指尊重他人，和第 24 空之后尊重隐私、使用礼貌语气等细节相合。",
+     "C": "C 泛指承担责任，文中没有一段专讲分工或个人应尽的责任。",
+     "D": "D 概括沟通方式，能统领第 23 空关于公开交谈、化解分歧的内容。",
+     "E": "E 说互相致谢，与第 21 空反复出现的 thankful 和 thank you 相连。",
+     "F": "F 建议共度有质量的时间，文章没有围绕一起度过多长时间、做何活动来展开一段。",
+     "G": "G 表示支持家庭成员，第 22 空举的是面对成败、参加重要活动时给予支持。"
+    }
+   }
+  ]
+ },
+ {
+  "id": "bank",
+  "title": "选词填空",
+  "topic": "新学期开学前的准备",
+  "paragraphs": [
+   "Although it's fun to see classmates after the summer holidays, the {{26}} of being back in a routine can be a bit daunting—and it's no different for teachers. Sandie Andrews, head {{27}} at Penwortham Primary School in London, says that teachers {{28}} have dreams about returning to school. Despite the occasional strange dream, Andrews {{29}} forward to the new term. \"It's exciting to think about the year {{30}} and all the fun events that we've planned,\" she says.",
+   "A lot of the {{31}} for the new school year is done during the final term of the previous school year. For Andrews, this involves lots of jobs, including organizing the school diary and updating school policies. The day before children are back at school, Andrews and her staff return for final preparations and get {{32}} for a big staff lunch.",
+   "Andrews' top tips for children returning to school include getting into a good routine the week before by going to bed early and {{33}} up early. Meeting friends to reconnect before school starts or arranging to walk to school with them on the first day also helps with nerves. Having a good attitude is important too. \"Be {{34}} about it,\" she says. \"It's an opportunity for a new and {{35}} start.\""
+  ],
+  "options": {
+   "A": "looks",
+   "B": "often",
+   "C": "hope",
+   "D": "boring",
+   "E": "preparation",
+   "F": "positive",
+   "G": "together",
+   "H": "idea",
+   "I": "carefully",
+   "J": "waking",
+   "K": "texts",
+   "L": "fresh",
+   "M": "teacher",
+   "N": "ahead",
+   "O": "thinks"
+  },
+  "questions": [
+   {
+    "n": 26,
+    "a": "H",
+    "quote": "Although it's fun to see classmates after the summer holidays, the idea of being back in a routine can be a bit daunting—and it's no different for teachers.",
+    "why": "主句的主语是 the … of being back in a routine，谓语是 can be。空处要名词来统领“重返固定作息”这一想法，the idea of doing sth. 即“一想到做某事”。",
+    "reject": {
+     "C": "hope of 表示对某事的期待；后面的 daunting 突出令人犯怵的感觉，因此 idea 更合适。"
+    }
+   },
+   {
+    "n": 27,
+    "a": "M",
+    "quote": "Sandie Andrews, head teacher at Penwortham Primary School in London, says that teachers often have dreams about returning to school.",
+    "why": "整句主干是 Sandie Andrews says …。两逗号间说明她的身份，head … at … Primary School 中缺职位名词。head teacher 是英式英语中的“校长”。",
+    "reject": {
+     "E": "preparation 是准备工作，不能给人作职位名称。"
+    }
+   },
+   {
+    "n": 28,
+    "a": "B",
+    "quote": "Sandie Andrews, head teacher at Penwortham Primary School in London, says that teachers often have dreams about returning to school.",
+    "why": "that 从句的主语是 teachers，谓语是 have dreams，空处需修饰 have 的副词。重点是这种梦常出现，所以选表示频率的 often。",
+    "reject": {
+     "I": "carefully 说做事的方式，做梦不是可以小心进行的行为。"
+    }
+   },
+   {
+    "n": 29,
+    "a": "A",
+    "quote": "Despite the occasional strange dream, Andrews looks forward to the new term.",
+    "why": "Andrews 是单数主语，后面的 forward to the new term 缺搭配中的动词。一般现在时第三人称单数的 looks 组成 looks forward to，表示期待新学期。",
+    "reject": {
+     "O": "thinks 也合主谓一致，但不能和 forward to 搭配表示期待。"
+    }
+   },
+   {
+    "n": 30,
+    "a": "N",
+    "quote": "\"It's exciting to think about the year ahead and all the fun events that we've planned,\" she says.",
+    "why": "It's exciting to think … 的重点在 think about 后的两个并列对象，即新学年和已计划的活动。空在 the year 后作后置修饰语，the year ahead 表示接下来的一年。",
+    "reject": {
+     "G": "together 表共同，不能像 ahead 一样界定将要到来的时间。"
+    }
+   },
+   {
+    "n": 31,
+    "a": "E",
+    "quote": "A lot of the preparation for the new school year is done during the final term of the previous school year.",
+    "why": "主语 A lot of the … 后接单数谓语 is done，for the new school year 说明工作的目的。制定校历、更新规定都属于不可数名词 preparation 表示的准备工作。",
+    "reject": {
+     "K": "texts 为复数，且文中没有说这些工作是在编写课文或短信。"
+    }
+   },
+   {
+    "n": 32,
+    "a": "G",
+    "quote": "The day before children are back at school, Andrews and her staff return for final preparations and get together for a big staff lunch.",
+    "why": "Andrews and her staff 作主语，return 与 get 并列。for a big staff lunch 说明聚到一起的缘由，get together 表示聚会，空处为副词 together。",
+    "reject": {
+     "N": "get ahead 表示取得进展或领先，不能表达教职工一起吃午餐。"
+    }
+   },
+   {
+    "n": 33,
+    "a": "J",
+    "quote": "Andrews' top tips for children returning to school include getting into a good routine the week before by going to bed early and waking up early.",
+    "why": "主语是 Andrews’ top tips，谓语 include；by 后并列两个习惯。前面是 going to bed early，and 后也要用动名词，waking up early 与早睡并列成“早睡早起”。",
+    "reject": {
+     "A": "looks 是限定动词，既不与 going 平行，也不能构成“醒来”。"
+    }
+   },
+   {
+    "n": 34,
+    "a": "F",
+    "quote": "\"Be positive about it,\" she says.",
+    "why": "祈使句省去主语 you，be 后要表语形容词。上句已经提出 good attitude，be positive about it 就是以积极心态面对返校。",
+    "reject": {
+     "D": "boring 是“令人厌烦的”，既不符合前文的 good attitude，也不是 be … about it 的合适建议。"
+    }
+   },
+   {
+    "n": 35,
+    "a": "L",
+    "quote": "\"It's an opportunity for a new and fresh start.\"",
+    "why": "It’s an opportunity 是主干，for a new and … start 中两个形容词由 and 并列修饰 start。a fresh start 表重新开始，正好呼应作者对新学期的期待。",
+    "reject": {
+     "D": "boring 的意思是乏味的，会让末句变成对新开始的消极评价。"
+    }
+   }
+  ]
+ },
+ {
+  "id": "cloze",
+  "title": "完形填空",
+  "topic": "艺术活动怎样影响身体健康",
+  "paragraphs": [
+   "Activities such as singing, dancing and reading {{36}} make you feel good, but did you know they can {{37}} help your health too? For several years, studies have {{38}} that the arts, creative activities that {{39}} music, painting and performing, can improve health. {{40}}, the technology that researchers used for the studies meant that they didn't know how these {{41}} actually change people's bodies.",
+   "New technology has made {{42}} possible for scientists to measure hundreds {{43}} proteins in the body. Proteins are complex chemicals {{44}} do lots of different jobs. For example, one {{45}} of protein transports oxygen from the lungs {{46}} other parts of the body. A team from University College London studied blood {{47}} from about 600 UK adults to find out {{48}} their level of involvement in the arts affected 184 different proteins.",
+   "The team discovered that the more people engaged {{49}} the arts, the more it affected the levels of 18 different proteins. The researchers found that people who {{50}} part in more arts activities had a {{51}} risk of conditions such as heart {{52}} and depression. They showed that this risk was {{53}} to changes in the levels of the 18 different proteins that help look {{54}} the body. Some of the proteins, for example, keep brain cells {{55}}, but more research is needed."
+  ],
+  "questions": [
+   {
+    "n": 36,
+    "options": {
+     "A": "can",
+     "B": "must",
+     "C": "need",
+     "D": "should"
+    },
+    "a": "A",
+    "why": "主语是 Activities，such as … 列举活动，make 是动词原形。作者介绍唱歌、跳舞等活动能够使人心情愉快，表达通常具有的作用用 can。"
+   },
+   {
+    "n": 37,
+    "options": {
+     "A": "hardly",
+     "B": "kindly",
+     "C": "honestly",
+     "D": "actually"
+    },
+    "a": "D",
+    "why": "did you know 后面是 they can … help your health，主谓齐全，空处填副词。too 提示另一个令人意外的好处，actually 强调「确实还能有益于健康」。"
+   },
+   {
+    "n": 38,
+    "options": {
+     "A": "found",
+     "B": "decided",
+     "C": "believed",
+     "D": "promised"
+    },
+    "a": "A",
+    "why": "主语 studies，have 后接过去分词，that 引出研究得出的结果。研究「发现」艺术活动可改善健康，搭配为 studies have found that …。"
+   },
+   {
+    "n": 39,
+    "options": {
+     "A": "play",
+     "B": "record",
+     "C": "include",
+     "D": "download"
+    },
+    "a": "C",
+    "why": "主句里的 the arts 是研究发现从句的主语，creative activities 是同位语。其后的 that 作定语从句主语，music、painting 和 performing 是所包含的例子，所以用 include。"
+   },
+   {
+    "n": 40,
+    "options": {
+     "A": "Besides",
+     "B": "However",
+     "C": "Therefore",
+     "D": "Meanwhile"
+    },
+    "a": "B",
+    "why": "过去的研究已经发现有益效果，下一句主语 the technology、谓语 meant，却说明当时的技术无法解释体内具体变化。用 However 表示已有发现与研究局限的转折。"
+   },
+   {
+    "n": 41,
+    "options": {
+     "A": "plans",
+     "B": "programs",
+     "C": "movements",
+     "D": "activities"
+    },
+    "a": "D",
+    "why": "从句主语是 these …，谓语是 change。these 回指上文明确列出的唱歌、作画、表演等 creative activities，填 activities。"
+   },
+   {
+    "n": 42,
+    "options": {
+     "A": "it",
+     "B": "this",
+     "C": "these",
+     "D": "those"
+    },
+    "a": "A",
+    "why": "主语 New technology，谓语 has made，possible 作宾补。真正变得可行的是 for scientists to measure …，不定式较长并后置，所以在 made 后先用形式宾语 it。"
+   },
+   {
+    "n": 43,
+    "options": {
+     "A": "on",
+     "B": "at",
+     "C": "of",
+     "D": "in"
+    },
+    "a": "C",
+    "why": "主语仍是 New technology，后面的不定式里 measure 要接被测量的蛋白质。hundreds 后接名词表示不确切的数量，用 hundreds of proteins。"
+   },
+   {
+    "n": 44,
+    "options": {
+     "A": "who",
+     "B": "that",
+     "C": "whom",
+     "D": "whose"
+    },
+    "a": "B",
+    "why": "主句是 Proteins are complex chemicals，后面的从句 do lots of … 缺主语。先行词 chemicals 是物，用关系代词 that 指代这些化学物质。"
+   },
+   {
+    "n": 45,
+    "options": {
+     "A": "bit",
+     "B": "type",
+     "C": "piece",
+     "D": "number"
+    },
+    "a": "B",
+    "why": "主语 one … of protein，谓语 transports，说明有一类蛋白质承担特定任务。one type of protein 是「一种蛋白质」，与上句多种不同作用相呼应。"
+   },
+   {
+    "n": 46,
+    "options": {
+     "A": "to",
+     "B": "about",
+     "C": "across",
+     "D": "towards"
+    },
+    "a": "A",
+    "why": "主语是 one type of protein，谓语 transports，oxygen 为宾语。起点已用 from the lungs 标出，终点要接 to other parts，组成 from … to …。"
+   },
+   {
+    "n": 47,
+    "options": {
+     "A": "banks",
+     "B": "groups",
+     "C": "relations",
+     "D": "samples"
+    },
+    "a": "D",
+    "why": "主语 A team，谓语 studied，宾语是 blood … from about 600 UK adults。研究人员要逐份测量不同蛋白质，取自受试者的是血液样本 samples。"
+   },
+   {
+    "n": 48,
+    "options": {
+     "A": "how",
+     "B": "what",
+     "C": "when",
+     "D": "where"
+    },
+    "a": "A",
+    "why": "to find out 后接从句，主语 their level of involvement，谓语 affected，184 different proteins 已作宾语。研究的是参与程度「怎样」影响蛋白质，用 how 作方式状语。"
+   },
+   {
+    "n": 49,
+    "options": {
+     "A": "as",
+     "B": "with",
+     "C": "into",
+     "D": "through"
+    },
+    "a": "B",
+    "why": "主语 people，谓语 engaged，空后是 the arts。engage with the arts 在此指接触并参与艺术。前后两个 the more … 搭成「越……越……」。"
+   },
+   {
+    "n": 50,
+    "options": {
+     "A": "bad",
+     "B": "put",
+     "C": "took",
+     "D": "carried"
+    },
+    "a": "C",
+    "why": "people 后 who 引导定语从句并作主语，空处需谓语，后面已有 part in。take part in 是「参加」，语境叙述研究中参与者的活动，用过去式 took。"
+   },
+   {
+    "n": 51,
+    "options": {
+     "A": "lower",
+     "B": "better",
+     "C": "faster",
+     "D": "further"
+    },
+    "a": "A",
+    "why": "主句是 people … had a … risk。空处需用于比较风险水平的形容词，文章一直在讨论艺术活动的好处，故应是患病风险较低 lower。"
+   },
+   {
+    "n": 52,
+    "options": {
+     "A": "beat",
+     "B": "rate",
+     "C": "muscle",
+     "D": "disease"
+    },
+    "a": "D",
+    "why": "such as 后列举 conditions「疾病」，其中一项是 depression，另一项应是疾病名。heart disease 是心脏病，heart rate 则是心率，不属于疾病名称。"
+   },
+   {
+    "n": 53,
+    "options": {
+     "A": "connect",
+     "B": "connected",
+     "C": "to connect",
+     "D": "connecting"
+    },
+    "a": "B",
+    "why": "从句主语 this risk，was 后接与 to changes 搭配的形式。be connected to … 表示二者存在联系。这里说研究发现关联，语气没有把蛋白质变化说成唯一病因。"
+   },
+   {
+    "n": 54,
+    "options": {
+     "A": "for",
+     "B": "above",
+     "C": "after",
+     "D": "within"
+    },
+    "a": "C",
+    "why": "定语从句中 that 指 proteins，help 后的 look … the body 表示它们发挥的作用。look after 表「照顾、维护」，可理解为有助于维持身体健康。"
+   },
+   {
+    "n": 55,
+    "options": {
+     "A": "crazy",
+     "B": "happy",
+     "C": "wealthy",
+     "D": "healthy"
+    },
+    "a": "D",
+    "why": "主语 Some of the proteins，谓语 keep，brain cells 作宾语。keep 后面要用形容词作宾补说明细胞保持何种状态，healthy 表示健康、功能正常。"
+   }
+  ]
+ },
+ {
+  "id": "short",
+  "title": "简答题",
+  "topic": "第 56—60 题",
+  "paragraphs": [],
+  "questions": [],
+  "note": "汇编在第 55 题后直接接第 61 题，第 56—60 题原文暂缺。"
+ },
+ {
+  "id": "c2e",
+  "title": "汉译英",
+  "topic": "校园与假期",
+  "paragraphs": [],
+  "questions": [
+   {
+    "n": 61,
+    "stem": "The song ____________________ (是两位老师写的).",
+    "answerText": "The song was written by two teachers.",
+    "fill": "was written by two teachers",
+    "why": "主语 The song 是被创作的对象。写歌是已经完成的事，用一般过去时被动 was written，by 引出创作者。",
+    "mapping": [
+     [
+      "是……写的",
+      "was written",
+      "单数主语加被动谓语"
+     ],
+     [
+      "两位老师",
+      "by two teachers",
+      "动作的执行者"
+     ]
+    ]
+   },
+   {
+    "n": 62,
+    "stem": "They greeted me ____________________ (我一到教室).",
+    "answerText": "They greeted me as soon as I arrived at the classroom.",
+    "fill": "as soon as I arrived at the classroom",
+    "why": "They greeted me 是主句。用 as soon as 连接紧随其后的动作，arrive at 表示到达具体地点，与 greeted 一样用过去时。",
+    "mapping": [
+     [
+      "一……就",
+      "as soon as",
+      "引出时间从句"
+     ],
+     [
+      "我到",
+      "I arrived at",
+      "从句主谓"
+     ],
+     [
+      "教室",
+      "the classroom",
+      "到达的具体地点"
+     ]
+    ]
+   },
+   {
+    "n": 63,
+    "stem": "____________________ (练习越多), the better you will be.",
+    "answerText": "The more you practice, the better you will be.",
+    "fill": "The more you practice",
+    "why": "后半句是 the better you will be，前面配 the more 引出练习量。这里说一般规律，practice 用一般现在时。",
+    "mapping": [
+     [
+      "越多",
+      "The more",
+      "第一组比较级提前"
+     ],
+     [
+      "你练习",
+      "you practice",
+      "主语和谓语"
+     ]
+    ]
+   },
+   {
+    "n": 64,
+    "stem": "____________________ (记笔记的学生) can remember the information better.",
+    "answerText": "Students who take notes can remember the information better.",
+    "fill": "Students who take notes",
+    "why": "can 前缺主语。先写中心名词 Students，再用 who 指学生，引导说明他们记笔记的定语从句。",
+    "mapping": [
+     [
+      "学生",
+      "Students",
+      "主句主语"
+     ],
+     [
+      "记笔记的",
+      "who take notes",
+      "后置定语，take 与复数先行词呼应"
+     ]
+    ]
+   },
+   {
+    "n": 65,
+    "stem": "The long summer holidays are a great time ____________________ (尝试做不同的事情).",
+    "answerText": "The long summer holidays are a great time to try doing different things.",
+    "fill": "to try doing different things",
+    "why": "主句已经说明假期是 a great time。后面用 to try 修饰 time，try doing 表示尝试体验某种做法。",
+    "mapping": [
+     [
+      "尝试",
+      "to try",
+      "不定式说明这段时间适合做什么"
+     ],
+     [
+      "做不同的事情",
+      "doing different things",
+      "try 的宾语"
+     ]
+    ]
+   }
+  ],
+  "directions": "把括号内的中文译成英语，补全句子。"
+ },
+ {
+  "id": "e2c",
+  "title": "英译汉",
+  "topic": "从母亲身上学到的事",
+  "paragraphs": [
+   "In honour of Mother's Day, we asked readers to share what they have learned from one of life's most influential teachers.",
+   "66. I'm the youngest of six children. When I was four, my dad suffered a work accident that left him disabled, so my mom had to take care of him, too. My father's family wanted to separate us kids into the care of different uncles. But my mom told him that, she would support us. She had never worked before, but she found a job and was able to keep a roof over our heads, provide food and send us to school.",
+   "So even at age four, I had great admiration for my mother's hard-working attitude. 67. When she got home from work, she would play with us outside. We played with a ball, we looked at the sky and the stars, and she always answered our questions. I never heard her say that she was tired; she only wanted to see us happy. 68. I thank my mom because she never gave up.",
+   "——Marisol Martinez Solano, Mexico City",
+   "69. When I was a self-centered teenager, my mother, Helen, would tell me that we don't get points in life for being beautiful or intelligent, because those are traits we are born with. She's say, \"You only get points for being kind, because that is something you have to work at and choose to be!\" I needed to hear that.",
+   "——Lise D'amours, Casselman, Ont.",
+   "My mom was the most generous, loving person. If she knew of someone who was sick or dealing with hard times, she immediately prepared food for them. Now I do the same for my loved ones. My brother just went into surgery, and I made the family meals to get them through the week.",
+   "70. It brings me so much joy to know that I'm helping.",
+   "——Barb Kniel, St. Albert, Abta."
+  ],
+  "questions": [
+   {
+    "n": 66,
+    "stem": "I'm the youngest of six children.",
+    "answerText": "我们六个孩子中，我是最小的。",
+    "why": "the youngest 是最高级，of six children 划定比较范围。可先译出这个范围，再说说话者在其中排第几。",
+    "mapping": [
+     [
+      "of six children",
+      "在我们六个孩子中",
+      "比较范围"
+     ],
+     [
+      "I’m the youngest",
+      "我是最小的",
+      "主系表"
+     ]
+    ]
+   },
+   {
+    "n": 67,
+    "stem": "When she got home from work, she would play with us outside.",
+    "answerText": "妈妈下班回到家，就会到屋外陪我们玩。",
+    "why": "When 从句交代时间，she 指母亲。would 在回忆往事时表示过去经常做某事，outside 说明玩耍的地点。",
+    "mapping": [
+     [
+      "When she got home from work",
+      "妈妈下班回到家",
+      "时间从句"
+     ],
+     [
+      "she would play with us",
+      "她就会陪我们玩",
+      "过去习惯"
+     ],
+     [
+      "outside",
+      "在屋外",
+      "地点"
+     ]
+    ]
+   },
+   {
+    "n": 68,
+    "stem": "I thank my mom because she never gave up.",
+    "answerText": "我感谢妈妈，因为她从未放弃。",
+    "why": "主干 I thank my mom 先表达感情。because 引出原因，never 加过去式 gave，表示在过去从来没有放弃。",
+    "mapping": [
+     [
+      "I thank my mom",
+      "我感谢妈妈",
+      "主谓宾"
+     ],
+     [
+      "because she never gave up",
+      "因为她从未放弃",
+      "原因从句"
+     ]
+    ]
+   },
+   {
+    "n": 69,
+    "stem": "When I was a self-centered teenager, my mother, Helen, would tell me that we don't get points in life for being beautiful or intelligent, because those are traits we are born with.",
+    "answerText": "我十几岁时凡事都以自己为中心。那时，母亲海伦常告诉我，人在生活中不会因为漂亮或聪明就赢得赞许，因为这些都是与生俱来的特质。",
+    "why": "把 When 引出的成长阶段单独译出，再译母亲常说的话。would tell 表示过去的习惯。that 引出她的话，because 说明理由，we are born with 修饰 traits。",
+    "mapping": [
+     [
+      "When I was a self-centered teenager",
+      "我十几岁时凡事都以自己为中心",
+      "时间背景"
+     ],
+     [
+      "my mother, Helen, would tell me",
+      "母亲海伦常告诉我",
+      "同位语与过去习惯"
+     ],
+     [
+      "we don't get points in life for being beautiful or intelligent",
+      "人不会因为漂亮或聪明就赢得赞许",
+      "话语内容，get points 按语境意译"
+     ],
+     [
+      "because those are traits we are born with",
+      "因为这些是与生俱来的特质",
+      "原因和定语"
+     ]
+    ]
+   },
+   {
+    "n": 70,
+    "stem": "It brings me so much joy to know that I'm helping.",
+    "answerText": "知道自己帮上了忙，我感到特别开心。",
+    "why": "It 是形式主语，把真正带来快乐的事 to know … 提到中文句首。that I’m helping 交代知道的内容。",
+    "mapping": [
+     [
+      "to know that I’m helping",
+      "知道自己帮上了忙",
+      "真正的主语"
+     ],
+     [
+      "It brings me so much joy",
+      "我感到特别开心",
+      "把“带给我快乐”换成自然的中文语序"
+     ]
+    ]
+   }
+  ],
+  "directions": "结合文章上下文，将第 66—70 题对应的英文译成中文。"
+ },
+ {
+  "id": "writing",
+  "title": "写作",
+  "topic": "我怎么看睡前阅读",
+  "essayTitle": "My View on Bedtime Reading",
+  "prompt": [
+   "Directions: For this part, you are allowed 30 minutes to write a composition on the topic My View on Bedtime Reading. You should write about 120 words following the Chinese outline given below.",
+   "71. (1) 现在有越来越多的人喜欢睡前在手机上刷短视频，也有很多人喜欢在睡前阅读。有些人认为睡前阅读可以使他们放松，更好的入眠；也有人认为睡前阅读让人兴奋，难以入睡。",
+   "(2) 你的观点。"
+  ],
+  "plan": [
+   {
+    "title": "把争论说完整",
+    "body": "睡前刷短视频与读书是题目给出的生活背景。接着要提到看书的两种体验，有人感到放松，有人看得太投入反而睡不着。"
+   },
+   {
+    "title": "用两次体验解释看法",
+    "body": "选一篇能在几分钟内读完的随笔和一部悬念很强的小说，通过自己合书时的不同反应说明材料选择为什么重要。"
+   },
+   {
+    "title": "让观点可以实行",
+    "body": "用“选哪种书、读到哪里停、手机放在哪里”说明自己的习惯。这样既有个人立场，也能解释这种做法为何适合自己。"
+   }
+  ],
+  "model": [
+   [
+    {
+     "en": "Some students watch short videos before bed, while others reach for a book.",
+     "zh": "有些学生睡前刷短视频，另一些人则伸手拿起一本书。",
+     "analysis": "Some students 与 others 分别作两个分句的主语，while 用来对照两种习惯。reach for 指伸手去拿。"
+    },
+    {
+     "en": "Reading can be relaxing, although a good story sometimes keeps us awake longer than we intended.",
+     "zh": "阅读可以让人放松，不过一个引人入胜的故事有时也会让人比原先打算的醒得更久。",
+     "analysis": "主句 Reading can be relaxing，although 引出另一种体验。keep us awake 中 awake 是宾补，than 引出时间长短的比较。"
+    }
+   ],
+   [
+    {
+     "en": "I discovered the difference one evening when I took a mystery novel to bed.",
+     "zh": "有一天晚上，我带着一本推理小说上床，这才体会到两者的差别。",
+     "analysis": "主干是 I discovered the difference。when 从句修饰 one evening，说明这是一个怎样的晚上。"
+    },
+    {
+     "en": "Every chapter ended with a new question, and I was still reading when the clock struck midnight.",
+     "zh": "每一章结尾都有一个新疑问，钟敲午夜时我还在读。",
+     "analysis": "and 连接两个分句。end with 表示以……结尾，was still reading 写午夜钟响时仍在持续的动作。"
+    },
+    {
+     "en": "Now I keep a book of short travel essays beside my pillow.",
+     "zh": "如今，我会在枕边放一本旅行短文集。",
+     "analysis": "主语 I，谓语 keep，宾语 a book of short travel essays。beside my pillow 作地点状语，Now 表示习惯已经改变。"
+    },
+    {
+     "en": "Each essay takes only a few minutes and gives me a natural place to stop.",
+     "zh": "每篇短文读起来只要几分钟，读完就有一个自然的停顿处。",
+     "analysis": "Each essay 是单数主语，takes 和 gives 是并列谓语。to stop 修饰 place，表示适合停下来的地方。"
+    }
+   ],
+   [
+    {
+     "en": "For me, bedtime reading works best when I choose something quiet and leave my phone across the room.",
+     "zh": "对我来说，选一篇平静的文字，再把手机放到房间另一头，睡前阅读的效果最好。",
+     "analysis": "主干 bedtime reading works best。when 从句里 choose 和 leave 共用主语 I。quiet 后置修饰 something。"
+    },
+    {
+     "en": "I can finish a page, put the book down and turn out the light without searching for the next video.",
+     "zh": "我可以读完一页，放下书，关灯休息，也不会再去找下一条视频。",
+     "analysis": "三个动词 finish、put 和 turn 共用 can，交代一连串动作。without 后接 searching，说明睡前少了什么干扰。"
+    }
+   ]
+  ]
+ }
+]

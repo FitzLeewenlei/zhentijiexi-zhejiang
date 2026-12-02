@@ -1,0 +1,96 @@
+body {font-size:16px}
+.topbar {position:fixed;inset:0 0 auto;background:white;backdrop-filter:none}
+body {padding-top:var(--bar-height)}
+main {max-width:1120px;padding-top:26px;padding-bottom:24px}
+.sidebar-year label,.sidebar-section-label {font-size:13px;color:#626269}
+.select-wrap select,.reading-subnav-label,.section-tabs a {font-size:14px}
+.type-short {background:#DAE8FB;color:#234D80}
+.type-integrated {background:#FFE9D8;color:#753F22}
+.type-nav {gap:8px}
+.type-link {min-height:47px}
+.study-sidebar {padding-top:23px}
+.sidebar-year {margin-bottom:20px}
+.reading-subnav-topic {font-size:12px}
+.section-tabs {gap:26px}
+.brand-name {line-height:1.3}
+.word-bank {gap:12px 14px}
+.article {line-height:1.95}
+.article p+p {margin-top:.88em}
+.answer-word {margin:0 .05em}
+.question-index {min-width:1.6em;font-size:20px}
+.section-heading {padding:30px 0 15px}
+.section-anchor {scroll-margin-top:calc(var(--bar-height) + 16px)}
+.sentence-card {content-visibility:auto;contain-intrinsic-size:auto 76px}
+.sentence-no {font-size:14px;color:#8164A2;font-variant-numeric:tabular-nums;align-self:flex-start;padding-top:.4em}
+.sentence-line {font:19px/1.65 Georgia,"Times New Roman",serif;flex:1;min-width:0}
+.sentence-card>summary {align-items:baseline}
+.grammar-content {padding-top:20px}.grammar-content>p {line-height:1.9}
+.annotated-sentence {gap:13px 10px}
+.syntax-words {display:block;line-height:1.7;white-space:normal}
+.syntax-label {font-size:12px}.token-pos {font-size:10px}
+.translation>span {font-size:12px}.translation>p {font-size:16px}
+.choice-option {cursor:default}
+.comprehension-question {padding:22px 26px}
+.comprehension-options {padding-left:0}
+.comprehension-question-heading {gap:4px}
+.bank-item {min-width:0}.bank-item>span+span {overflow-wrap:anywhere}
+.key-grid {display:grid;gap:12px}
+.key-row {border:1px solid var(--line);background:white;border-radius:15px;overflow:hidden}
+.key-row>summary {padding:16px 20px;list-style:none;cursor:pointer;display:flex;align-items:baseline;gap:14px}
+.key-row>summary::-webkit-details-marker{display:none}
+.key-row>summary svg {margin-left:auto;align-self:center;width:16px;height:16px}
+.key-row[open]>summary svg {transform:rotate(180deg)}
+.key-row .key-n {color:#8164A2;font-size:14px;font-variant-numeric:tabular-nums}
+.key-word {color:var(--red);font:600 19px/1.5 Georgia,serif}
+.key-body {padding:0 22px 23px;border-top:1px solid var(--line)}
+.explanation h3 {font-size:15px;margin:19px 0 8px}.explanation>p,.reason-list p,.editor-note,.plan-card p {font-size:16px;line-height:1.85}
+.explanation blockquote {margin:0;background:#F5F3FA;border-radius:10px;padding:12px 16px;font:18px/1.8 Georgia,"Microsoft YaHei",serif;border-left:3px solid #C6B7E1}
+.reason-list {display:grid;gap:8px}.reason-list>div {display:flex;align-items:baseline;gap:10px;background:#FAFAFB;padding:12px 14px;border-radius:9px}
+.reason-list b {color:#6D576F;font-size:14px}
+.answer-modal-heading .icon-button {margin-left:auto}.answer-modal-result {white-space:normal;max-width:52%;overflow-wrap:anywhere}
+.q-stem {padding:0;margin:0;font:19px/1.8 Georgia,"Microsoft YaHei",serif}
+.full-answer {margin-top:12px;padding:12px 15px;border-radius:9px;background:#EBF4EE;color:#275A40;font-size:17px;line-height:1.9}
+.exam-stack {display:grid;gap:14px}.tr-card {background:white;border:1px solid var(--line);border-radius:17px;padding:22px 26px}
+.tr-n {font-size:14px;font-weight:600;color:#78638E;display:inline-block;margin-right:.75em}
+.tr-card summary,.plan-card h3 {font-size:15px;color:#534174}
+.tr-card summary {cursor:pointer;margin:13px 0}
+.mapping {width:100%;border-collapse:collapse;font-size:15px;line-height:1.7}
+.mapping td {padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top;overflow-wrap:anywhere}
+.mapping td:first-child {width:38%}.mapping td:last-child {color:#66616D;width:28%;font-size:14px}
+.exam-note {border-left:3px solid #DBBD6C;background:#FFF9E8;padding:13px 17px;font-size:15px;line-height:1.8;margin:16px 0}
+.writing-plans {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px}
+.plan-card {background:white;border:1px solid var(--line);border-radius:15px;padding:19px}
+.plan-card h3 {margin:0 0 10px}
+.source-figure {max-width:min(100%,690px);height:auto;display:block;margin:0 auto}
+.source-table {width:100%;border-collapse:collapse}
+.source-table td,.source-table th {padding:10px 12px;border:1px solid var(--line);text-align:left}
+.original-prompt {padding:0 28px 23px;font:18px/1.8 Georgia,"Microsoft YaHei",serif}
+.original-prompt p+p {margin-top:7px}.original-prompt figure {margin:15px 0}
+#year option {color:#1d1d1f}
+.dict-fallback,.pronun-note {font-size:14px;line-height:1.8;color:#636369}
+.sel-quote {background:#F0EBF8;border-radius:3px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.letter-only {font-size:inherit}
+.mobile-focus {outline:0}
+@media(max-width:600px){
+ main {padding-top:18px}
+ .key-row>summary,.tr-card,.comprehension-question {padding:16px}
+ .original-prompt {padding:0 18px 20px}
+ .brand-name {font-size:16px}
+ .section-tabs {gap:19px}.section-tabs a {font-size:13px}
+ .word-bank {grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 6px}
+ .word-bank-wrap {padding:15px 11px}.bank-item {gap:5px}
+ .sentence-line {font-size:17px}.sentence-card>summary {padding:15px;gap:9px}
+ .mapping,.mapping tbody,.mapping tr,.mapping td {display:block;width:100%!important}
+ .mapping tr {border-bottom:1px solid var(--line);padding:8px 0}.mapping td {border:0;padding:2px 4px}
+ .q-stem {font-size:17px}.question-index {font-size:18px}
+}
+@media(prefers-reduced-motion:reduce){* {scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+.target-number {font:600 13px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--blue);border-radius:5px;background:#e8f0fe;padding:0 5px}
+.load-line {color:#76767d;font-size:15px;line-height:2.1}
+.article u {text-underline-offset:4px;text-decoration-color:#999}
+.section-tabs a:focus-visible {outline-offset:-3px}
+@media(max-width:360px){.word-bank {grid-template-columns:repeat(2,minmax(0,1fr))}.brand-name {font-size:14px}}
+
+.translated-fill {color:var(--red);text-decoration:underline;text-underline-offset:4px;font-weight:650}
+.translated-fill .word {font-weight:inherit}
+.pronunciation-status {margin-top:5px;font:13px/1.6 system-ui;color:#6e6e73}

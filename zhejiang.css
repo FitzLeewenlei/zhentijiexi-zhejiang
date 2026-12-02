@@ -68,6 +68,46 @@ main {max-width:1120px;padding-top:26px;padding-bottom:24px}
 .original-prompt p+p {margin-top:7px}.original-prompt figure {margin:15px 0}
 #year option {color:#1d1d1f}
 .dict-fallback,.pronun-note {font-size:14px;line-height:1.8;color:#636369}
+.wordbook-nav {margin-top:22px}
+.type-wordbook {background:var(--selected);color:#234D80}
+#wordbook-save {
+  margin-right:auto;
+  padding:9px 12px;
+  border:1px solid #C9DAF4;
+  border-radius:8px;
+  color:#234D80;
+  font-size:13px;
+  font-weight:600;
+}
+#wordbook-save:hover {background:var(--selected)}
+#wordbook-save[aria-pressed="true"] {background:var(--correct-bg);border-color:transparent;color:#275A40}
+#wordbook-status:not(:empty) {padding:0 22px 12px;color:#636369;font-size:13px;line-height:1.6}
+.wordbook-heading {
+  position:sticky;
+  top:0;
+  z-index:1;
+  justify-content:space-between;
+  padding-bottom:16px;
+  background:white;
+  border-bottom:1px solid var(--line);
+}
+.wordbook-heading h2 {font-size:22px}
+#wordbook-content {padding:16px 24px 22px}
+.wordbook-empty {color:#636369;font-size:14px;line-height:1.8}
+.wordbook-list {display:grid;gap:8px;list-style:none;padding:0;margin:0}
+.wordbook-entry {
+  display:grid;
+  gap:4px;
+  width:100%;
+  padding:12px 14px;
+  border:1px solid var(--line);
+  border-radius:10px;
+  text-align:left;
+  overflow-wrap:anywhere;
+}
+.wordbook-entry:hover {background:var(--selected);border-color:#C9DAF4}
+.wordbook-entry-word {color:var(--ink);font:600 19px/1.4 Georgia,serif}
+.wordbook-entry-gloss {color:#636369;font-size:14px;line-height:1.6}
 .sel-quote {background:#F0EBF8;border-radius:3px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .letter-only {font-size:inherit}
 .mobile-focus {outline:0}

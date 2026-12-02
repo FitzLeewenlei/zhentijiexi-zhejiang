@@ -6,6 +6,7 @@
   <meta name="theme-color" content="#F5F5F7">
   <meta name="description" content="专升本英语真题精读：完整答案、逐句语法、中文翻译，以及以有道词典为来源的点词释义。">
   <title>2026 选词填空 · 浙江省专升本英语历年真题解析</title>
+  <link rel="preload" href="data/catalog.json" as="fetch" crossorigin>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="zhejiang.css">
   <script src="icons.js" defer></script>
@@ -25,6 +26,12 @@
   <button class="sidebar-year-shortcut" id="sidebar-year-shortcut" aria-label="展开侧栏选择年份" title="选择年份" hidden><span data-icon="calendar"></span><span id="sidebar-year-value">2026</span></button>
   <span class="sidebar-section-label">题型</span>
   <nav id="type-nav" class="type-nav" aria-label="选择题型"></nav>
+  <div class="wordbook-nav">
+    <span class="sidebar-section-label">我的</span>
+    <button type="button" class="type-link type-wordbook" id="wordbook-open" aria-label="我的单词本" title="我的单词本" aria-haspopup="dialog" aria-controls="wordbook-dialog">
+      <span class="type-icon" data-icon="book"></span><span class="type-card-name">我的单词本</span>
+    </button>
+  </div>
 </aside>
 <div class="app-shell" id="main-shell"><main id="main" tabindex="-1" aria-busy="true">
 <div class="lesson-hero"><h1 id="lesson-title">选词填空</h1></div>
@@ -36,7 +43,22 @@
 <div class="answer-modal-content" id="answer-body"></div>
 <div class="answer-modal-footer"><button class="answer-nav-button" id="prev-q">上一题</button><button class="answer-nav-button" id="next-q">下一题</button><button class="answer-modal-sentence" id="locate">查看原句</button></div>
 </dialog>
-<dialog class="dictionary-dialog" id="dictionary-dialog" aria-labelledby="dict-word"><div class="dictionary-top"><button class="icon-button" id="dict-close" aria-label="关闭单词卡"><span data-icon="close"></span></button></div><div id="dict-content"></div><div class="dictionary-actions"><a id="youdao-link" target="_blank" rel="noopener noreferrer">有道词典 <span data-icon="external"></span></a></div></dialog>
+<dialog class="dictionary-dialog" id="dictionary-dialog" aria-labelledby="dict-word">
+  <div class="dictionary-top"><button type="button" class="icon-button" id="dict-close" aria-label="关闭单词卡"><span data-icon="close"></span></button></div>
+  <div id="dict-content"></div>
+  <p id="wordbook-status" role="status"></p>
+  <div class="dictionary-actions">
+    <button type="button" id="wordbook-save" aria-pressed="false">加入单词本</button>
+    <a id="youdao-link" target="_blank" rel="noopener noreferrer">有道词典 <span data-icon="external"></span></a>
+  </div>
+</dialog>
+<dialog class="dictionary-dialog" id="wordbook-dialog" aria-labelledby="wordbook-title">
+  <div class="dictionary-top wordbook-heading">
+    <h2 id="wordbook-title">我的单词本</h2>
+    <button type="button" class="icon-button" id="wordbook-close" aria-label="关闭单词本"><span data-icon="close"></span></button>
+  </div>
+  <div id="wordbook-content"></div>
+</dialog>
 <noscript><p>请启用 JavaScript 以查看试卷。</p></noscript>
 <!-- Cloudflare Web Analytics -->
 <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d2c5b4fe329f4d2c8c8d6b870d7a2ad1"}'></script>

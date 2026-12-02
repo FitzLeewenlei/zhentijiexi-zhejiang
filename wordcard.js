@@ -6,6 +6,64 @@ const Dictionary = (() => {
   const short = {vt:'v',vi:'v',modal:'aux',int:'interj',abbr:'contract',a:'adj',excl:'interj',pl:'n'};
   const bundles = new Map();
   let generation = 0;
+  const bookKey = 'zhejiang-wordbook';
+  const book = $('#wordbook-dialog');
+  const card = $('#dictionary-dialog');
+  const save = $('#wordbook-save');
+  const status = $('#wordbook-status');
+  let activeWord;
+  let bookChanged = false;
+
+  function savedWords(){
+    const rows=JSON.parse(localStorage.getItem(bookKey)||'[]');
+    if(!Array.isArray(rows))throw new Error('Invalid wordbook');
+    return rows.filter(row=>row && typeof row.word==='string' && row.word && typeof row.label==='string');
+  }
+  function updateSave(isSaved){
+    save.setAttribute('aria-pressed',String(isSaved));
+    save.textContent=isSaved?'移出单词本':'加入单词本';
+  }
+  function renderBook(){
+    const content=$('#wordbook-content');
+    try{
+      const words=savedWords();
+      content.innerHTML=words.length?'<ul class="wordbook-list">'+words.map(item=>
+        '<li><button class="wordbook-entry" type="button" data-review-word="'+escapeHTML(item.word)+'">'+
+        '<span class="wordbook-entry-word" lang="en">'+escapeHTML(item.label)+'</span>'+
+        (item.gloss?'<span class="wordbook-entry-gloss">'+escapeHTML(item.gloss)+'</span>':'')+
+        '</button></li>'
+      ).join('')+'</ul>':'<p class="wordbook-empty">还没有收藏的单词。打开任意词卡，点「加入单词本」开始收集。</p>';
+    }catch{
+      content.innerHTML='<p class="wordbook-empty" role="alert">暂时无法读取单词本，请检查浏览器的站点存储设置。</p>';
+    }
+  }
+  $('#wordbook-open').addEventListener('click',()=>{
+    renderBook();
+    book.showModal();
+  });
+  $('#wordbook-close').addEventListener('click',()=>book.close());
+  $('#wordbook-content').addEventListener('click',event=>{
+    const button=event.target.closest('[data-review-word]');
+    if(!button)return;
+    try{
+      const item=savedWords().find(row=>row.word===button.dataset.reviewWord);
+      if(item)openEntry(item);
+    }catch{renderBook()}
+  });
+  save.addEventListener('click',()=>{
+    if(!activeWord?.word)return;
+    try{
+      const words=savedWords();
+      const isSaved=words.some(item=>item.word===activeWord.word);
+      const updated=isSaved?words.filter(item=>item.word!==activeWord.word):[activeWord,...words];
+      localStorage.setItem(bookKey,JSON.stringify(updated));
+      updateSave(!isSaved);
+      status.textContent=isSaved?'已移出单词本。':'已加入单词本。';
+      bookChanged=book.open;
+    }catch{
+      status.textContent='无法保存，请检查浏览器的站点存储设置。';
+    }
+  });
   async function entry(word) {
     if (!word || !/^[a-z]/.test(word)) return null;
     const key = word[0];
@@ -65,22 +123,41 @@ const Dictionary = (() => {
     }
     return [...groups].map(([p,items])=>'<div class="dict-sense"><span class="dict-pos">'+escapeHTML(labels[p]||p)+'</span><span>'+items.map(escapeHTML).join('；')+'</span></div>').join('');
   }
-  async function open(button,zhContext=''){
-    const stamp=++generation,word=norm(button.dataset.word),lemma=norm(button.dataset.lemma),pos=button.dataset.pos;
-    const modal=$('#dictionary-dialog'),label=button.textContent.trim()||word;
-    $('#dict-content').innerHTML='<h2 id="dict-word" lang="en">'+escapeHTML(label)+'</h2><p class="dict-fallback" role="status">正在查词…</p>';
+  function open(button,zhContext=''){
+    const word=norm(button.dataset.word);
+    return openEntry({
+      word,lemma:norm(button.dataset.lemma),pos:button.dataset.pos,zhContext,
+      label:button.textContent.trim()||word,gloss:button.dataset.gloss||''
+    });
+  }
+  async function openEntry(item){
+    const stamp=++generation;
+    const {word,lemma,pos,label,gloss,zhContext}=item;
+    activeWord=item;
+    status.textContent='';
+    save.disabled=!word;
+    try{
+      updateSave(savedWords().some(row=>row.word===word));
+    }catch{updateSave(false)}
+    const heading='<h2 id="dict-word" lang="en">'+escapeHTML(label)+'</h2>';
+    const immediate=renderSenses(null,null,word,pos,zhContext,gloss);
+    const content=$('#dict-content');
+    content.innerHTML=heading+(immediate?'<div class="dict-senses">'+immediate+'</div>':'')+
+      '<p class="dict-fallback" role="status">正在加载词典…</p>';
     $('#youdao-link').href='https://dict.youdao.com/result?word='+encodeURIComponent(word)+'&lang=en';
-    if(!modal.open)modal.showModal();
+    if(!card.open)card.showModal();
     const [found,base]=await Promise.all([entry(word),entry(lemma||word)]);
-    if(stamp!==generation || !modal.open)return;
-    const e=(pos==='proper'&&found?.properEntry)||found||{}, b=(e.prototype && norm(e.prototype)!==lemma ? await entry(norm(e.prototype)) : base)||base||{};
-    if(stamp!==generation || !modal.open)return;
+    if(stamp!==generation || !card.open)return;
+    const e=(pos==='proper'&&found?.properEntry)||found||{};
+    const prototype=norm(e.prototype);
+    const b=(prototype && prototype!==(lemma||word) ? await entry(prototype) : base)||base||{};
+    if(stamp!==generation || !card.open)return;
     const exact=Boolean(e.uk||e.us||e.phone),pron=exact?e:(e.basePronunciation||b);
     const ipa=[['英',pron.uk],['美',pron.us],...(!pron.uk&&!pron.us?[['音标',pron.phone]]:[])].filter(x=>x[1]);
     const spoken=exact?label:(pron.word||lemma);
     const sound=ipa.length ? (exact?'':'<span class="pronun-note">原形 '+escapeHTML(spoken)+'</span>')+'<div class="phonetics">'+ipa.map(([k,v])=>'<span class="phonetic-item"><small>'+k+'</small><span class="phonetic-ipa">/'+escapeHTML(v)+'/</span><button class="audio-button" data-voice="'+(k==='美'?'2':'1')+'" data-spoken="'+escapeHTML(spoken)+'" aria-label="播放'+k+'式发音">'+icon('audio')+'</button></span>').join('')+'</div><div class="pronunciation-status" role="status"></div>':'';
-    const senses=renderSenses(e,b,word,pos,zhContext,button.dataset.gloss||'');
-    $('#dict-content').innerHTML='<h2 id="dict-word" lang="en">'+escapeHTML(label)+'</h2>'+sound+(senses?'<div class="dict-senses">'+senses+'</div>':'<p class="dict-fallback">'+(pos==='proper'?'专有名称。':'此拼写暂无可核实的词典释义。')+'</p>');
+    const senses=renderSenses(e,b,word,pos,zhContext,gloss);
+    content.innerHTML=heading+sound+(senses?'<div class="dict-senses">'+senses+'</div>':'<p class="dict-fallback">'+(pos==='proper'?'专有名称。':'此拼写暂无可核实的词典释义。')+'</p>');
   }
   let player;
   document.addEventListener('click',event=>{
@@ -92,6 +169,13 @@ const Dictionary = (() => {
     player=new Audio('https://dict.youdao.com/dictvoice?audio='+encodeURIComponent(button.dataset.spoken)+'&type='+button.dataset.voice);
     player.play().catch(()=>{if(status?.isConnected)status.textContent='暂时无法播放，可在词典中收听。'});
   });
-  $('#dictionary-dialog').addEventListener('close',()=>{player?.pause();generation++});
+  card.addEventListener('close',()=>{
+    player?.pause();
+    if(bookChanged && book.open){
+      renderBook();
+      $('#wordbook-close').focus();
+    }
+    bookChanged=false;
+  });
   return {open,labels};
 })();

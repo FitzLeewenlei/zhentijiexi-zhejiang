@@ -295,9 +295,11 @@ mobile.addEventListener('change',()=>{drawer=false;sidebar()});
 async function start(){
   hydrateIcons();sidebar();
   try{
+    const [y,id]=currentURL();
+    if(y==='2026' && id==='bank')loadUnit(y,id).catch(()=>{});
     catalog=await getJSON('data/catalog.json');
     $('#year').innerHTML=Object.keys(catalog).sort().map(y=>'<option value="'+y+'">'+y+' 年</option>').join('');
-    const [y,id]=currentURL();await navigate(y,id,{push:false,anchor:location.hash,initial:true});
+    await navigate(y,id,{push:false,anchor:location.hash,initial:true});
   }catch{ $('#main').setAttribute('aria-busy','false');$('#lesson-content').innerHTML='<p>试卷目录暂未载入。 <button class="text-button" id="retry-catalog">重新载入</button></p>';$('#retry-catalog').onclick=start }
 }
 start();

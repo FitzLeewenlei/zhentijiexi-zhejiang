@@ -28,7 +28,7 @@ function sidebar() {
 }
 function toggleSidebar(){
   if(mobile.matches)drawer=!drawer;
-  else {collapsed=!collapsed;try{localStorage.setItem('zhejiang-sidebar',collapsed?'collapsed':'expanded')}catch{}}
+  else {collapsed=!collapsed;try{localStorage.setItem('zhejiang-sidebar',collapsed?'collapsed':'expanded');window.dispatchEvent(new CustomEvent('zhejiang:settings-changed'))}catch{}}
   sidebar();
   if(mobile.matches&&drawer)$('#year').focus();
 }
@@ -287,7 +287,7 @@ document.addEventListener('click',e=>{
 });
 document.addEventListener('change',e=>{
   if(e.target.id==='year')navigate(e.target.value,unitId,{keepDrawer:true});
-  if(e.target.id==='pos-labels'){showLabels=e.target.checked;$('#lesson-content').classList.toggle('show-pos',showLabels);try{localStorage.setItem('zhejiang-pos',showLabels?'on':'off')}catch{}}
+  if(e.target.id==='pos-labels'){showLabels=e.target.checked;$('#lesson-content').classList.toggle('show-pos',showLabels);try{localStorage.setItem('zhejiang-pos',showLabels?'on':'off');window.dispatchEvent(new CustomEvent('zhejiang:settings-changed'))}catch{}}
 });
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&drawer&&!document.querySelector('dialog[open]'))closeDrawer()});
 window.addEventListener('popstate',()=>{if(!catalog)return;const [y,id]=currentURL();if(y===year&&id===unitId){jump(location.hash.slice(1)||'main',false)}else navigate(y,id,{push:false,anchor:location.hash})});

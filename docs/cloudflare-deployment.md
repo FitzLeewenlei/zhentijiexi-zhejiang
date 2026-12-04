@@ -7,6 +7,13 @@ GitHub 仓库：FitzLeewenlei/zhentijiexi-zhejiang
 
 当前网站为静态 HTML/CSS/JavaScript。前端题库从 data/ 加载，词典从 dict/ 加载。部署构建只把网站运行需要的文件复制到 dist/，不会公开 content/ 与 scripts/ 中的题库编辑源文件。
 
+## Workers Builds 分支触发说明
+
+- Workers Builds 的 Production branch 应设置为 cloudflare-deploy。
+- 已经存在的旧构建记录仍然绑定原提交与原分支；Retry build 会重试该旧构建，不会把 main 的构建记录改成 cloudflare-deploy。
+- 修改 Production branch 后，需要向 cloudflare-deploy 推送一个新的提交，才会触发新的生产构建。
+- 本分支根目录包含 package.json，构建命令为 npm run build。若日志仍显示无法读取根目录 package.json，先核对该次构建记录显示的分支是否为 cloudflare-deploy。
+
 ## 生产架构
 
 - Workers Static Assets：托管现有前端。

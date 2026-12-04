@@ -12,7 +12,7 @@
     {
       "binding": "DB",
       "database_name": "zhentijiexi-zhejiang-production",
-      "database_id": "REPLACE_WITH_D1_DATABASE_ID",
+      "database_id": "3a72f7e4-7196-4f7e-b58e-9e32031e4553",
       "migrations_dir": "migrations"
     }
   ],
@@ -26,8 +26,8 @@
     "crons": ["0 18 * * 0"]
   },
   "vars": {
-    "ACCOUNT_ID": "REPLACE_WITH_CLOUDFLARE_ACCOUNT_ID",
-    "DATABASE_ID": "REPLACE_WITH_D1_DATABASE_ID"
+    "ACCOUNT_ID": "c0c19a1c01d9472271a60dd4430eb75b",
+    "DATABASE_ID": "3a72f7e4-7196-4f7e-b58e-9e32031e4553"
   },
   "observability": {
     "enabled": true

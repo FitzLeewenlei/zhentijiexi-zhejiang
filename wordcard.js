@@ -57,6 +57,7 @@ const Dictionary = (() => {
       const isSaved=words.some(item=>item.word===activeWord.word);
       const updated=isSaved?words.filter(item=>item.word!==activeWord.word):[activeWord,...words];
       localStorage.setItem(bookKey,JSON.stringify(updated));
+      window.dispatchEvent(new CustomEvent('zhejiang:wordbook-changed'));
       updateSave(!isSaved);
       status.textContent=isSaved?'已移出单词本。':'已加入单词本。';
       bookChanged=book.open;
@@ -176,6 +177,9 @@ const Dictionary = (() => {
       $('#wordbook-close').focus();
     }
     bookChanged=false;
+  });
+  window.addEventListener('zhejiang:wordbook-updated',()=>{
+    try{if(book.open)renderBook();if(activeWord)updateSave(savedWords().some(row=>row.word===activeWord.word));}catch{}
   });
   return {open,labels};
 })();

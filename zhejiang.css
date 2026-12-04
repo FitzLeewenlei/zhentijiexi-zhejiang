@@ -134,3 +134,26 @@ main {max-width:1120px;padding-top:26px;padding-bottom:24px}
 .translated-fill {color:var(--red);text-decoration:underline;text-underline-offset:4px;font-weight:650}
 .translated-fill .word {font-weight:inherit}
 .pronunciation-status {margin-top:5px;font:13px/1.6 system-ui;color:#6e6e73}
+
+
+.topbar-inner{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.topbar-actions{margin-left:auto;display:flex;align-items:center}
+.account-button{min-height:36px;padding:8px 14px;border:1px solid #D9DCE4;border-radius:10px;background:#fff;color:#234D80;font-size:13px;font-weight:650;max-width:145px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.account-dialog{width:min(430px,calc(100vw - 24px));max-width:calc(100vw - 24px);max-height:90vh;padding:0;border:1px solid #E6E6EB;border-radius:20px;background:#fff;color:var(--ink);box-shadow:0 24px 80px #17233A30}
+.account-dialog::backdrop{background:#17233A66;backdrop-filter:blur(3px)}
+.account-heading{display:flex;align-items:center;justify-content:space-between;padding:20px 24px;border-bottom:1px solid var(--line)}
+.account-heading h2{font-size:20px;font-weight:650}
+.account-content{padding:22px 24px 24px}
+.account-mode{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:4px;margin-bottom:20px;border-radius:11px;background:#F3F4F7}
+.account-mode button{padding:10px;border:0;border-radius:8px;background:transparent;color:#666;font-size:14px}
+.account-mode button.active{background:#fff;color:#234D80;font-weight:650;box-shadow:0 1px 4px #182b4918}
+.account-label{display:block;margin:15px 0 7px;color:#555;font-size:13px;font-weight:600}
+.account-input{display:block;width:100%;min-height:44px;padding:10px 12px;border:1px solid #D9DCE4;border-radius:9px;background:#fff;color:#20232A;font:15px/1.5 inherit}
+.account-hint,.account-footnote{margin:10px 0;color:#74747C;font-size:12px;line-height:1.7}
+.account-submit{display:block;width:100%;min-height:44px;margin-top:18px;padding:11px 16px;border:0;border-radius:10px;background:#234D80;color:white;font-size:14px;font-weight:650}
+.account-submit:disabled,.account-logout:disabled{opacity:.55}
+.account-error{min-height:20px;margin-top:10px;color:#B42318;font-size:13px;line-height:1.6}
+.account-signed-label{color:#777;font-size:12px}.account-username{margin-top:6px;font-size:22px;font-weight:650}
+.account-sync-status{margin-top:17px;padding:12px 14px;border-radius:10px;background:#F3F6FA;color:#40536C;font-size:13px;line-height:1.7}
+.account-logout{display:block;width:100%;min-height:40px;margin-top:10px;border:1px solid #D9DCE4;border-radius:10px;background:#fff;color:#555;font-size:13px}
+@media(max-width:560px){.account-button{padding:7px 9px;max-width:100px;font-size:12px}.account-heading{padding:18px 19px}.account-content{padding:18px 19px 20px}}

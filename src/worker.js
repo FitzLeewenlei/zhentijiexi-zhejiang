@@ -114,6 +114,7 @@ async function api(request, env) {
   if (path === "/api/auth/register" && method === "POST") {
     try {
       const input = await body(request), name = username(input.username);
+      if (!await rateLimit(env, request, name.norm)) return fail("操作过于频繁，请 15 分钟后再试",429);
       if (typeof input.password !== "string" || input.password.length < 12 || input.password.length > 128) return fail("密码长度需为 12–128 个字符",400);
       const now = Math.floor(Date.now()/1000), id = crypto.randomUUID(), hash = await passwordHash(input.password);
       await env.DB.prepare("INSERT INTO users(id,username,username_norm,password_hash,created_at,updated_at) VALUES(?,?,?,?,?,?)")
@@ -127,6 +128,7 @@ async function api(request, env) {
   if (path === "/api/auth/login" && method === "POST") {
     try {
       const input = await body(request), name = username(input.username);
+      if (!await rateLimit(env, request, name.norm)) return fail("操作过于频繁，请 15 分钟后再试",429);
       const row = await env.DB.prepare("SELECT id,username,password_hash,email FROM users WHERE username_norm=?").bind(name.norm).first();
       const ok = row ? await verifyPassword(String(input.password || ""), row.password_hash) : false;
       if (!ok) return fail("用户名或密码错误",401);

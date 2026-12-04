@@ -22,9 +22,6 @@
       "bucket_name": "zhentijiexi-zhejiang-backups"
     }
   ],
-  "triggers": {
-    "crons": ["0 18 * * 0"]
-  },
   "vars": {
     "ACCOUNT_ID": "c0c19a1c01d9472271a60dd4430eb75b",
     "DATABASE_ID": "3a72f7e4-7196-4f7e-b58e-9e32031e4553"

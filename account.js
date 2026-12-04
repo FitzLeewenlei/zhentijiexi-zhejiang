@@ -10,6 +10,22 @@
     let wordbook=[]; try {const v=JSON.parse(localStorage.getItem(WORD_KEY)||'[]');if(Array.isArray(v))wordbook=v;}catch{}
     return {schema:1,wordbook,settings:{sidebar:localStorage.getItem(SIDEBAR_KEY),pos:localStorage.getItem(POS_KEY)}};
   }
+  function localBackupKey(id){return 'zhejiang-local-backup:'+id;}
+  function localDataForUser(){
+    const owner=localStorage.getItem(ACCOUNT_KEY);
+    const current=localData();
+    if(!owner||owner===user.id){
+      if(!owner)localStorage.setItem(ACCOUNT_KEY,user.id);
+      return current;
+    }
+    try{localStorage.setItem(localBackupKey(owner),JSON.stringify(current));}catch{}
+    let saved=null;
+    try{saved=JSON.parse(localStorage.getItem(localBackupKey(user.id))||'null');}catch{}
+    const selected=saved&&saved.schema===1&&Array.isArray(saved.wordbook)?saved:empty();
+    apply(selected);
+    localStorage.setItem(ACCOUNT_KEY,user.id);
+    return selected;
+  }
   function merge(remote,local){
     const map=new Map();
     for(const row of [...(remote?.wordbook||[]),...(local?.wordbook||[])]) if(row?.word) map.set(row.word.toLowerCase(),{...(map.get(row.word.toLowerCase())||{}),...row});
@@ -17,8 +33,8 @@
   }
   function apply(data){
     localStorage.setItem(WORD_KEY,JSON.stringify(data.wordbook||[]));
-    if(data.settings?.sidebar)localStorage.setItem(SIDEBAR_KEY,data.settings.sidebar);
-    if(data.settings?.pos)localStorage.setItem(POS_KEY,data.settings.pos);
+    if(data.settings?.sidebar)localStorage.setItem(SIDEBAR_KEY,data.settings.sidebar);else localStorage.removeItem(SIDEBAR_KEY);
+    if(data.settings?.pos)localStorage.setItem(POS_KEY,data.settings.pos);else localStorage.removeItem(POS_KEY);
     window.dispatchEvent(new CustomEvent('zhejiang:wordbook-updated'));
   }
   function status(text){const el=$('#account-sync-status');if(el)el.textContent=text;}
@@ -48,7 +64,7 @@
     try{
       const remote=await api('/api/user-data');
       if(!remote.response.ok)throw Error(remote.data.error||'无法读取云端数据');
-      const server=remote.data.data||empty(), local=localData(), combined=merge(server,local);
+      const server=remote.data.data||empty(), local=localDataForUser(), combined=merge(server,local);
       const needs=!remote.data.data||JSON.stringify(combined)!==JSON.stringify(server);
       if(needs){
         const saved=await api('/api/user-data',{method:'PUT',body:JSON.stringify({data:combined,revision:remote.data.revision})});
@@ -73,7 +89,7 @@
   }
   async function logout(){
     const button=$('#account-logout');button.disabled=true;
-    try{await api('/api/auth/logout',{method:'POST',body:'{}'});user=null;localStorage.removeItem(ACCOUNT_KEY);render();status('已退出登录；本设备单词本仍保留');}
+    try{await api('/api/auth/logout',{method:'POST',body:'{}'});user=null;render();status('已退出登录；本设备单词本仍保留');}
     catch{status('退出登录失败，请检查网络');}
     finally{button.disabled=false;}
   }

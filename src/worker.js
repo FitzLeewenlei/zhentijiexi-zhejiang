@@ -91,6 +91,19 @@ async function userData(env, id) {
   const row = await env.DB.prepare("SELECT data_json,revision,updated_at FROM user_data WHERE user_id=?").bind(id).first();
   return row ? { data: JSON.parse(row.data_json), revision: Number(row.revision), updatedAt: Number(row.updated_at) } : { data: null, revision: 0, updatedAt: null };
 }
+async function rateLimit(env, request, norm) {
+  const ip = request.headers.get("CF-Connecting-IP") || "unknown";
+  const key = await digest(ip + "\\u0000" + norm);
+  const now = Math.floor(Date.now()/1000), windowSeconds = 15 * 60;
+  const row = await env.DB.prepare(
+    "INSERT INTO auth_rate_limits(bucket_key,window_start,attempts) VALUES(?,?,1) " +
+    "ON CONFLICT(bucket_key) DO UPDATE SET " +
+    "attempts=CASE WHEN auth_rate_limits.window_start<=? THEN 1 ELSE auth_rate_limits.attempts+1 END," +
+    "window_start=CASE WHEN auth_rate_limits.window_start<=? THEN excluded.window_start ELSE auth_rate_limits.window_start END " +
+    "RETURNING attempts"
+  ).bind(key,now,now-windowSeconds,now-windowSeconds).first();
+  return Number(row?.attempts || 0) <= 8;
+}
 async function api(request, env) {
   const url = new URL(request.url), path = url.pathname, method = request.method;
   if (path === "/api/health" && method === "GET") return json({ ok: true, site: "zhentijiexi-zhejiang" });

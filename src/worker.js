@@ -121,8 +121,11 @@ async function api(request, env) {
         .bind(id,name.name,name.norm,hash,now,now).run();
       return json({ user:{id,username:name.name,email:null} },201,{"Set-Cookie":await newSession(env,id)});
     } catch(e) {
-      if (String(e.message).includes("UNIQUE")) return fail("这个用户名已经被使用",409);
-      return fail(e.message.includes("用户名") ? e.message : "注册暂时无法完成",400);
+      const message = String(e?.message || "unknown registration error");
+      console.error("Registration failed", { message });
+      if (message.includes("UNIQUE")) return fail("这个用户名已经被使用",409);
+      if (message.includes("用户名") || message.includes("密码长度")) return fail(message,400);
+      return fail("注册服务暂时不可用，请稍后重试",500);
     }
   }
   if (path === "/api/auth/login" && method === "POST") {

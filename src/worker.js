@@ -2,6 +2,8 @@ const COOKIE = "__Host-zhejiang_session";
 const TTL = 30 * 24 * 60 * 60;
 const encoder = new TextEncoder();
 const MAX_BYTES = 2_000_000;
+// Cloudflare Workers currently rejects PBKDF2 requests above 100,000 iterations.
+const PBKDF2_ITERATIONS = 100000;
 
 function json(data, status = 200, headers = {}) {
   return new Response(JSON.stringify(data), {
@@ -31,14 +33,15 @@ async function digest(value) {
 async function passwordHash(password) {
   const salt = crypto.getRandomValues(new Uint8Array(16));
   const key = await crypto.subtle.importKey("raw", encoder.encode(password), "PBKDF2", false, ["deriveBits"]);
-  const bits = await crypto.subtle.deriveBits({ name: "PBKDF2", salt, iterations: 310000, hash: "SHA-256" }, key, 256);
-  return "pbkdf2-sha256$310000$" + b64(salt) + "$" + b64(new Uint8Array(bits));
+  const bits = await crypto.subtle.deriveBits({ name: "PBKDF2", salt, iterations: PBKDF2_ITERATIONS, hash: "SHA-256" }, key, 256);
+  return "pbkdf2-sha256$" + PBKDF2_ITERATIONS + "$" + b64(salt) + "$" + b64(new Uint8Array(bits));
 }
 async function verifyPassword(password, stored) {
   const [kind, count, salt, expected] = String(stored).split("$");
-  if (kind !== "pbkdf2-sha256" || Number(count) !== 310000) return false;
+  const iterations = Number(count);
+  if (kind !== "pbkdf2-sha256" || !Number.isSafeInteger(iterations) || iterations < 1 || iterations > PBKDF2_ITERATIONS || !salt || !expected) return false;
   const key = await crypto.subtle.importKey("raw", encoder.encode(password), "PBKDF2", false, ["deriveBits"]);
-  const bits = new Uint8Array(await crypto.subtle.deriveBits({ name: "PBKDF2", salt: unb64(salt), iterations: 310000, hash: "SHA-256" }, key, 256));
+  const bits = new Uint8Array(await crypto.subtle.deriveBits({ name: "PBKDF2", salt: unb64(salt), iterations, hash: "SHA-256" }, key, 256));
   const actual = b64(bits);
   return actual.length === expected.length && [...actual].reduce((n, c, i) => n | (c.charCodeAt(0) ^ expected.charCodeAt(i)), 0) === 0;
 }

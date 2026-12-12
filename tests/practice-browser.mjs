@@ -96,6 +96,7 @@ export async function guestInk(base, context) {
   assert.equal(await lines(page).count(),1);
   await page.locator('[data-tool=back]').click();
   await page.locator('[data-pick="1"][data-value=B]').click();
+  await page.locator('#draft-status').filter({hasText:'已保存到本机'}).waitFor();
   await page.reload();
   await page.locator('#ink-open').waitFor();
   assert.equal(await lines(page).count(),1);
@@ -106,7 +107,14 @@ export async function guestInk(base, context) {
     const path = document.querySelector('.ink-layer path').getBoundingClientRect();
     return Math.abs(path.x - word.x) < 4 && Math.abs(path.y-word.y-word.height/2) < 2;
   });
+  // Windows Chrome can restore the previous question's scroll position on reload.
+  // Let the desktop sidebar's resize animation finish before using touch coordinates.
+  await page.evaluate(async () => {
+    window.scrollTo({top:0,behavior:'instant'});
+    await Promise.allSettled(document.querySelector('#main-shell').getAnimations().map(animation => animation.finished));
+  });
   await page.locator('#ink-open').click();
+  await other.scrollIntoViewIfNeeded();
   const pos = await other.boundingBox();
   await page.touchscreen.tap(pos.x + 6, pos.y + 8);
   assert.equal(await lines(page).count(),2);
@@ -116,6 +124,7 @@ export async function guestInk(base, context) {
   assert.equal(await lines(page).count(),2);
   await page.locator('[data-tool=clear]').click();
   await page.keyboard.press('Escape');
+  await page.locator('#draft-status').filter({hasText:'已保存到本机'}).waitFor();
   await page.reload();
   await page.locator('#ink-open').waitFor();
   assert.equal(await lines(page).count(),0);
@@ -143,6 +152,7 @@ export async function guestInk(base, context) {
   await page.locator('textarea').fill('My writing <script>test</script>');
   await page.locator('#practice-actions [data-check]').click();
   assert.equal(await page.locator('#check-dialog script').count(),0);
+  await page.locator('#draft-status').filter({hasText:'已保存到本机'}).waitFor();
   await page.reload();
   await page.locator('#ink-open').waitFor();
   assert.equal(await page.locator('textarea').inputValue(),'My writing <script>test</script>');

@@ -359,6 +359,17 @@ try {
   await page.locator('#answer-dialog[open] #answer-body').waitFor();
   assert.ok((await page.locator('#answer-body').innerText()).trim());
   console.log('Verified accounts, source sentences, spaced reviews, marks, two-device sync, private backups, offline retry and answer dialog.');
+} catch (error) {
+  // The Windows launcher runs this suite in a child process. Surface the failing
+  // assertion in Checks without including request headers, test data or screenshots.
+  if (process.env.GITHUB_ACTIONS === 'true') {
+    const frame = error.stack?.match(/tests[\\/](practice-browser|browser)\.mjs:(\d+):\d+/);
+    const where = frame ? 'file=tests/' + frame[1] + '.mjs,line=' + frame[2] + ',' : '';
+    const numbers = [error.actual,error.expected].every(Number.isFinite)
+      ? ' (actual ' + error.actual + ', expected ' + error.expected + ')' : '';
+    console.error('::error ' + where + 'title=Browser acceptance::' + error.name + numbers);
+  }
+  throw error;
 } finally {
   await browser.close();
 }

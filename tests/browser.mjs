@@ -1,3 +1,4 @@
+import { verifyPracticeRoute, guestInk, accountInk } from './practice-browser.mjs';
 import assert from 'node:assert/strict';
 import { randomUUID } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
@@ -58,11 +59,13 @@ try {
       const content = page.locator('#lesson-content');
       assert.equal(await content.locator('[role=alert]').count(), 0, year + '/' + id);
       assert.ok(await content.locator('section, .editor-note').count(), year + '/' + id);
+      await verifyPracticeRoute(page,year,id);
     }
     assert.deepEqual(errors, []);
   }));
   await reader.close();
-  console.log('Opened ' + lessons.length + ' lesson routes across ' + Object.keys(cat).length + ' years.');
+  await guestInk(base, context);
+  console.log('Opened ' + lessons.length + ' analysis and practice routes each across ' + Object.keys(cat).length + ' years.');
 
   const username = 'Browser-' + randomUUID().slice(0, 14);
   const first = await context();
@@ -165,6 +168,7 @@ try {
   await other.reload({ waitUntil: 'domcontentloaded' });
   await other.getByRole('button', { name: username }).waitFor();
   await other.locator('body.sidebar-collapsed').waitFor();
+  await accountInk(base, first, second);
   await other.waitForFunction(()=>document.querySelector('#pos-labels')?.checked);
   await changePreference(other,()=>other.locator('#sidebar-toggle').click());
   await page.locator('#account-open').click();

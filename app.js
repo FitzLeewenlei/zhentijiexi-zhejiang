@@ -1,3 +1,4 @@
+import { createPractice, practiceNav } from './practice.js';
 import { Dictionary } from './wordcard.js';
 const TYPES=[
   ['bank','选词填空','cloze','file'],['reading','阅读理解','reading','reading'],
@@ -12,6 +13,7 @@ let wordSources = [];
 const E=escapeHTML;
 const mobile=matchMedia('(max-width:960px)');
 let catalog,year,unit,unitId='bank',generation=0,sentences=[],questions=new Map(),activeQuestion;
+let mode='analysis', practice;
 let collapsed=false,drawer=false,readingMenu=false,showLabels=false;
 function restoreSettings(prefs){
   collapsed=prefs.sidebar==='collapsed';
@@ -46,6 +48,14 @@ function toggleSidebar(){
 function nav(){
   const rr=(catalog[year]||[]).filter(u=>typeOf(u.id)==='reading');
   $('#sidebar-year-value').textContent=year;
+  const solving=mode==='practice';
+  document.body.classList.toggle('practicing',solving);
+  for(const button of $$('.mode-nav [data-mode]'))button.setAttribute('aria-pressed',String(button.dataset.mode===mode));
+  $('#section-label').textContent=solving?'试卷目录':'题型';
+  if(solving){
+    $('#type-nav').innerHTML=practiceNav(catalog[year],unitId);
+    return;
+  }
   $('#type-nav').innerHTML=TYPES.map(([id,title,cls,ic])=>{
     const active=typeOf(unitId)===id;
     const row='<button class="type-link type-'+cls+(active?' active':'')+'" data-type="'+id+'" aria-label="'+title+'" title="'+title+'" '+(id==='reading'?'aria-controls="reading-menu" aria-expanded="'+readingMenu+'"':(active?'aria-current="page"':''))+'><span class="type-icon">'+icon(ic)+'</span><span class="type-card-name">'+title+'</span></button>';
@@ -58,8 +68,15 @@ function loadUnit(y,id){
   if(!unitCache.has(k))unitCache.set(k,getJSON('data/'+k+'.json').catch(e=>{unitCache.delete(k);throw e}));
   return unitCache.get(k);
 }
-async function navigate(y,id,{push=true,keepDrawer=false,anchor='',initial=false}={}){
-  if(!catalog[y])y='2026';
+async function navigate(y,id,{push=true,keepDrawer=false,anchor='',initial=false,view=mode}={}){
+  practice?.destroy();
+  practice=null;
+  mode=view;
+  $('#check-dialog').close();
+  $('#check-dialog').replaceChildren();
+  $('#practice-actions').hidden=true;
+  $('#ink-tools').hidden=true;
+  if(!Object.hasOwn(catalog,y))y='2026';
   if(!catalog[y].some(u=>u.id===id))id='bank';
   const stamp=++generation;year=String(y);unitId=id;
   if(typeOf(id)==='reading')readingMenu=true;
@@ -67,17 +84,24 @@ async function navigate(y,id,{push=true,keepDrawer=false,anchor='',initial=false
   $('#year').value=year;sidebar();nav();
   const target=catalog[year].find(u=>u.id===id);
   $('#lesson-title').textContent=target.title;
-  document.title=year+' '+target.title+' · 浙江省专升本英语历年真题解析';
+  const solving=mode==='practice';
+  $('#lesson-kicker').hidden=!solving;
+  $('#lesson-kicker').textContent=year+' 年真题  /  刷题';
+  document.title=year+' '+target.title+(solving?' · 刷题':' · 解析')+' · 浙江省专升本英语历年真题';
   $('#main').setAttribute('aria-busy','true');
   if(!initial)window.scrollTo({top:0,behavior:'instant'});
   const link=new URL(location.href);link.searchParams.set('year',year);link.searchParams.set('unit',id);link.hash=anchor;
+  if(solving)link.searchParams.set('mode','practice');
+  else link.searchParams.delete('mode');
   if(push && location.href!==link.href)history.pushState(null,'',link);
   $('#lesson-content').innerHTML='<p class="load-line" role="status">正在载入试卷…</p>';
   try{
     const result=await loadUnit(year,id);
     if(stamp!==generation)return;
     unit=result;sentences=unit.passages.flatMap(p=>p.sentences);questions=new Map((unit.questions||[]).map(q=>[q.n,q]));
-    render();
+    if(solving){
+      practice=createPractice({year, unit, sections:catalog[year]});
+    }else render();
     if(anchor)requestAnimationFrame(()=>jump(anchor.replace(/^#/,''),false));
     else if(!keepDrawer && !initial)$('#main').focus({preventScroll:true});
   }catch(error){
@@ -273,7 +297,13 @@ function openAnswer(n){
   $('#locate').hidden=q.sentenceIndex==null;
   const d=$('#answer-dialog');if(!d.open)d.showModal();d.scrollTop=0;
 }
-function currentURL(){const p=new URLSearchParams(location.search);return [p.get('year')||'2026',p.get('unit')||'bank']}
+function currentURL(){
+  const p=new URLSearchParams(location.search);
+  // Published lesson links keep their original analysis view and anchors.
+  const home=!p.has('year')&&!p.has('unit')&&!p.has('mode')&&(!location.hash||location.hash==='#main');
+  const view=home||p.get('mode')==='practice'?'practice':'analysis';
+  return [p.get('year')||'2026',p.get('unit')||(view==='practice'?'r1':'bank'),view];
+}
 function openWord(button) {
   let source = wordSources[Number(button.dataset.sid)];
   let offset = Number(button.dataset.offset);
@@ -298,7 +328,8 @@ document.addEventListener('click',e=>{
   if(b.id==='sidebar-toggle'||b.id==='sidebar-year-shortcut'){toggleSidebar();return}
   if(b.id==='sidebar-backdrop'){closeDrawer();return}
   if(!catalog)return;
-  if(b.matches('.brand')){e.preventDefault();readingMenu=false;navigate('2026','bank');return}
+  if(b.matches('.brand')){e.preventDefault();readingMenu=false;navigate('2026','r1',{view:'practice'});return}
+  if(b.dataset.mode){navigate(year,unitId,{view:b.dataset.mode});return}
   if(b.dataset.type){
     const id=b.dataset.type;
     if(id==='reading'){
@@ -326,16 +357,16 @@ document.addEventListener('change',e=>{
   if(e.target.id==='pos-labels'){showLabels=e.target.checked;$('#lesson-content').classList.toggle('show-pos',showLabels);Learning.set('pos',showLabels?'on':'off')}
 });
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&drawer&&!document.querySelector('dialog[open]'))closeDrawer()});
-window.addEventListener('popstate',()=>{if(!catalog)return;const [y,id]=currentURL();if(y===year&&id===unitId){jump(location.hash.slice(1)||'main',false)}else navigate(y,id,{push:false,anchor:location.hash})});
+window.addEventListener('popstate',()=>{if(!catalog)return;const [y,id,view]=currentURL();if(y===year&&id===unitId&&view===mode){jump(location.hash.slice(1)||'main',false)}else navigate(y,id,{view,push:false,anchor:location.hash})});
 mobile.addEventListener('change',()=>{drawer=false;sidebar()});
 async function start(){
   hydrateIcons();sidebar();
   try{
-    const [y,id]=currentURL();
-    if(y==='2026' && id==='bank')loadUnit(y,id).catch(()=>{});
+    const [y,id,view]=currentURL();
+    if(y==='2026' && ['bank','r1'].includes(id))loadUnit(y,id).catch(()=>{});
     catalog=await getJSON('data/catalog.json');
     $('#year').innerHTML=Object.keys(catalog).sort().map(y=>'<option value="'+y+'">'+y+' 年</option>').join('');
-    await navigate(y,id,{push:false,anchor:location.hash,initial:true});
+    await navigate(y,id,{view,push:false,anchor:location.hash,initial:true});
   }catch{ $('#main').setAttribute('aria-busy','false');$('#lesson-content').innerHTML='<p>试卷目录暂未载入。 <button class="text-button" id="retry-catalog">重新载入</button></p>';$('#retry-catalog').onclick=start }
 }
 start();

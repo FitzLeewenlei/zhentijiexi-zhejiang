@@ -7,7 +7,7 @@ export default [
     'no-empty':['error',{allowEmptyCatch:true}],
     'no-unused-vars':['error',{argsIgnorePattern:'^_',caughtErrors:'none',ignoreRestSiblings:true}]
   }},
-  { files:['app.js','icons.js','wordcard.js','wordbook.js','account.js','learning.js','legacy-wordbook.js'],
+  { files:['app.js','practice.js','practice-store.js','ink.js','icons.js','wordcard.js','wordbook.js','account.js','learning.js','legacy-wordbook.js'],
     languageOptions:{globals:{
       ...globals.browser, Account:'readonly', Learning:'readonly', $:'readonly',
       $$:'readonly', hydrateIcons:'readonly', escapeHTML:'readonly', icon:'readonly'
@@ -15,5 +15,5 @@ export default [
     rules:{'no-redeclare':['error',{builtinGlobals:false}], 'no-unused-vars':['error',{vars:'local',argsIgnorePattern:'^_',caughtErrors:'none'}]}
   },
   { files:['icons.js','account.js','learning.js','legacy-wordbook.js'], languageOptions:{sourceType:'script'} },
-  { files:['tests/browser.mjs'], languageOptions:{globals:{...globals.browser,...globals.node}} }
+  { files:['tests/browser.mjs','tests/practice-browser.mjs'], languageOptions:{globals:{...globals.browser,...globals.node}} }
 ];

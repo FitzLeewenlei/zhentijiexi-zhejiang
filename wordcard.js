@@ -1,5 +1,7 @@
-'use strict';
-const Dictionary = (() => {
+import { createWordbook, renderExample } from './wordbook.js';
+import { nextReview } from './review.js';
+
+export const Dictionary = (() => {
   const norm = word => String(word || '').toLowerCase().replaceAll('’',"'").replace(/^[^a-z]+|[^a-z]+$/g,'');
   const labels = {n:'n. 名词',proper:'n. 专有名词',v:'v. 动词',aux:'aux. 助动词',adj:'adj. 形容词',adv:'adv. 副词',det:'det. 限定词',art:'art. 冠词',conj:'conj. 连词',prep:'prep. 介词',pron:'pron. 代词',to:'不定式符号',particle:'小品词',num:'num. 数词',interj:'int. 感叹词',contract:'缩写形式'};
   labels.link='v. 系动词';
@@ -26,6 +28,11 @@ const Dictionary = (() => {
   const importStatus = $('#wordbook-import-status');
   const fileButton = $('#wordbook-file-button');
   const fileInput = $('#wordbook-file');
+  const study = createWordbook({
+    change: changeProgress,
+    definition: studyDefinition,
+    openDictionary: item => openEntry(item, { fromBook:true })
+  });
   let importing = false;
 
   function importKey(userId){
@@ -137,25 +144,60 @@ const Dictionary = (() => {
     save.textContent=isSaved?'移出单词本':'加入单词本';
   }
   function renderBook(){
-    const content=$('#wordbook-content');
     renderImport();
+    const sync = $('#wordbook-sync-status');
+    const message = Account.user
+      ? syncError || (!remoteReady ? '正在加载云端单词本…' : '')
+      : Account.error || (Account.user === undefined ? '正在检查登录状态…' : '学习进度仅保存在本机');
+    sync.innerHTML = (message ? '<span>' + escapeHTML(message) + '</span>' : '') +
+      (syncError || Account.error ? '<button id="wordbook-retry" type="button">重试</button>' : '') +
+      (Account.user === null ? '<button id="wordbook-login" type="button">登录 / 注册</button>' : '');
     try{
-      const words=savedWords();
-      const message=Account.user
-        ? syncError || (!remoteReady ? '正在加载云端单词本…' : '')
-        : Account.error || (Account.user===undefined ? '正在检查登录状态…' : '登录后可在多设备同步。当前显示此浏览器的单词本。');
-      content.innerHTML=(message?'<p id="wordbook-sync-status" role="status">'+escapeHTML(message)+'</p>':'')+
-        (syncError || Account.error?'<div class="dictionary-actions"><button id="wordbook-retry" type="button">重试</button></div>':'')+
-        (Account.user === null?'<div class="dictionary-actions"><button id="wordbook-login" type="button">登录 / 注册</button></div>':'')+
-        (words.length?'<ul class="wordbook-list">'+words.map(item=>
-          '<li><button class="wordbook-entry" type="button" data-review-word="'+escapeHTML(item.word)+'">'+
-          '<span class="wordbook-entry-word" lang="en">'+escapeHTML(item.label)+'</span>'+
-          (item.gloss?'<span class="wordbook-entry-gloss">'+escapeHTML(item.gloss)+'</span>':'')+
-          '</button></li>'
-        ).join('')+'</ul>':(Account.user === null || remoteReady
-          ? '<p class="wordbook-empty">还没有收藏的单词。打开任意词卡，点「加入单词本」开始收集。</p>' : ''));
+      study.render(savedWords(), Account.user === null || remoteReady);
     }catch{
-      content.innerHTML='<p class="wordbook-empty" role="alert">暂时无法读取单词本，请检查浏览器的站点存储设置。</p>';
+      study.reset();
+      sync.textContent='暂时无法读取单词本，请检查浏览器的站点存储设置。';
+    }
+  }
+
+  async function changeProgress(item, change) {
+    if (mutationPending) throw new Error('正在保存单词，请稍后重试。');
+    const userId = Account.user?.id;
+    const stamp = ++syncRevision;
+    mutationPending = true;
+    let refresh = false;
+    try {
+      const body = { word: item.word, reviewCount: item.reviewCount ?? 0, ...change };
+      if (userId) {
+        const result = await Account.request('/wordbook/' + item.id, {method:'PATCH', body});
+        if (stamp !== syncRevision || userId !== Account.user?.id) return;
+        remoteWords = remoteWords.map(row => row.id === item.id ? result.item : row);
+        syncError = '';
+        return result.item;
+      }
+      if (Account.user !== null) throw new Error('正在检查登录状态，请稍后重试。');
+      const rows = localWords();
+      const current = rows.find(row => row.word === item.word);
+      if (!current || (current.reviewCount ?? 0) !== body.reviewCount) {
+        throw new Error('这张词卡已在其他页面更新，请重新打开单词本。');
+      }
+      const changes = change.rating ? nextReview(current, change.rating) : change;
+      const updated = { ...current, ...changes };
+      try {
+        localStorage.setItem(Learning.guestKey('wordbook'), JSON.stringify(
+          rows.map(row => row.word === item.word ? { ...row, ...changes } : row)
+        ));
+      } catch {
+        throw new Error('学习进度保存失败，请检查浏览器的站点存储设置。');
+      }
+      return updated;
+    } catch (error) {
+      refresh = error.status === 404 || error.code === 'REVIEW_CHANGED';
+      if (error.status === 401 || error.code === 'ACCOUNT_CHANGED') void Account.refresh();
+      throw error;
+    } finally {
+      mutationPending = false;
+      if ((refresh || stamp !== syncRevision) && Account.user) void syncWords();
     }
   }
   async function syncWords(){
@@ -188,6 +230,7 @@ const Dictionary = (() => {
         activeScope=undefined;
       }
       ++syncRevision;
+      study.reset();
       loadedAccount=userId;
       remoteWords=[];
       remoteReady=false;
@@ -196,29 +239,30 @@ const Dictionary = (() => {
       importStatus.textContent='';
       void syncWords();
     }
-    if(event.detail?.login && userId && !book.open){
+    if(event.detail?.login && userId){
       renderImport();
-      if(!importPanel.hidden)book.showModal();
+      if(!importPanel.hidden){
+        study.reset('plan');
+        if(!book.open)book.showModal();
+      }
     }
     if(book.open)renderBook();
     updateSave();
   });
   document.addEventListener('learning-refresh',event=>event.detail.tasks.push(syncWords()));
   $('#wordbook-open').addEventListener('click',()=>{
+    study.reset();
     renderBook();
     book.showModal();
     void syncWords();
   });
   $('#wordbook-close').addEventListener('click',()=>book.close());
-  $('#wordbook-content').addEventListener('click',event=>{
+  book.addEventListener('close', () => {
+    if (!book.open) study.reset();
+  });
+  $('#wordbook-sync-status').addEventListener('click',event=>{
     if(event.target.closest('#wordbook-login'))return Account.open();
     if(event.target.closest('#wordbook-retry'))return Account.error ? void Account.refresh() : void syncWords();
-    const button=event.target.closest('[data-review-word]');
-    if(!button)return;
-    try{
-      const item=savedWords().find(row=>row.word===button.dataset.reviewWord);
-      if(item)openEntry(item,Account.user?.id);
-    }catch{renderBook()}
   });
   save.addEventListener('click',async ()=>{
     const selected=activeWord;
@@ -328,18 +372,50 @@ const Dictionary = (() => {
     }
     return [...groups].map(([p,items])=>'<div class="dict-sense"><span class="dict-pos">'+escapeHTML(labels[p]||p)+'</span><span>'+items.map(escapeHTML).join('；')+'</span></div>').join('');
   }
-  function open(button,zhContext=''){
+  function sourceFor(button, source, offset) {
+    if (!source?.en) return {};
+    let text = source.en;
+    // In questions and explanations the clicked text may be one of several sentences.
+    if (!source.tokens && typeof Intl.Segmenter === 'function') {
+      const segment = new Intl.Segmenter('en', { granularity:'sentence' }).segment(text).containing(offset);
+      if (segment) {
+        text = segment.segment;
+        offset -= segment.index;
+      }
+    }
+    const label = button.textContent.trim();
+    const sourceOffset = offset - (text.length - text.trimStart().length);
+    const sourceSentence = text.trim();
+    if (sourceSentence.length > 4096 || sourceSentence.toLowerCase() === label.toLowerCase() ||
+        sourceSentence.slice(sourceOffset, sourceOffset + label.length).toLowerCase() !== label.toLowerCase()) return {};
+    return { sourceSentence, sourceOffset };
+  }
+  function open(button,source,offset){
     const word=norm(button.dataset.word);
     return openEntry({
-      word,lemma:norm(button.dataset.lemma),pos:button.dataset.pos,zhContext,
+      word,lemma:norm(button.dataset.lemma),pos:button.dataset.pos,zhContext:source?.zh || '',
+      ...sourceFor(button, source, offset),
       label:button.textContent.trim()||word,gloss:button.dataset.gloss||''
     });
   }
-  async function openEntry(item,scope){
+  async function lookup({word, lemma, pos}) {
+    const [found,base]=await Promise.all([entry(word),entry(lemma||word)]);
+    const e=(pos==='proper'&&found?.properEntry)||found||{};
+    const prototype=norm(e.prototype);
+    const b=(prototype && prototype!==(lemma||word) ? await entry(prototype) : base)||base||{};
+    return { e, b };
+  }
+  async function studyDefinition(item) {
+    const { word, pos, zhContext, gloss } = item;
+    const { e, b } = await lookup(item);
+    return renderSenses(e, b, word, pos, zhContext, gloss) ||
+      '<p class="dict-fallback">暂无释义，可打开词卡查询有道词典。</p>';
+  }
+  async function openEntry(item, { fromBook = false } = {}){
     const stamp=++generation;
     const {word,lemma,pos,label,gloss,zhContext}=item;
     activeWord=item;
-    activeScope=scope;
+    activeScope=fromBook ? Account.user?.id : undefined;
     status.textContent='';
     updateSave();
     const heading='<h2 id="dict-word" lang="en">'+escapeHTML(label)+'</h2>';
@@ -349,11 +425,8 @@ const Dictionary = (() => {
       '<p class="dict-fallback" role="status">正在加载词典…</p>';
     $('#youdao-link').href='https://dict.youdao.com/result?word='+encodeURIComponent(word)+'&lang=en';
     if(!card.open)card.showModal();
-    const [found,base]=await Promise.all([entry(word),entry(lemma||word)]);
-    if(stamp!==generation || !card.open)return;
-    const e=(pos==='proper'&&found?.properEntry)||found||{};
-    const prototype=norm(e.prototype);
-    const b=(prototype && prototype!==(lemma||word) ? await entry(prototype) : base)||base||{};
+    card.scrollTop=0;
+    const { e, b } = await lookup(item);
     if(stamp!==generation || !card.open)return;
     const exact=Boolean(e.uk||e.us||e.phone),pron=exact?e:(e.basePronunciation||b);
     const ipa=[['英',pron.uk],['美',pron.us],...(!pron.uk&&!pron.us?[['音标',pron.phone]]:[])].filter(x=>x[1]);
@@ -361,6 +434,12 @@ const Dictionary = (() => {
     const sound=ipa.length ? (exact?'':'<span class="pronun-note">原形 '+escapeHTML(spoken)+'</span>')+'<div class="phonetics">'+ipa.map(([k,v])=>'<span class="phonetic-item"><small>'+k+'</small><span class="phonetic-ipa">/'+escapeHTML(v)+'/</span><button class="audio-button" data-voice="'+(k==='美'?'2':'1')+'" data-spoken="'+escapeHTML(spoken)+'" aria-label="播放'+k+'式发音">'+icon('audio')+'</button></span>').join('')+'</div><div class="pronunciation-status" role="status"></div>':'';
     const senses=renderSenses(e,b,word,pos,zhContext,gloss);
     content.innerHTML=heading+sound+(senses?'<div class="dict-senses">'+senses+'</div>':'<p class="dict-fallback">'+(pos==='proper'?'专有名称。':'此拼写暂无可核实的词典释义。')+'</p>');
+    if(fromBook){
+      const example=document.createElement('div');
+      example.className='word-example';
+      content.append(example);
+      void renderExample(example,item);
+    }
   }
   let player;
   document.addEventListener('click',event=>{
@@ -374,11 +453,16 @@ const Dictionary = (() => {
   });
   card.addEventListener('close',()=>{
     player?.pause();
+    if(!card.open)$('#dict-content').replaceChildren();
     if(bookChanged && book.open){
       renderBook();
       $('#wordbook-close').focus();
     }
     bookChanged=false;
   });
+  if (Account.user) {
+    loadedAccount = Account.user.id;
+    void syncWords();
+  }
   return {open,labels};
 })();

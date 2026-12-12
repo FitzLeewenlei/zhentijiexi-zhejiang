@@ -5,8 +5,10 @@
 | 对象 | 兼容性与变更 |
 | --- | --- |
 | `users` | 保留 BIGINT UNSIGNED 自增主键、用户名索引、密码哈希和时间戳。用户名排序规则为大小写不敏感时复用现有唯一索引。如果既有索引区分大小写，先用只读检查确认没有大小写重名，再添加规范化的生成列与唯一索引。 |
-| `wordbook_items` | 保留主键、`(user_id,word)` 唯一索引、`user_id` 索引与级联删除外键。保留 `word VARCHAR(80)`、`label VARCHAR(120)` 和可空的 `gloss VARCHAR(255)`。仅补充可容纳旧词条的 `lemma`、`pos` 和 `zh_context` 列。 |
+| `wordbook_items` | 保留主键、`(user_id,word)` 唯一索引、`user_id` 索引与级联删除外键。保留 `word VARCHAR(80)`、`label VARCHAR(120)` 和可空的 `gloss VARCHAR(255)`。按需补充 `lemma`、`pos` 和 `zh_context` 列。 |
+| 单词本学习进度 | 在 `wordbook_items` 上增量添加 `source_sentence`、`source_offset`、`starred`、`review_rating`、`review_stage`、`review_count` 和 `next_review_at`。已有词条首次进入新词列表。升级前按下方流程由管理员执行迁移，常规发布使用只读校验。 |
 | `sessions`、`wordbook_imports`、`user_settings`、`d1_accounts` | 补建会话、导入回执、学习设置及旧身份映射表，使用与现有 `users.id` 匹配的 BIGINT UNSIGNED 外键。 |
+| `practice_sheets` | 由管理员增量新建，脚本为 `db/008_practice_sheets.sql`。主键是账号、年份和单元，外键类型与 `users.id` 一致。作答和笔迹以 JSON 保存，带并发版本号和更新时间。备份与恢复时一并核对行数和抽样记录。回滚应用代码时保留此表。 |
 | `auth_throttle` | 持久保存限流计数、时间窗口和 HMAC 键。 |
 | 既有账号和词条 | 无数据回填。原用户 ID、词条 ID、时间戳、哈希和收藏保留。已有 bcrypt 的账号继续用原密码登录。 |
 

@@ -1,7 +1,8 @@
 import { readFile } from 'node:fs/promises';
-import { schemaInfo, userIdType, wordColumns, wordbookConstraints, existingDefinition, requireWritable } from './schema.js';
+import { schemaInfo, userIdType, wordColumns, wordbookConstraints, existingDefinition, requireWritable, reviewColumns } from './schema.js';
 
 const auxiliary = [
+  ['practice_sheets', '008_practice_sheets.sql', ['user_id','exam_year','unit_id','revision','sheet','updated_at'], ['user_id','exam_year','unit_id']],
   ['sessions', '003_sessions.sql', ['id','user_id','expires_at'], ['id']],
   ['wordbook_imports', '004_wordbook_imports.sql', ['user_id','import_id','added'], ['user_id','import_id']],
   ['user_settings', '005_user_settings.sql', ['user_id','sidebar','pos','revision','updated_at'], ['user_id']],
@@ -19,7 +20,7 @@ export async function planSchema(db) {
   const [engines] = await db.query(`
     SELECT TABLE_NAME AS name, ENGINE AS engine FROM information_schema.TABLES
     WHERE TABLE_SCHEMA=DATABASE() AND TABLE_NAME IN
-    ('users','wordbook_items','sessions','wordbook_imports','user_settings','d1_accounts','auth_throttle')`);
+    ('users','wordbook_items','sessions','wordbook_imports','user_settings','d1_accounts','auth_throttle','practice_sheets')`);
   if (engines.some(table => table.engine !== 'InnoDB')) throw new Error('All account tables must use InnoDB');
   if (!users.size) {
     if (engines.length) throw new Error('Account tables exist without users; review schema');
@@ -68,7 +69,10 @@ export async function planSchema(db) {
     }
     requireWritable(words, ['user_id','word','label','lemma',words.has('part_of_speech') ? 'part_of_speech' : 'pos',
       existingDefinition(words),'zh_context','created_at'], 'wordbook_items');
-    const fields = { label: "VARCHAR(256) NOT NULL DEFAULT ''", lemma: "VARCHAR(256) NOT NULL DEFAULT ''", zh_context: 'MEDIUMTEXT NULL' };
+    const fields = {
+      label: "VARCHAR(256) NOT NULL DEFAULT ''", lemma: "VARCHAR(256) NOT NULL DEFAULT ''",
+      zh_context: 'MEDIUMTEXT NULL', ...reviewColumns
+    };
     if (!words.has('part_of_speech')) fields.pos = "VARCHAR(64) NOT NULL DEFAULT ''";
     if (!existingDefinition(words)) fields.gloss = 'VARCHAR(255) NULL';
     const additions = Object.entries(fields).filter(([key]) => !words.has(key))

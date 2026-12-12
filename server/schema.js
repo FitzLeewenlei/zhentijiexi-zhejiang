@@ -39,10 +39,20 @@ export function existingDefinition(words) {
   return ['meaning', 'gloss', 'definition'].find(name => words.has(name));
 }
 
+export const reviewColumns = {
+  source_sentence: 'TEXT NULL',
+  source_offset: 'SMALLINT UNSIGNED NULL',
+  starred: 'TINYINT UNSIGNED NOT NULL DEFAULT 0',
+  review_rating: "ENUM('again','fuzzy','familiar') NULL",
+  review_stage: 'TINYINT UNSIGNED NOT NULL DEFAULT 0',
+  review_count: 'INT UNSIGNED NOT NULL DEFAULT 0',
+  next_review_at: 'DATETIME(3) NULL'
+};
+
 export function wordColumns(words) {
   const definition = existingDefinition(words);
   const partOfSpeech = words.has('part_of_speech') ? 'part_of_speech' : 'pos';
-  for (const name of ['id', 'user_id', 'word', 'created_at', 'label', 'lemma', definition, partOfSpeech, 'zh_context']) {
+  for (const name of ['id', 'user_id', 'word', 'created_at', 'label', 'lemma', definition, partOfSpeech, 'zh_context', ...Object.keys(reviewColumns)]) {
     if (!words.has(name)) throw new Error('Missing wordbook_items.' + name + '. Run npm run db:migrate.');
   }
   const max = (key, limit) => Math.min(Number(words.get(key).maxLength) || limit, limit);

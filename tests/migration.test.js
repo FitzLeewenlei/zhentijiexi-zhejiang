@@ -78,6 +78,10 @@ test('Rehearse D1 cutover and additive MySQL schema migration', {timeout:90000},
     cli('server/migrate.js',['--verify'],app);
     assert.deepEqual(inspect().wordbookConstraints, originalSchema.wordbookConstraints);
     assert.deepEqual(await readOriginalWord(), originalWord);
+    const [[oldProgress]] = await pool.execute(
+      'SELECT source_sentence, review_rating, review_count, next_review_at, starred FROM wordbook_items WHERE user_id=CAST(? AS UNSIGNED)',
+      [before.id]);
+    assert.deepEqual(oldProgress, { source_sentence:null, review_rating:null, review_count:0, next_review_at:null, starred:0 });
     assert.deepEqual((await pool.execute('SELECT id,username,password_hash,created_at FROM users WHERE username=?',[native]))[0][0],before);
   });
 

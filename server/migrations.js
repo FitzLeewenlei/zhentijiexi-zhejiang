@@ -1,5 +1,5 @@
 import { readFile } from 'node:fs/promises';
-import { schemaInfo, userIdType, wordColumns, wordbookConstraints, existingDefinition, requireWritable } from './schema.js';
+import { schemaInfo, userIdType, wordColumns, wordbookConstraints, existingDefinition, requireWritable, reviewColumns } from './schema.js';
 
 const auxiliary = [
   ['sessions', '003_sessions.sql', ['id','user_id','expires_at'], ['id']],
@@ -68,7 +68,10 @@ export async function planSchema(db) {
     }
     requireWritable(words, ['user_id','word','label','lemma',words.has('part_of_speech') ? 'part_of_speech' : 'pos',
       existingDefinition(words),'zh_context','created_at'], 'wordbook_items');
-    const fields = { label: "VARCHAR(256) NOT NULL DEFAULT ''", lemma: "VARCHAR(256) NOT NULL DEFAULT ''", zh_context: 'MEDIUMTEXT NULL' };
+    const fields = {
+      label: "VARCHAR(256) NOT NULL DEFAULT ''", lemma: "VARCHAR(256) NOT NULL DEFAULT ''",
+      zh_context: 'MEDIUMTEXT NULL', ...reviewColumns
+    };
     if (!words.has('part_of_speech')) fields.pos = "VARCHAR(64) NOT NULL DEFAULT ''";
     if (!existingDefinition(words)) fields.gloss = 'VARCHAR(255) NULL';
     const additions = Object.entries(fields).filter(([key]) => !words.has(key))

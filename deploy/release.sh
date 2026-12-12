@@ -34,7 +34,7 @@ if [[ ! -d "$destination" ]]; then
     test -s dist/index.html && test -s dist/data/catalog.json
     printf '%s\n' "$revision" > dist/release-id.txt
     chmod -R a+rX dist server db node_modules
-    chmod a+r package.json
+    chmod a+r package.json review.js
     chmod a+rx .
   )
   mv -T "$scratch/source" "$destination"

@@ -5,9 +5,29 @@ import { spawn } from 'node:child_process';
 import { test } from 'node:test';
 import bcrypt from 'bcrypt';
 import { connect } from '../server/db.js';
+import { nextReview } from '../review.js';
 
 const password = 'test-password-123';
-const entry = { word: 'Sustain', pos: 'v', gloss: '维持', label: 'Sustain', lemma: 'sustain', zhContext: '可持续发展' };
+const entry = {
+  word: 'Sustain', pos: 'v', gloss: '维持', label: 'Sustain', lemma: 'sustain', zhContext: '可持续发展',
+  sourceSentence: 'Can we sustain this effort?', sourceOffset: 7
+};
+
+test('spaced reviews advance only when due, restart after a lapse and stop at 30 days', () => {
+  let now = Date.UTC(2026, 0, 1);
+  let card = {};
+  for (const days of [1, 2, 4, 7, 15, 30, 30]) {
+    card = nextReview(card, 'familiar', now);
+    assert.equal(Date.parse(card.nextReviewAt), now + days * 86400000);
+    assert.equal(nextReview(card, 'familiar', now + 5000).reviewStage, card.reviewStage);
+    now = Date.parse(card.nextReviewAt);
+  }
+  const lapse = nextReview(card, 'again', now);
+  assert.equal(Date.parse(lapse.nextReviewAt), now + 5 * 60000);
+  const fuzzy = nextReview(lapse, 'fuzzy', now);
+  assert.equal(Date.parse(fuzzy.nextReviewAt), now + 30 * 60000);
+  assert.equal(Date.parse(nextReview(fuzzy, 'familiar', now).nextReviewAt), now + 12 * 3600000);
+});
 
 test('MySQL-backed authentication, vocabulary and legacy import', { timeout: 45000 }, async t => {
   assert.match(process.env.DB_NAME ?? '', /_test$/, 'Use a disposable database named *_test.');
@@ -81,8 +101,13 @@ test('MySQL-backed authentication, vocabulary and legacy import', { timeout: 450
   })).cookie;
   assert.equal((await call('/auth/me', { cookie: alice })).data.user.id, account.id);
 
+  await call('/wordbook', { method: 'POST', body: {...entry, sourceOffset:0}, cookie:alice, status:400 });
   const { data: { item } } = await call('/wordbook', { method: 'POST', body: entry, cookie: alice, status: 201 });
   assert.equal(item.word, 'sustain');
+  assert.equal(item.sourceSentence, entry.sourceSentence);
+  assert.equal(item.sourceOffset, entry.sourceOffset);
+  assert.equal(item.reviewCount, 0);
+  assert.equal(item.nextReviewAt, null);
   const { data: { item: existing } } = await call('/wordbook', {
     method: 'POST', body: { word: 'sustain' }, cookie: otherDevice
   });
@@ -93,6 +118,30 @@ test('MySQL-backed authentication, vocabulary and legacy import', { timeout: 450
     method: 'POST', body: { username: usernames[1], password }, status: 201
   })).cookie;
   assert.deepEqual((await call('/wordbook', { cookie: bob })).data.items, []);
+  const reviewPath = '/wordbook/' + item.id;
+  const grade = { word: item.word, reviewCount:0, rating:'again' };
+  await call(reviewPath, { method:'PATCH', body:grade, status:401 });
+  await call(reviewPath, { method:'PATCH', body:grade, cookie:bob, status:404 });
+  await call(reviewPath, { method:'PATCH', body:{...grade,rating:'not-valid'}, cookie:alice, status:400 });
+  await call(reviewPath, { method:'PATCH', body:{...grade,starred:true}, cookie:alice, status:400 });
+  const marked = await call(reviewPath, {
+    method:'PATCH', cookie:alice, body:{word:item.word, reviewCount:0, starred:true}
+  });
+  assert.equal(marked.data.item.starred, true);
+  assert.equal(marked.data.item.reviewCount, 0);
+  const before = Date.now();
+  const attempts = await Promise.all([alice,otherDevice].map(cookie => fetch(origin + reviewPath, {
+    method:'PATCH', headers:{Cookie:cookie,'Content-Type':'application/json'}, body:JSON.stringify(grade)
+  })));
+  assert.deepEqual(attempts.map(response => response.status).sort(), [200,409]);
+  const [reviewed] = (await call('/wordbook', {cookie:otherDevice})).data.items;
+  assert.equal(reviewed.reviewCount, 1);
+  assert.equal(reviewed.rating, 'again');
+  assert.ok(Date.parse(reviewed.nextReviewAt) >= before + 5 * 60000);
+  assert.ok(Date.parse(reviewed.nextReviewAt) <= Date.now() + 5 * 60000);
+  assert.equal(reviewed.starred, true);
+  assert.equal(reviewed.sourceSentence, entry.sourceSentence);
+  assert.deepEqual((await call('/wordbook', {cookie:bob})).data.items, []);
   await call('/settings',{status:401});
   await call('/settings',{method:'PATCH',cookie:alice,body:{key:'sidebar',value:'collapsed'}});
   await call('/settings',{method:'PATCH',cookie:otherDevice,body:{key:'pos',value:'on'}});
@@ -109,21 +158,33 @@ test('MySQL-backed authentication, vocabulary and legacy import', { timeout: 450
     method: 'POST', body: entry, cookie: alice, headers: { Origin: 'https://untrusted.example' }, status: 403
   });
   const updated = await call('/wordbook/' + item.id, {
-    method: 'PUT', body: { ...entry, gloss: '支持' }, cookie: alice
+    method: 'PUT', body: { word: entry.word, gloss: '支持' }, cookie: alice
   });
   assert.equal(updated.data.item.gloss, '支持');
+  assert.equal(updated.data.item.sourceSentence, entry.sourceSentence);
+  assert.equal(updated.data.item.reviewCount, 1);
 
-  const request = { importId: randomUUID(), items: [entry, { word: 'archive' }, { word: 'Archive' }] };
+  const guest = {word:'archive', sourceSentence:'An archive.', sourceOffset:3, starred:true, ...nextReview({}, 'fuzzy')};
+  const request = { importId: randomUUID(), items: [entry, guest, { word: 'Archive' }] };
   const results = await Promise.all([alice, otherDevice].map(cookie =>
     call('/wordbook/import', { method: 'POST', cookie, body: request })));
   assert.deepEqual(results.map(({ data }) => data.alreadyImported).sort(), [false, true]);
   assert.ok(results.every(({ data }) => data.added === 1));
   const [archived, sustained] = (await call('/wordbook', { cookie: otherDevice })).data.items;
   assert.equal(archived.word, 'archive');
+  assert.equal(archived.sourceSentence, guest.sourceSentence);
+  assert.equal(archived.rating, 'fuzzy');
+  assert.equal(archived.nextReviewAt, guest.nextReviewAt);
+  assert.equal(archived.starred, true);
+  assert.equal(sustained.reviewCount, 1);
   assert.equal(sustained.gloss, '支持');
   await call('/wordbook/' + archived.id, { method: 'DELETE', cookie: alice, status: 204 });
   await call('/wordbook/import', { method: 'POST', cookie: otherDevice, body: request });
   assert.equal((await call('/wordbook', { cookie: alice })).data.items.length, 1);
+  const renamed = await call(reviewPath, {method:'PUT', cookie:alice, body:{word:'renew'}});
+  assert.equal(renamed.data.item.reviewCount, 0);
+  assert.equal(renamed.data.item.sourceSentence, null);
+  assert.equal(renamed.data.item.starred, false);
   await call('/wordbook/' + item.id, { method: 'DELETE', cookie: alice, status: 204 });
   assert.deepEqual((await call('/wordbook', { cookie: otherDevice })).data.items, []);
 

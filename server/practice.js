@@ -4,22 +4,44 @@ import { Router, json } from 'express';
 import { HttpError, invalid } from './errors.js';
 
 const catalog = JSON.parse(await readFile(new URL('../dist/data/catalog.json', import.meta.url), 'utf8'));
+const booklets = new Map();
+for (const region of ['henan', 'shandong']) {
+  const papers = JSON.parse(await readFile(new URL('../dist/'+region+'/catalog.json', import.meta.url), 'utf8'));
+  for (const [year, units] of Object.entries(papers)) {
+    for (const {sheetId} of units) booklets.set(year+'/'+sheetId, region);
+  }
+}
 const questions = new Map();
+
+function knownPaper(year, unit) {
+  return (Object.hasOwn(catalog, year) && catalog[year].some(item => item.id === unit)) ||
+    booklets.has(year+'/'+unit);
+}
 
 async function validAnswers(year, unit, answers) {
   if (!answers || typeof answers !== 'object' || Array.isArray(answers)) return false;
   const key = year + '/' + unit;
   if (!questions.has(key)) {
     // year and unit have been matched against the original, server-owned catalog.
-    const lesson = JSON.parse(await readFile(new URL('../dist/data/' + key + '.json', import.meta.url), 'utf8'));
-    questions.set(key, new Map(unit === 'writing' ? [['writing', null]] :
-      lesson.questions.map(q => [String(q.n), q.options ?? lesson.options ?? null])));
+    const region = booklets.get(key);
+    const path = region ? region+'/' + year : 'data/' + key;
+    const source = JSON.parse(await readFile(new URL('../dist/' + path + '.json', import.meta.url), 'utf8'));
+    const lesson = region ? source.units.find(u => u.sheetId === unit) : source;
+    const fields = new Map();
+    if (lesson.id === 'writing') fields.set('writing', null);
+    for (const q of lesson.questions || []) {
+      const options = q.options ?? lesson.options ?? lesson.groups?.[q.group].options ?? null;
+      fields.set(String(q.n), options);
+      if (q.pair) fields.set(q.n + '-2', options);
+      if (q.correction) fields.set(q.n + '-fix', null);
+    }
+    questions.set(key, fields);
   }
   const keys = questions.get(key);
   return Object.entries(answers).every(([number, text]) => {
     const options = keys.get(number);
     return typeof text === 'string' && keys.has(number) &&
-      (options ? Object.hasOwn(options, text) : text.length <= (unit === 'writing' ? 20000 : 3000));
+      (options ? Object.hasOwn(options, text) : text.length <= (number === 'writing' ? 20000 : 3000));
   });
 }
 
@@ -44,7 +66,7 @@ export function practiceRouter(pool) {
   const ownership = 'user_id=CAST(? AS UNSIGNED) AND exam_year=? AND unit_id=?';
   router.all(route, (req, res, next) => {
     const { year, unit } = req.params;
-    if (!Object.hasOwn(catalog, year) || !catalog[year].some(item => item.id === unit)) {
+    if (!knownPaper(year, unit)) {
       throw new HttpError(404, 'UNKNOWN_PAPER', '未找到该试题。');
     }
     res.locals.key = [req.user.id, Number(year), unit];

@@ -75,8 +75,21 @@ export async function guestInk(base, context) {
   assert.equal(await page.locator('.brand-name').textContent(),'浙江省专升本英语历年真题');
   assert.deepEqual(await page.locator('.mode-nav .type-card-name').allTextContents(),['刷题','历年真题解析','我的单词本']);
   assert.equal(await page.locator('#year option').count(),14);
-  assert.equal(await page.locator('#type-nav [data-unit]').count(),11);
-  await page.locator('#ink-open').click();
+  const directory = page.locator('#type-nav');
+  const colors = () => directory.locator('[data-type]').evaluateAll(rows =>
+    rows.map(row => getComputedStyle(row).backgroundColor));
+  assert.deepEqual(await directory.locator('.type-card-name').allTextContents(),
+    ['选词填空','阅读理解','七选五','完形填空','简答题','汉译英','英译汉','写作']);
+  assert.doesNotMatch(await directory.textContent(), /\d|Passage/);
+  assert.equal(await directory.locator('#reading-menu [data-unit]:visible').count(),4);
+  const palette = await colors();
+  assert.equal(new Set(palette).size,8);
+  await directory.locator('[data-unit=r2]').click();
+  await page.locator('#exam-paper.paper-r2').waitFor();
+  await directory.locator('[data-unit=r1]').click();
+  await page.locator('#exam-paper.paper-r1').waitFor();
+  assert.equal(await page.locator('#ink-panel').isVisible(),false);
+  await page.getByRole('button',{name:'笔迹', exact:true}).click();
   const word = page.locator('.exam-passage [data-pin]').nth(12);
   await page.locator('[data-color="2"]').click();
   await page.locator('[data-width="4"]').click();
@@ -95,18 +108,71 @@ export async function guestInk(base, context) {
   await page.locator('[data-tool=redo]').click();
   assert.equal(await lines(page).count(),1);
   await page.locator('[data-tool=back]').click();
+  assert.ok(await lines(page).first().isHidden());
+  await page.locator('#ink-open').click();
+  assert.ok(await lines(page).first().isVisible());
+  await page.locator('[data-tool=move]').click();
   await page.locator('[data-pick="1"][data-value=B]').click();
+  assert.ok(await page.locator('#ink-panel').isHidden());
+  assert.ok(await lines(page).first().isHidden());
   await page.locator('#draft-status').filter({hasText:'已保存到本机'}).waitFor();
   await page.reload();
   await page.locator('#ink-open').waitFor();
   assert.equal(await lines(page).count(),1);
+  assert.ok(await lines(page).first().isHidden());
   assert.equal(await page.locator('[data-pick="1"][aria-pressed=true]').getAttribute('data-value'),'B');
+  await page.selectOption('#province','henan');
+  await page.locator('.exam-passage [data-word=Trees]').first().waitFor();
+  await page.locator('#ink-open').waitFor();
+  assert.equal(await lines(page).count(),0);
+  assert.equal(await page.locator('[data-pick][aria-pressed=true]').count(),0);
+  await page.locator('[data-pick="1"][data-value=C]').click();
+  await page.locator('#draft-status').filter({hasText:'已保存到本机'}).waitFor();
+  await page.locator('#practice-actions [data-check]').click();
+  await page.locator('#check-dialog').getByText(/暂不评分/).waitFor();
+  await page.locator('#check-dialog [data-close]').first().click();
+  await page.goBack();
+  await page.locator('#ink-open').waitFor();
+  assert.equal(await page.locator('#province').inputValue(),'zhejiang');
+  assert.equal(await lines(page).count(),1);
+  assert.equal(await page.locator('[data-pick="1"][aria-pressed=true]').getAttribute('data-value'),'B');
+  await page.goForward();
+  await page.locator('#ink-open').waitFor();
+  assert.equal(await page.locator('[data-pick="1"][aria-pressed=true]').getAttribute('data-value'),'C');
+  await page.selectOption('#province','shandong');
+  await page.locator('#ink-open').waitFor();
+  assert.equal(await lines(page).count(),0);
+  assert.equal(await page.locator('[data-pick][aria-pressed=true]').count(),0);
+  await page.locator('[data-pick="11"][data-value=D]').click();
+  await page.locator('#draft-status').filter({hasText:'已保存到本机'}).waitFor();
+  await page.selectOption('#year','2004');
+  await page.locator('[data-type=terms]').click();
+  await page.locator('#ink-open').waitFor();
+  await page.selectOption('[data-response="51"]','A');
+  await page.selectOption('[data-response="51-2"]','S');
+  await page.locator('#draft-status').filter({hasText:'已保存到本机'}).waitFor();
+  await page.reload();
+  await page.locator('#ink-open').waitFor();
+  assert.equal(await page.locator('[data-response="51"]').inputValue(),'A');
+  assert.equal(await page.locator('[data-response="51-2"]').inputValue(),'S');
+  assert.match(await page.locator('.exam-progress').textContent(),/2\s*\/\s*10/);
+  await page.locator('#practice-actions [data-check]').click();
+  assert.match(await page.locator('.exam-result').first().textContent(),/A · Television Engineering.*S · Types Of Historical Carriages/);
+  await page.locator('#check-dialog [data-close]').first().click();
+  await page.selectOption('#year','2026');
+  await page.locator('[data-type=reading]').click();
+  await page.locator('#ink-open').waitFor();
+  assert.equal(await page.locator('[data-pick="11"][aria-pressed=true]').getAttribute('data-value'),'D');
+  await page.selectOption('#province','zhejiang');
+  await page.locator('#ink-open').waitFor();
   await page.setViewportSize({width:390,height:844});
   await page.waitForFunction(() => {
     const word = document.querySelectorAll('.exam-passage [data-pin]')[12].getBoundingClientRect();
     const path = document.querySelector('.ink-layer path').getBoundingClientRect();
     return Math.abs(path.x - word.x) < 4 && Math.abs(path.y-word.y-word.height/2) < 2;
   });
+  assert.ok(await page.evaluate(() => document.querySelector('#ink-open').getBoundingClientRect().left >=
+    document.querySelector('.exam-passage').getBoundingClientRect().right));
   // Windows Chrome can restore the previous question's scroll position on reload.
   // Let the desktop sidebar's resize animation finish before using touch coordinates.
   await page.evaluate(async () => {
@@ -114,6 +180,7 @@ export async function guestInk(base, context) {
     await Promise.allSettled(document.querySelector('#main-shell').getAnimations().map(animation => animation.finished));
   });
   await page.locator('#ink-open').click();
+  assert.ok(await lines(page).first().isVisible());
   await other.scrollIntoViewIfNeeded();
   const pos = await other.boundingBox();
   await page.touchscreen.tap(pos.x + 6, pos.y + 8);
@@ -133,6 +200,8 @@ export async function guestInk(base, context) {
   await page.locator('#check-dialog [data-mode=analysis]').click();
   await page.locator('#answers').waitFor();
   assert.equal(await page.locator('#ink-open').count(),0);
+  assert.deepEqual(await colors(),palette);
+  assert.match(await directory.textContent(), /Passage One/);
   await page.goBack();
   await page.locator('#ink-open').waitFor();
   assert.equal(await page.locator('[data-pick="1"][aria-pressed=true]').count(),1);
@@ -158,7 +227,7 @@ export async function guestInk(base, context) {
   assert.equal(await page.locator('textarea').inputValue(),'My writing <script>test</script>');
   await page.locator('#sidebar-toggle').click();
   await page.selectOption('#year','2019');
-  await page.locator('#type-nav [data-unit=writing]').click();
+  await page.locator('#type-nav [data-type=writing]').click();
   await page.locator('#ink-open').waitFor();
   assert.equal(await page.locator('textarea').inputValue(),'');
   await page.locator('.source-figure').waitFor();
@@ -180,7 +249,9 @@ export async function accountInk(base, first, second) {
   await practice(b,base,2026,'bank');
   assert.equal(await b.locator('[data-response="26"]').inputValue(),'B');
   assert.equal(await lines(b).count(),1);
+  assert.ok(await lines(b).first().isHidden());
   await b.locator('#ink-open').click();
+  assert.ok(await lines(b).first().isVisible());
   await b.locator('[data-tool=clear]').click();
   await saved(b);
   await a.selectOption('[data-response="26"]','C');

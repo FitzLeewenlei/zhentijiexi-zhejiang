@@ -1,4 +1,5 @@
 import { execFileSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 
@@ -25,3 +26,69 @@ for (let year=2013; year<=2026; year++) {
 }
 assert.equal(total,154);
 console.log('Verified 14 years, 154 lessons, source texts, dictionary and image against both baselines.');
+
+// Fingerprint the question-only conversion after round-tripping it against the DOCX.
+const papers = JSON.parse(await readFile('henan/catalog.json', 'utf8'));
+const digest = createHash('sha256');
+assert.equal(Object.keys(papers).length,21);
+let numbered=0;
+for (let year=2006;year<=2026;year++){
+  const { units, ...info } = JSON.parse(await readFile('henan/'+year+'.json','utf8'));
+  digest.update(JSON.stringify({...info,units}));
+  assert.equal(info.year,year);
+  assert.deepEqual(units.map(({id,sheetId,title,topic})=>({id,sheetId,title,...(topic?{topic}:{})})),papers[year]);
+  const keys=new Set(units.map(u=>u.sheetId));
+  assert.equal(keys.size,units.length);
+  for(const key of keys)assert.match(key,/^hn-[a-z0-9]{1,5}$/);
+  assert.equal(units.filter(u=>u.id==='writing' && u.prompt.length).length,1);
+  const numbers=units.flatMap(u=>u.questions.map(q=>q.n));
+  assert.deepEqual(numbers,Array.from({length:year<=2020?100:70},(_,i)=>i+1));
+  numbered+=numbers.length;
+}
+digest.update(JSON.stringify(papers));
+assert.equal(digest.digest('hex'),'f226c4d9dd49d5a17990f4468ffaee15bc7dbc4e61cc0d50868048a9481b10de');
+assert.equal(numbered,1920);
+console.log('Verified all 21 Henan papers, 1,920 numbered questions, 21 writing prompts and separate sheet identifiers.');
+
+// Shandong's omissions and numbering vary by year; never renumber a skipped section.
+const shandong = JSON.parse(await readFile('shandong/catalog.json', 'utf8'));
+const sdDigest = createHash('sha256');
+assert.equal(Object.keys(shandong).length, 23);
+let count = 0, pairs = 0, underlines = 0;
+for (let year=2004;year<=2026;year++) {
+  const paper = JSON.parse(await readFile('shandong/'+year+'.json','utf8'));
+  sdDigest.update(JSON.stringify(paper));
+  const { units } = paper;
+  assert.equal(paper.year,year);
+  assert.equal(Boolean(paper.omission),year<2020);
+  assert.deepEqual(units.map(({id,sheetId,title,topic})=>({id,sheetId,title,...(topic?{topic}:{})})),shandong[year]);
+  assert.equal(new Set(units.map(u=>u.sheetId)).size,units.length);
+  assert.equal(units.filter(u=>u.id==='writing' && u.prompt.length).length,1);
+  const numbers = units.flatMap(u=>u.questions.map(q=>q.n));
+  const [start,end] = year===2004 ? [11,70] : year===2005 ? [21,80] :
+    year<2009 ? [16,65] : year<2020 ? [21,80] : [1,32];
+  const expected = Array.from({length:end-start+1},(_,i)=>start+i)
+    .filter(n=>year<2013 || year>=2020 || n<63 || n>70);
+  assert.deepEqual(numbers,expected);
+  count+=numbers.length;
+  for (const u of units) {
+    assert.match(u.sheetId,/^sd-[a-z0-9]{1,5}$/);
+    if (u.groups) {
+      for (const q of u.questions) {
+        assert.ok(u.groups[q.group].options.A);
+        if (q.pair) pairs++;
+      }
+    }
+    if (u.options) assert.deepEqual(u.passages.flatMap(p=>p.spans.map(s=>s[2])),u.questions.map(q=>q.n));
+    for (const p of u.passages) {
+      for (const [a,b] of p.targets||[]) {
+        assert.ok(a>=0 && b>a && b<=p.en.length);
+        underlines++;
+      }
+    }
+  }
+}
+sdDigest.update(JSON.stringify(shandong));
+assert.equal(sdDigest.digest('hex'),'1a058ea560c2ce4bf2c1e153024176e53dcb413c948827fed70a7837a94fd398');
+assert.deepEqual([count,pairs,underlines],[1098,10,27]);
+console.log('Verified all 23 Shandong papers, 1,098 numbered questions, 23 writing tasks and 27 underlined ranges.');

@@ -8,7 +8,7 @@ function toolbox() {
   const tool = (name, label, glyph) => '<button type="button" data-tool="' + name + '" title="' + label +
     '" aria-label="' + label + '">' + icon(glyph) + '<span>' + label + '</span></button>';
   return '<button type="button" id="ink-open" aria-controls="ink-panel" aria-expanded="false">' +
-    icon('pen') + '笔迹</button><div id="ink-panel" role="group" aria-label="笔迹工具" hidden>' +
+    icon('pen') + '<span>笔迹</span></button><div id="ink-panel" role="group" aria-label="笔迹工具" hidden>' +
     '<div class="ink-head"><strong>笔迹</strong><span role="status" id="ink-status"></span>' +
     tool('back','返回','back') + '</div>' +
     '<div class="ink-swatches">' + colors.map(([name,color],i) =>
@@ -57,8 +57,11 @@ export function createInk(paper, tools, change) {
 
   function syncButtons() {
     const paint = !panel.hidden && mode !== 'move';
+    layer.classList.toggle('ink-visible', !panel.hidden);
     layer.classList.toggle('inking', paint);
     layer.classList.toggle('erasing', mode === 'eraser');
+    opener.classList.toggle('has-notes', rows.length > 0);
+    opener.title = rows.length ? '查看本节笔迹' : '打开笔迹';
     for (const el of $$('[data-color]', panel)) {
       el.setAttribute('aria-pressed',String(Number(el.dataset.color) === (mode === 'marker' ? markerColor : penColor)));
     }
@@ -212,6 +215,7 @@ export function createInk(paper, tools, change) {
   for (const name of ['pointerup','pointercancel','lostpointercapture']) layer.addEventListener(name,finish,options);
 
   function toggle(open) {
+    if (!open && panel.hidden) return;
     finish();
     panel.hidden = !open;
     opener.hidden = open;

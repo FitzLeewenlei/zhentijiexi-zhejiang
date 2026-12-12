@@ -146,7 +146,13 @@ main {max-width:1120px;padding-top:26px;padding-bottom:24px}
 .study-ratings small {display:block;margin-top:3px;font-size:12px}
 .study-answer {font-size:14px;line-height:1.75;margin:20px 0;padding:17px 19px;background:#f7f8fb;border-radius:14px}
 .study-definition {display:grid;gap:6px}
-.study-answer p {margin-top:8px;color:#525968}
+.word-example:empty {display:none}
+.word-example {margin-top:15px;overflow-wrap:anywhere;text-align:left}
+.study-answer .word-example {border-top:1px solid #dfe5ef;padding-top:13px}
+#dict-content .word-example {margin-top:18px;padding:15px 17px;border-radius:13px;background:#f5f8fc}
+.word-example .study-sentence {margin:0;font-size:18px;line-height:1.6;color:var(--navy)}
+.word-example .example-translation {font-size:14px;line-height:1.8;color:#525e71}
+.word-example .study-sentence + .example-translation {margin-top:9px}
 .study-answer .study-link {margin-top:8px;font-size:13px}
 .study-result {gap:10px;font-size:14px;color:#505767;flex-wrap:wrap}
 .study-result span:first-child,.plan-when span {font-size:12px;font-weight:600;padding:4px 9px;border-radius:7px;background:var(--rating-bg);color:var(--rating-ink)}

@@ -13,6 +13,8 @@ assert.ok(health.ok && (await health.json()).isolatedTest === true,
   'Use the test server connected to zhejiang_exam_test. No browser test accounts were created.');
 const cat = JSON.parse(await readFile(new URL('../data/catalog.json', import.meta.url), 'utf8'));
 const lessons = Object.entries(cat).flatMap(([year, units]) => units.map(unit => ({ year, ...unit })));
+const henan = JSON.parse(await readFile(new URL('../henan/catalog.json', import.meta.url), 'utf8'));
+const shandong = JSON.parse(await readFile(new URL('../shandong/catalog.json', import.meta.url), 'utf8'));
 const browser = await chromium.launch({
   executablePath: process.env.CHROMIUM_PATH || '/usr/bin/chromium',
   args: ['--disable-dev-shm-usage']
@@ -43,6 +45,109 @@ async function authenticate(page, username, register) {
   assert.equal(await page.locator('#account-open').innerText(), username);
 }
 
+async function verifyExample(root, en, zh, label) {
+  const example = root.locator(':is(.dict-senses, .study-definition) + .word-example');
+  await example.locator('.example-translation').waitFor();
+  assert.equal(await root.locator('.study-sentence').count(), 1);
+  assert.equal(await example.locator('.study-sentence').textContent(), en);
+  assert.equal(await example.locator('.study-sentence + .example-translation').textContent(), zh);
+  const selected = example.locator('strong');
+  assert.equal(await selected.textContent(), label);
+  assert.ok(await selected.evaluate(el => Number(getComputedStyle(el).fontWeight) >= 700 &&
+    getComputedStyle(el).color !== getComputedStyle(el.parentNode).color));
+}
+
+async function verifyBooklet(page, year, region, name, years) {
+  const { units } = JSON.parse(await readFile(new URL('../'+region+'/'+year+'.json', import.meta.url), 'utf8'));
+  await page.goto(base+'/?province='+region+'&mode=practice&year='+year+'&unit='+units[0].id);
+  await page.locator('#ink-open').waitFor();
+  assert.equal(await page.locator('#province').inputValue(),region);
+  assert.equal(await page.locator('#year option').count(),years);
+  assert.equal(await page.locator('#year').inputValue(),year);
+  assert.equal(await page.locator('.brand-name').textContent(),name+'专升本英语历年真题');
+  assert.doesNotMatch(await page.locator('#type-nav').textContent(), /\d|Passage/);
+  for (const [index, unit] of units.entries()) {
+    if (index) await page.locator('.exam-pager [data-unit='+unit.id+']').evaluate(b=>b.click());
+    const paper=page.locator('#exam-paper.paper-'+unit.id);
+    await paper.waitFor();
+    await page.locator('#ink-open').waitFor();
+    const state=await paper.evaluate(el=>({
+      numbers:[...el.querySelectorAll('[data-question]')].map(n=>Number(n.dataset.question)),
+      fields:[...el.querySelectorAll('[data-response]')].map(n=>n.dataset.response),
+      choices:[...el.querySelectorAll('[data-pick] > span')].map(n=>n.textContent),
+      overflow:el.scrollWidth-el.clientWidth
+    }));
+    const q=unit.questions;
+    assert.deepEqual(state.numbers, unit.options ? [] : q.map(it=>it.n));
+    assert.deepEqual(state.choices,q.flatMap(it=>Object.values(it.options||{})));
+    const fields=q.filter(it=>!it.options).flatMap(it=>it.pair ? [String(it.n),it.n+'-2'] : [String(it.n)]);
+    if (unit.id==='cloze') fields.push(...q.map(it=>String(it.n)));
+    if (unit.id==='writing') fields.push('writing');
+    fields.push(...q.filter(it=>it.correction).map(it=>it.n+'-fix'));
+    assert.deepEqual(state.fields,fields,year+'/'+unit.id);
+    assert.ok(state.overflow<=1,year+'/'+unit.id+' overflows');
+    if (region==='shandong') {
+      assert.equal(await paper.locator('.paper-omission').count(),year<2020?1:0);
+      assert.equal(await paper.locator('table').count(),unit.table?1:0);
+      if (unit.groups) {
+        const pools=await paper.locator('.exam-pool').evaluateAll(all=>all.map(el=>el.children.length));
+        assert.deepEqual(pools,unit.groups.map(g=>Object.keys(g.options).length));
+      }
+    }
+    await page.locator('.mode-nav [data-mode=analysis]').evaluate(b=>b.click());
+    await page.locator('.original-sheet').waitFor();
+    assert.equal(await page.locator('.original-sheet h2').textContent(),unit.heading);
+    if (unit.groups) assert.equal(await page.locator('.original-sheet .matching-row').count(),q.length);
+    if (unit.table) assert.equal(await page.locator('.original-sheet table td').count(),4);
+    assert.match(await page.locator('.original-guide').innerText(),/暂无答案/);
+    await page.locator('.mode-nav [data-mode=practice]').evaluate(b=>b.click());
+    await paper.waitFor();
+  }
+}
+
+async function verifySharedBook(first,second,word) {
+  const a=await first.newPage(), b=await second.newPage();
+  await a.goto(base);
+  await a.locator('#ink-open').waitFor();
+  await a.selectOption('#province','henan');
+  await a.locator('#ink-open').waitFor();
+  await a.locator('.exam-passage [data-word=companions]').first().click();
+  await a.locator('#dict-content .dict-sense').first().waitFor();
+  await a.locator('#wordbook-save').click();
+  await a.getByText('已同步到云端。').waitFor();
+  await a.locator('#dict-close').click();
+  await a.selectOption('#province','shandong');
+  await a.locator('#ink-open').waitFor();
+  await a.locator('.exam-passage [data-word=situation]').first().click();
+  await a.locator('#dict-content .dict-sense').first().waitFor();
+  await a.locator('#wordbook-save').click();
+  await a.getByText('已同步到云端。').waitFor();
+  await a.locator('#dict-close').click();
+  await openLesson(b,2026,'r1');
+  await b.locator('#wordbook-open').click();
+  await b.locator('[data-book-view=plan]').click();
+  const henanWord=b.locator('[data-review-word=companions]');
+  await henanWord.waitFor();
+  assert.equal(await b.locator('[data-review-word='+JSON.stringify(word)+']').count(),1);
+  await b.locator('[data-review-word=situation]').click();
+  const sdSource=b.locator('#dict-content .study-sentence');
+  await sdSource.waitFor();
+  assert.equal(await sdSource.textContent(),'Almost everyone has faced this situation.');
+  assert.equal(await sdSource.locator('strong').textContent(),'situation');
+  await b.locator('#wordbook-save[aria-pressed=true]').click();
+  await b.getByText('已移出单词本。').waitFor();
+  await b.locator('#dict-close').click();
+  await henanWord.click();
+  const source=b.locator('#dict-content .study-sentence');
+  await source.waitFor();
+  assert.equal(await source.textContent(),'Trees are close companions in our daily life.');
+  assert.equal(await source.locator('strong').textContent(),'companions');
+  await b.locator('#wordbook-save[aria-pressed=true]').click();
+  await b.getByText('已移出单词本。').waitFor();
+  await a.close();
+  await b.close();
+}
+
 try {
   const reader = await context();
   // The public lesson sweep is independent of account state and would otherwise consume the IP rate-limit budget.
@@ -61,10 +166,14 @@ try {
       assert.ok(await content.locator('section, .editor-note').count(), year + '/' + id);
       await verifyPracticeRoute(page,year,id);
     }
+    for (const y of Object.keys(henan).filter((_y,i)=>i%workers.length===index)) await verifyBooklet(page,y,'henan','河南省',21);
+    for (const y of Object.keys(shandong).filter((_y,i)=>i%workers.length===index)) await verifyBooklet(page,y,'shandong','山东省',23);
     assert.deepEqual(errors, []);
   }));
   await reader.close();
   await guestInk(base, context);
+  console.log('Opened '+Object.values(henan).flat().length+' Henan sections in practice and original-text views.');
+  console.log('Opened '+Object.values(shandong).flat().length+' Shandong sections in practice and original-text views.');
   console.log('Opened ' + lessons.length + ' analysis and practice routes each across ' + Object.keys(cat).length + ' years.');
 
   const username = 'Browser-' + randomUUID().slice(0, 14);
@@ -125,6 +234,8 @@ try {
 
   const sentenceId = Number(await wordButton.getAttribute('data-sid'));
   const source = await page.locator('#sentences .sentence-line').nth(sentenceId).textContent();
+  const translation = await page.locator('#sentences .translation p').nth(sentenceId).textContent();
+  const label = await wordButton.textContent();
   await page.locator('#wordbook-open').click();
   const card = page.locator('#wordbook-content');
   await card.locator('.study-sentence strong').waitFor();
@@ -137,6 +248,10 @@ try {
   await card.locator('[data-star][aria-pressed=true]').waitFor();
   await card.locator('[data-reveal]').click();
   await card.locator('.study-definition .dict-sense').first().waitFor();
+  await verifyExample(card, source, translation, label);
+  await card.locator('[data-dictionary]').click();
+  await verifyExample(page.locator('#dict-content'), source, translation, label);
+  await page.locator('#dict-close').click();
   await page.route('**/api/wordbook/*', route =>
     route.request().method() === 'PATCH' ? route.abort() : route.continue());
   await card.locator('[data-grade=again]').click();
@@ -169,6 +284,7 @@ try {
   await other.getByRole('button', { name: username }).waitFor();
   await other.locator('body.sidebar-collapsed').waitFor();
   await accountInk(base, first, second);
+  await verifySharedBook(first, second, word);
   await other.waitForFunction(()=>document.querySelector('#pos-labels')?.checked);
   await changePreference(other,()=>other.locator('#sidebar-toggle').click());
   await page.locator('#account-open').click();
@@ -181,8 +297,11 @@ try {
   await other.locator('[data-filter=starred]').click();
   assert.equal(await other.locator('[data-review-word]').count(), 1);
   assert.equal(await other.locator('.plan-when .rating-again').textContent(), '不认识');
+  await other.locator('[data-review-word]').click();
+  await verifyExample(other.locator('#dict-content'), source, translation, label);
+  await other.locator('#dict-close').click();
   await other.locator('[data-practice]').click();
-  assert.equal(await other.locator('.study-sentence').textContent(), source);
+  assert.equal(await other.locator('#wordbook-content .study-sentence').textContent(), source);
   await other.locator('[data-grade=fuzzy]').click();
   await other.locator('[data-next]').click();
   await other.locator('[data-book-view=plan]').click();
@@ -269,7 +388,7 @@ try {
   await mobilePage.locator('#dict-close').click();
   await mobilePage.locator('#sidebar-toggle').click();
   await mobilePage.locator('#wordbook-open').click();
-  const prompt = mobilePage.locator('.study-sentence');
+  const prompt = mobilePage.locator('#wordbook-content .study-sentence');
   const sentenceText = await prompt.textContent();
   assert.equal(await prompt.locator('strong').count(), 1);
   assert.equal(await prompt.locator('strong').evaluate(el => el.previousSibling.textContent.length),
@@ -278,6 +397,10 @@ try {
     Number(getComputedStyle(el).fontWeight) >= 700 && getComputedStyle(el).color !== getComputedStyle(el.parentNode).color));
   assert.ok(await mobilePage.locator('#wordbook-dialog').evaluate(el => el.scrollWidth <= el.clientWidth));
   await mobilePage.locator('[data-grade=again]').click();
+  const oldTranslation = await mobilePage.locator('#sentences .translation p').first().textContent();
+  await verifyExample(mobilePage.locator('#wordbook-content'), sentenceText, oldTranslation, "it's");
+  assert.equal(await prompt.locator('strong').evaluate(el => el.previousSibling.textContent.length),
+    sentenceText.lastIndexOf("it's"));
   await mobilePage.locator('[data-next]').click();
   await mobilePage.getByText('本轮已完成').waitFor();
   await openLesson(mobilePage, 2026, 'bank');
@@ -287,20 +410,25 @@ try {
   await mobilePage.locator('[data-book-view=plan]').click();
   await mobilePage.locator('.plan-when .rating-again').waitFor();
   assert.ok(await mobilePage.locator('#wordbook-dialog').evaluate(el => el.scrollWidth <= el.clientWidth));
+  await mobilePage.locator('[data-review-word]').click();
+  await verifyExample(mobilePage.locator('#dict-content'), sentenceText, oldTranslation, "it's");
+  assert.ok(await mobilePage.locator('#dictionary-dialog').evaluate(el => el.scrollWidth <= el.clientWidth));
+  await mobilePage.locator('#dict-close').click();
   await mobilePage.evaluate(() => {
     const rows = JSON.parse(localStorage.getItem('zhejiang-wordbook'));
     rows[0].nextReviewAt = new Date(Date.now() - 1000).toISOString();
+    delete rows[0].zhContext;
     rows.unshift({ word:'newest', label:'newest' });
     localStorage.setItem('zhejiang-wordbook', JSON.stringify(rows));
   });
   await mobilePage.locator('#wordbook-close').click();
   await mobilePage.locator('#wordbook-open').click();
-  await mobilePage.locator('.study-sentence strong').waitFor();
+  await prompt.locator('strong').waitFor();
   assert.equal(await prompt.textContent(), sentenceText);
   await mobilePage.locator('[data-grade=familiar]').click();
+  await verifyExample(mobilePage.locator('#wordbook-content'), sentenceText, oldTranslation, "it's");
   await mobilePage.locator('[data-next]').click();
   assert.equal(await mobilePage.locator('.study-prompt h3').textContent(), 'newest');
-  const oldTranslation = await mobilePage.locator('#sentences .translation p').first().textContent();
   const original = await mobilePage.locator('#sentences .sentence-line').first().textContent();
   await mobilePage.evaluate(zhContext => {
     localStorage.setItem('zhejiang-wordbook', JSON.stringify([{word:'classmates', zhContext}]));
@@ -314,6 +442,9 @@ try {
   assert.ok(!(await mobilePage.locator('#wordbook-content').textContent()).includes(oldTranslation));
   await mobilePage.locator('[data-book-view=plan]').click();
   await mobilePage.locator('[data-filter=new]').click();
+  await mobilePage.locator('[data-review-word=classmates]').click();
+  await verifyExample(mobilePage.locator('#dict-content'), original, oldTranslation, 'classmates');
+  await mobilePage.locator('#dict-close').click();
   await mobilePage.locator('[data-practice]').click();
   await mobilePage.locator('[data-star]').click();
   await mobilePage.locator('[data-star][aria-pressed=true]').waitFor();

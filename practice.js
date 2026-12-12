@@ -9,23 +9,16 @@ const ranges = {
 const passages = { r1:'Passage One', r2:'Passage Two', r3:'Passage Three', r4:'Passage Four' };
 const sectionName = item => passages[item.id] ? item.title + ' ' + item.id.slice(1) : item.title;
 
-export function practiceNav(sections, active) {
-  return sections.map(({id, title}, i) => '<button type="button" class="paper-link" data-unit="' + id +
-    '" title="' + sectionName({id,title}) + '" ' + (active === id ? 'aria-current="page"' : '') +
-    '><span class="paper-index">' + String(i+1).padStart(2, '0') + '</span><span class="paper-unit">' +
-    sectionName({id,title}) + '</span><span class="paper-range">' + ranges[id] + '</span></button>').join('');
-}
-
 // Anchors are stable across line wrapping, sidebar toggles and screen rotation.
 const pinned = text => String(text ?? '').split(/(\s+)/).map(t => !t.trim() ? t : '<span data-pin>' + E(t) + '</span>').join('');
-function blank(number, opts) {
-  return '<label class="exam-blank" data-pin><b>' + number + '</b>' +
-    '<select data-response="' + number + '" aria-label="第 ' + number + ' 题"><option value="">—</option>' +
+function blank(number, opts, label=number, description='第 ' + number + ' 题') {
+  return '<label class="exam-blank" data-pin><b>' + label + '</b>' +
+    '<select data-response="' + number + '" aria-label="' + E(description) + '"><option value="">—</option>' +
     Object.entries(opts).map(([k,v]) => '<option value="' + E(k) + '">' + E(k + '. ' + v) + '</option>').join('') +
     '</select><span aria-hidden="true">—</span>' + icon('chevron') + '</label>';
 }
 
-function article(unit) {
+function article(unit, lookupText, original=false) {
   const questions = new Map(unit.questions.map(q => [q.n,q]));
   const underlined = new Set(unit.underlined || []);
   for (const q of unit.questions) {
@@ -33,7 +26,8 @@ function article(unit) {
     if (part) underlined.add(part[1]);
   }
   return '<div class="exam-passage" lang="en">' + unit.passages.map(p => {
-    const marks = p.spans.map(([start,end,n]) => ({start,end,n,blank:true}));
+    const fragment=(start,end)=>lookupText ? lookupText(p.en,null,-1,start,end) : pinned(p.en.slice(start,end));
+    const marks = original ? [] : p.spans.map(([start,end,n]) => ({start,end,n,blank:true}));
     for (const [start,end,n] of p.targets || []) marks.push({start,end,n});
     for (const word of underlined) {
       const start = p.en.toLowerCase().indexOf(word.toLowerCase());
@@ -42,27 +36,65 @@ function article(unit) {
     let html = '', cursor = 0;
     for (const m of marks.sort((a,b) => a.start - b.start)) {
       if (m.start < cursor) continue;
-      html += pinned(p.en.slice(cursor,m.start));
+      html += fragment(cursor,m.start);
       if (m.blank) html += blank(m.n, unit.options || questions.get(m.n).options);
       else html += (m.n ? '<b class="exam-tag" data-pin>' + m.n + '</b> ' : '') +
-        '<u>' + pinned(p.en.slice(m.start,m.end)) + '</u>';
+        '<u>' + fragment(m.start,m.end) + '</u>';
       cursor = m.end;
     }
-    return '<p>' + html + pinned(p.en.slice(cursor)) + '</p>';
+    return (lookupText?'<p data-pin>':'<p>') + html + fragment(cursor,p.en.length) + '</p>';
   }).join('') + '</div>';
 }
-function prompt(unit) {
+function prompt(unit, text) {
   const figure = unit.figure ? '<figure><img data-pin class="source-figure" src="' + E(unit.figure.src) +
     '" alt="' + E(unit.figure.alt) + '"></figure>' : '';
   const table = unit.table ? '<figure><table class="source-table"><thead><tr>' +
     unit.table.headers.map(t => '<th>' + pinned(t) + '</th>').join('') + '</tr></thead><tbody>' +
     unit.table.rows.map(row => '<tr>' + row.map(t => '<td>' + pinned(t) + '</td>').join('') + '</tr>').join('') +
     '</tbody></table></figure>' : '';
-  return unit.prompt.map((t,i) => '<p>' + pinned(t) + '</p>' + (!i ? figure + table : '')).join('');
+  return unit.prompt.map((t,i) => '<p>' + text(t) + '</p>' + (!i ? figure + table : '')).join('');
 }
-function optionList(unit) {
+function optionList(unit, render) {
   return '<div class="exam-pool" lang="en">' + Object.entries(unit.options).map(([letter,text]) =>
-    '<div><b data-pin>' + letter + '.</b><span>' + pinned(text) + '</span></div>').join('') + '</div>';
+    '<div><b data-pin>' + letter + '.</b><span>' + render(text) + '</span></div>').join('') + '</div>';
+}
+function matching(unit, render, original=false) {
+  return unit.groups.map((group, index) => {
+    const rows = unit.questions.filter(q=>q.group===index).map(q=>{
+      let body;
+      if (original) {
+        body = '<b>'+q.n+'.</b> '+render(q.stem);
+      } else if (q.pair) {
+        body = q.stem.split('\t').map((part,i)=>{
+          const term = part.replace(/^（\s*）/,'');
+          return '<div>'+blank(i ? q.n+'-2' : q.n, group.options, q.n+'·'+(i+1),
+            '第 '+q.n+' 题第 '+(i+1)+' 空 '+term)+' '+render(term)+'</div>';
+        }).join('');
+      } else {
+        body = blank(q.n,group.options)+'<span>'+render(q.stem)+'</span>';
+      }
+      return '<div data-question="'+q.n+'" class="matching-row">'+body+'</div>';
+    }).join('');
+    return '<section class="matching-group">'+(group.label?'<h3 data-pin>'+E(group.label)+'</h3>':'')+
+      optionList(group,render)+(unit.example?'<p class="exam-direction">'+render(unit.example)+'</p>':'')+
+      rows+'</section>';
+  }).join('');
+}
+function instructions(unit, original=false) {
+  const intro = unit.notice ? '<p>'+E(unit.notice)+'</p>' : '';
+  const gap = unit.omission ? '<span class="paper-omission">'+E(unit.omission)+'</span>' : '';
+  const section = original ? '' : '<p>'+E(unit.heading)+'</p>'+
+    (unit.subheading ? '<p>'+E(unit.subheading)+'</p>' : '')+
+    (unit.directions ? '<p>'+E(unit.directions)+'</p>' : '');
+  if (!intro && !section) return '';
+  return '<details class="paper-instructions"><summary>原卷说明'+gap+'</summary>'+section+intro+'</details>';
+}
+export function originalMaterial(unit, render) {
+  let html = instructions(unit,true);
+  if (unit.prompt) html += '<div class="exam-passage">'+prompt(unit,render)+'</div>';
+  else if (unit.groups) html += matching(unit,render,true);
+  else html += article(unit,render,true);
+  return html;
 }
 function answerBox(number) {
   const writing = number === 'writing';
@@ -71,16 +103,19 @@ function answerBox(number) {
     '" placeholder="' + (writing ? '在此输入作文…' : '在此作答…') + '" spellcheck="false"></textarea>' +
     (writing ? '<div id="writing-count" aria-live="polite"></div>' : '');
 }
-function question(q) {
+function question(q, render) {
+  const fix=q.correction ? '<input data-pin class="exam-fix" data-response="'+q.n+'-fix" maxlength="3000" '+
+    'aria-label="第 '+q.n+' 题改正内容" placeholder="请输入改正后的内容">' : '';
   return '<article class="exam-question" data-question="' + q.n + '"><div class="exam-stem">' +
-    '<b data-pin>' + q.n + '.</b>' + (q.stem ? '<span>' + pinned(q.stem) + '</span>' : '') + '</div>' +
+    '<b data-pin>' + q.n + '.</b>' + (q.stem ? '<span>' + render(q.stem) + '</span>' : '') + '</div>' +
     (q.options ? '<div class="exam-choices" role="group" aria-label="第 ' + q.n + ' 题选项">' +
       Object.entries(q.options).map(([k,v]) => '<button type="button" data-pick="' + q.n +
         '" data-value="' + E(k) + '" aria-pressed="false"><b data-pin>' + E(k) + '</b><span lang="en">' +
-        pinned(v) + '</span></button>').join('') + '</div>' : answerBox(q.n)) + '</article>';
+        pinned(v) + '</span></button>').join('') + '</div>' : answerBox(q.n)) + fix + '</article>';
 }
-function paperContent(unit) {
+function paperContent(unit, lookupText) {
   const id = unit.id;
+  const render=lookupText || pinned;
   if (unit.note) return '<p class="exam-note" data-pin>' + E(unit.note) + '</p>';
   const directions = unit.directions || ({
     bank:'从词库中选择合适的单词，点击文中空格作答。',
@@ -88,14 +123,37 @@ function paperContent(unit) {
     cloze:'选择最合适的选项填入空格，可在文中或下方作答。'
   })[id];
   let html = directions ? '<p class="exam-direction">' + pinned(directions) + '</p>' : '';
-  if (id === 'writing') return '<div class="exam-passage">' + prompt(unit) + '</div>' + answerBox('writing');
-  if (id === 'bank') html += optionList(unit);
-  if (id !== 'c2e') html += article(unit);
-  if (id === 'gap') html += optionList(unit);
-  if (!unit.options) html += unit.questions.map(question).join('');
+  if (unit.sheetId) {
+    html = instructions(unit);
+    if (unit.groups) return html + matching(unit,render);
+    if (id==='error' && !unit.questions[0].options) {
+      html+='<p class="exam-direction">原卷未标出分项，请直接写出错误部分和改正内容。</p>';
+    }
+  }
+  if (id === 'writing') return html + '<div class="exam-passage">' + prompt(unit,render) + '</div>' + answerBox('writing');
+  if (id === 'bank') html += optionList(unit,render);
+  if (id !== 'c2e') html += article(unit,lookupText);
+  if (id === 'gap') html += optionList(unit,render);
+  if (!unit.options) html += unit.questions.map(q=>question(q,render)).join('');
   return html;
 }
 function results(unit, answers) {
+  if (unit.sheetId) {
+    const intro='<p class="exam-score">本卷仅收录题目，以下为你的作答，暂不评分。</p>';
+    if(unit.id==='writing')return intro+'<h3>我的作文</h3><p>'+E(answers.writing||'未作答')+'</p>';
+    return intro + unit.questions.map(q=>{
+      const options=q.options||unit.options||unit.groups?.[q.group].options;
+      const response=(key,label='')=>{
+        const value=answers[key], option=options?.[value];
+        return '<p>'+E(label+(value ? value+(option?' · '+option:''):'未作答'))+'</p>';
+      };
+      const body=q.pair ? q.stem.split('\t').map((part,i)=>
+        response(i ? q.n+'-2' : q.n,part.replace(/^（\s*）/,'')+'　')).join('') : response(q.n);
+      const fix=answers[q.n+'-fix'];
+      return '<div class="exam-result"><b>'+q.n+'.</b><div>'+body+
+        (q.correction?'<p>改正　'+E(fix||'未填写')+'</p>':'')+'</div></div>';
+    }).join('');
+  }
   if (unit.id === 'writing') {
     return '<h3>我的作文</h3><p>' + E(answers.writing || '未作答') + '</p><h3>参考范文</h3><p>' +
       E(unit.essayTitle) + '</p>' + unit.passages.map(p => '<p>' + E(p.en) + '</p>').join('');
@@ -117,12 +175,16 @@ function results(unit, answers) {
   return score + (graded < unit.questions.length ? '<p>主观题和无确定选项的题目请对照解析，不计入自动评分。</p>' : '') + rows.join('');
 }
 
-export function createPractice({year, unit, sections}) {
+export function createPractice({year, unit, sections, lookupText}) {
   const id = unit.id, index = sections.findIndex(s => s.id === id);
   const root = $('#lesson-content'), actions = $('#practice-actions'), dialog = $('#check-dialog');
   const hasQuestions = Boolean(unit.questions?.length || id === 'writing');
-  const total = unit.questions?.length || 1;
-  const showCheck = '<button type="button" class="exam-primary" data-check>' + icon('check') + '核对答案</button>';
+  const total = unit.questions?.reduce((n,q)=>n+(q.pair?2:1),0) || 1;
+  const review = unit.sheetId ? '查看作答' : '核对答案';
+  const detail = unit.sheetId ? '原文查词' : '查看详细解析';
+  const range = unit.sheetId && id !== 'writing' ? (unit.questions.length===1 ? unit.questions[0].n :
+    unit.questions[0].n+'–'+unit.questions.at(-1).n) : ranges[id];
+  const showCheck = '<button type="button" class="exam-primary" data-check>' + icon(unit.sheetId?'file':'check') + review+'</button>';
   const navButton = (offset, text) => {
     const to = sections[index + offset];
     return to ? '<button type="button" data-unit="' + to.id + '" title="' + sectionName(to) + '">' +
@@ -135,12 +197,12 @@ export function createPractice({year, unit, sections}) {
     ' 节</span><div id="draft-status" role="status"></div></div>' +
     '<section id="exam-paper" class="paper-' + id + '" aria-label="真题试卷"><div class="exam-heading">' +
     '<h2 data-pin>' + (passages[id] || (id === 'writing' ? 'Writing' : unit.title)) + '</h2>' +
-    '<span data-pin>' + (id === 'writing' ? '书面表达' : '第 ' + ranges[id] + ' 题') +
-    '</span></div>' + paperContent(unit) + '<svg class="ink-layer" aria-hidden="true"></svg></section>' +
+    '<span data-pin>' + (id === 'writing' ? '书面表达' : '第 ' + range + ' 题') +
+    '</span></div>' + paperContent(unit,lookupText) + '<svg class="ink-layer" aria-hidden="true"></svg></section>' +
     '<nav class="exam-pager" aria-label="切换试题">' + navButton(-1,'上一节') + (hasQuestions ? showCheck :
       '<button type="button" data-mode="analysis">查看解析</button>') + navButton(1,'下一节') + '</nav>' +
     (hasQuestions ? '<div class="exam-end"><button data-reset type="button">清除本节作答</button>' +
-      '<button data-mode="analysis" type="button">查看本节解析 ' + icon('arrow') + '</button></div>' : '');
+      '<button data-mode="analysis" type="button">' + (unit.sheetId ? detail : '查看本节解析') + ' ' + icon('arrow') + '</button></div>' : '');
   if (!hasQuestions) return {destroy() {}};
 
   const paper = $('#exam-paper');
@@ -150,7 +212,7 @@ export function createPractice({year, unit, sections}) {
     if (ready) store.edit({answers:{...answers}, strokes:pins.strokes()});
   }
   function update() {
-    const n = Object.values(answers).filter(v => v.trim()).length;
+    const n = Object.entries(answers).filter(([key,v]) => !key.endsWith('-fix') && v.trim()).length;
     $('.exam-progress', actions).innerHTML = '已答 <b>' + n + '</b> / ' + total +
       '<progress value="' + n + '" max="' + total + '" aria-label="本节作答进度"></progress>';
     for (const el of $$('[data-response]', paper)) {
@@ -169,6 +231,7 @@ export function createPractice({year, unit, sections}) {
   }
   function respond(key, value) {
     if (!ready) return;
+    pins.close();
     if (value) answers[key] = value;
     else delete answers[key];
     update();
@@ -176,11 +239,12 @@ export function createPractice({year, unit, sections}) {
   }
   function check() {
     if (!ready) return;
-    dialog.innerHTML = '<div class="answer-modal-heading"><h2 id="check-title">核对答案</h2>' +
-      '<button type="button" class="icon-button" data-close="check-dialog" aria-label="关闭核对答案">' + icon('close') +
+    pins.close();
+    dialog.innerHTML = '<div class="answer-modal-heading"><h2 id="check-title">'+review+'</h2>' +
+      '<button type="button" class="icon-button" data-close="check-dialog" aria-label="关闭'+review+'">' + icon('close') +
       '</button></div><div class="answer-modal-content">' + results(unit,answers) +
       '</div><div class="answer-modal-footer"><button type="button" data-close="check-dialog">返回作答</button>' +
-      '<button type="button" class="exam-primary" data-mode="analysis">查看详细解析' + icon('arrow') + '</button></div>';
+      '<button type="button" class="exam-primary" data-mode="analysis">'+detail + icon('arrow') + '</button></div>';
     dialog.showModal();
     dialog.scrollTop = 0;
   }
@@ -222,7 +286,7 @@ export function createPractice({year, unit, sections}) {
     apply({answers:{},strokes:[]});
     setReady(false);
     report('正在载入作答…');
-    if (Account.user !== undefined || Account.error) store = sheetStore(year,id,{apply,report});
+    if (Account.user !== undefined || Account.error) store = sheetStore(year,unit.sheetId || id,{apply,report});
   }
   const events = new AbortController();
   const options = {signal:events.signal};

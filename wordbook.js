@@ -7,31 +7,69 @@ const asCard = item => validReview(item) ? item : { ...item, rating: null, revie
 const isDue = (item, now) => item.reviewCount > 0 && Date.parse(item.nextReviewAt) <= now;
 let originals;
 
-async function restoreSentence(prompt, item) {
-  if (item.sourceSentence || !item.zhContext) return;
-  try {
-    originals ??= fetch('word-sources.json').then(response => response.json());
-    const text = (await originals)[item.zhContext];
-    if (!prompt.isConnected || typeof text !== 'string') return;
-    const normalize = word => word.toLowerCase().replaceAll('’', "'");
-    const matches = [...text.matchAll(/(?:[A-Za-z]\.){2,}|[A-Za-z]+(?:[’'-][A-Za-z]+)*/g)]
-      .filter(match => normalize(match[0]) === normalize(item.label));
-    if (!matches.length) return;
-    const sentence = document.createElement('p');
-    sentence.className = 'study-sentence';
-    sentence.lang = 'en';
-    let offset = 0;
-    for (const match of matches) {
-      const strong = document.createElement('strong');
-      strong.textContent = match[0];
-      sentence.append(text.slice(offset, match.index), strong);
-      offset = match.index + match[0].length;
+// Older bookmarks sometimes have only one side of the original sentence pair.
+async function sourceIndex() {
+  originals ??= fetch('word-sources.json').then(async response => {
+    if (!response.ok) throw new Error('原句索引暂时无法加载');
+    const byZh = new Map(Object.entries(await response.json()));
+    const byEn = new Map();
+    for (const [zh, en] of byZh) {
+      if (en) byEn.set(en, byEn.has(en) ? null : zh);
     }
-    sentence.append(text.slice(offset));
-    prompt.append(sentence);
-  } catch {
+    return { byEn, byZh };
+  }).catch(error => {
     originals = undefined;
+    throw error;
+  });
+  return originals;
+}
+
+function highlightedSentence(text, {label, sourceOffset}) {
+  const normalize = word => word.toLowerCase().replaceAll('’', "'");
+  const key = normalize(label);
+  const start = Number.isInteger(sourceOffset) && sourceOffset >= 0 ? sourceOffset : -1;
+  const exact = start >= 0 && normalize(text.slice(start, start + label.length)) === key;
+  // Prefer the clicked occurrence. Without a saved position only highlight whole words.
+  const positions = exact ? [start] : [...text.matchAll(/(?:[A-Za-z]\.){2,}|[A-Za-z]+(?:[’'-][A-Za-z]+)*/g)]
+    .filter(match => normalize(match[0]) === key).map(match => match.index);
+  if (!positions.length) return null;
+  const sentence = document.createElement('p');
+  sentence.className = 'study-sentence';
+  sentence.lang = 'en';
+  let offset = 0;
+  for (const index of positions) {
+    const strong = document.createElement('strong');
+    strong.textContent = text.slice(index, index + label.length);
+    sentence.append(text.slice(offset, index), strong);
+    offset = index + label.length;
   }
+  sentence.append(text.slice(offset));
+  return sentence;
+}
+
+export async function renderExample(target, item, translated = true) {
+  let en = typeof item.sourceSentence === 'string' ? item.sourceSentence : '';
+  let zh = typeof item.zhContext === 'string' ? item.zhContext : '';
+  if (!en && !zh) return;
+  let offline = false;
+  if (!en || (translated && !zh)) {
+    try {
+      const { byEn, byZh } = await sourceIndex();
+      en ||= byZh.get(zh);
+      zh ||= byEn.get(en);
+    } catch {
+      offline = true;
+    }
+  }
+  if (!target.isConnected) return;
+  const sentence = en && highlightedSentence(en, item);
+  if (sentence) target.append(sentence);
+  if (!translated || (!zh && !sentence)) return;
+  const translation = document.createElement('p');
+  translation.className = 'example-translation';
+  translation.lang = 'zh-CN';
+  translation.textContent = zh || (offline ? '暂时无法加载原句译文。' : '原题未附此句译文。');
+  target.append(translation);
 }
 
 function timeLabel(value, now) {
@@ -43,16 +81,6 @@ function timeLabel(value, now) {
   if (date.toDateString() === today.toDateString()) day = '今天';
   if (date.toDateString() === tomorrow.toDateString()) day = '明天';
   return day + ' ' + date.toLocaleTimeString('zh-CN', { hour: '2-digit', minute: '2-digit', hour12: false });
-}
-
-function sentenceHTML(item) {
-  const { sourceSentence: text, sourceOffset: start, label } = item;
-  if (typeof text !== 'string' || !Number.isInteger(start) || start < 0) return '';
-  const end = start + label.length;
-  const match = text.slice(start, end);
-  if (match.toLowerCase() !== label.toLowerCase()) return '';
-  return '<p class="study-sentence" lang="en">' + escapeHTML(text.slice(0, start)) +
-    '<strong>' + escapeHTML(match) + '</strong>' + escapeHTML(text.slice(end)) + '</p>';
 }
 
 function starButton(item) {
@@ -184,14 +212,13 @@ export function createWordbook({ change, definition, openDictionary }) {
       '</button></div>' : ratingButtons(item, now);
     content.innerHTML = '<div class="study-progress"><span>' + label + '</span><progress aria-label="当前词卡" max="' + total +
       '" value="' + position + '"></progress><span>' + position + ' / ' + total + '</span>' + starButton(item) + '</div>' +
-      '<div class="study-prompt" aria-live="polite"><h3 lang="en">' + escapeHTML(item.label) + '</h3>' +
-      sentenceHTML(item) + '</div>' +
+      '<div class="study-prompt" aria-live="polite"><h3 lang="en">' + escapeHTML(item.label) + '</h3></div>' +
       (revealed ? '<div class="study-answer"><div class="study-definition" role="status">正在加载释义…</div>' +
-        (item.zhContext ? '<p>' + escapeHTML(item.zhContext) + '</p>' : '') +
+        '<div class="word-example"></div>' +
         '<button class="study-link" type="button" data-dictionary>查看词卡' + icon('arrow') + '</button></div>'
         : '<button class="study-reveal" type="button" data-reveal>' + icon('eye') + '查看释义</button>') +
       actions;
-    void restoreSentence($('.study-prompt', content), item);
+    void renderExample($(revealed ? '.word-example' : '.study-prompt', content), item, revealed);
     if (revealed) {
       const target = $('.study-definition', content);
       definition(item).then(html => {

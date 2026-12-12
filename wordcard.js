@@ -1,4 +1,4 @@
-import { createWordbook } from './wordbook.js';
+import { createWordbook, renderExample } from './wordbook.js';
 import { nextReview } from './review.js';
 
 export const Dictionary = (() => {
@@ -31,7 +31,7 @@ export const Dictionary = (() => {
   const study = createWordbook({
     change: changeProgress,
     definition: studyDefinition,
-    openDictionary: item => openEntry(item, Account.user?.id)
+    openDictionary: item => openEntry(item, { fromBook:true })
   });
   let importing = false;
 
@@ -411,11 +411,11 @@ export const Dictionary = (() => {
     return renderSenses(e, b, word, pos, zhContext, gloss) ||
       '<p class="dict-fallback">暂无释义，可打开词卡查询有道词典。</p>';
   }
-  async function openEntry(item,scope){
+  async function openEntry(item, { fromBook = false } = {}){
     const stamp=++generation;
     const {word,lemma,pos,label,gloss,zhContext}=item;
     activeWord=item;
-    activeScope=scope;
+    activeScope=fromBook ? Account.user?.id : undefined;
     status.textContent='';
     updateSave();
     const heading='<h2 id="dict-word" lang="en">'+escapeHTML(label)+'</h2>';
@@ -425,6 +425,7 @@ export const Dictionary = (() => {
       '<p class="dict-fallback" role="status">正在加载词典…</p>';
     $('#youdao-link').href='https://dict.youdao.com/result?word='+encodeURIComponent(word)+'&lang=en';
     if(!card.open)card.showModal();
+    card.scrollTop=0;
     const { e, b } = await lookup(item);
     if(stamp!==generation || !card.open)return;
     const exact=Boolean(e.uk||e.us||e.phone),pron=exact?e:(e.basePronunciation||b);
@@ -433,6 +434,12 @@ export const Dictionary = (() => {
     const sound=ipa.length ? (exact?'':'<span class="pronun-note">原形 '+escapeHTML(spoken)+'</span>')+'<div class="phonetics">'+ipa.map(([k,v])=>'<span class="phonetic-item"><small>'+k+'</small><span class="phonetic-ipa">/'+escapeHTML(v)+'/</span><button class="audio-button" data-voice="'+(k==='美'?'2':'1')+'" data-spoken="'+escapeHTML(spoken)+'" aria-label="播放'+k+'式发音">'+icon('audio')+'</button></span>').join('')+'</div><div class="pronunciation-status" role="status"></div>':'';
     const senses=renderSenses(e,b,word,pos,zhContext,gloss);
     content.innerHTML=heading+sound+(senses?'<div class="dict-senses">'+senses+'</div>':'<p class="dict-fallback">'+(pos==='proper'?'专有名称。':'此拼写暂无可核实的词典释义。')+'</p>');
+    if(fromBook){
+      const example=document.createElement('div');
+      example.className='word-example';
+      content.append(example);
+      void renderExample(example,item);
+    }
   }
   let player;
   document.addEventListener('click',event=>{
@@ -446,6 +453,7 @@ export const Dictionary = (() => {
   });
   card.addEventListener('close',()=>{
     player?.pause();
+    if(!card.open)$('#dict-content').replaceChildren();
     if(bookChanged && book.open){
       renderBook();
       $('#wordbook-close').focus();

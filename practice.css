@@ -13,6 +13,8 @@
 .type-form {background:#d9eee9;color:#135749}
 .type-error {background:#fce2e5;color:#883846}
 .type-talk {background:#dfe6ff;color:#2e4384}
+.type-nav .edition-title {margin:6px 0 0;color:#535f74;font-weight:600}
+.exam-stem>b {white-space:nowrap}
 .original-guide {display:flex;align-items:center;justify-content:space-between;gap:15px;margin:18px 0;color:#525e71;font-size:14px;line-height:1.7}
 .original-guide button {flex:none}
 .original-sheet {padding:clamp(20px,3.7vw,48px);overflow-wrap:anywhere}
@@ -80,7 +82,7 @@
 .exam-passage figure {margin:18px 0}
 .exam-passage .source-table {font-size:16px}
 .exam-question {border-top:1px solid var(--line);padding-top:24px;margin-top:28px}
-.paper-c2e .exam-question:nth-of-type(1) {padding-top:0;border:0}
+.paper-c2e .exam-question:nth-of-type(1),.paper-c2e-b .exam-question:nth-of-type(1) {padding-top:0;border:0}
 .exam-stem {align-items:baseline;gap:10px;font-weight:500}
 .exam-stem b,.exam-pool b {color:#26578b}
 .exam-choices {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:15px}
@@ -191,7 +193,7 @@
   .province-switch svg {width:14px;height:14px}
   .topbar .sidebar-toggle {width:30px}
   .brand-mark {display:none}
-  .account-button {padding:7px;font-size:13px;max-width:21vw;flex:none}
+  .account-button {padding:7px 6px;font-size:13px;max-width:max(84px,21vw);flex:none}
   .brand-name {font-size:clamp(13px,3.6vw,16px);text-wrap:balance}
   .original-guide {font-size:13px}
   .original-sheet {padding-inline:17px}

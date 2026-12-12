@@ -163,6 +163,32 @@ test('MySQL-backed authentication, vocabulary and legacy import', { timeout: 450
     await put({...draft,answers:{writing:'A letter.'}},200,alice,'/practice/2026/sd-write');
     await call('/practice/2003/sd-r1',{cookie:alice,status:404});
     await call('/practice/2013/sd-match',{cookie:alice,status:404});
+    // Only the questions printed in a selection can be submitted.
+    await call('/practice/2018/js-vocab',{cookie:alice,status:404});
+    await call('/practice/2019/js-vocab',{cookie:alice,status:404});
+    await call('/practice/2026/sc-r1',{cookie:alice,status:404});
+    await put({...draft,answers:{8:'A'}},400,alice,'/practice/2026/sc-vocab');
+    await put({...draft,answers:{6:'E'}},400,alice,'/practice/2026/sc-vocab');
+    await put({...draft,answers:{6:'A',7:'B',22:'C'}},200,alice,'/practice/2026/sc-vocab');
+    await put({...draft,answers:{46:'me'}},200,alice,'/practice/2023/ln-form');
+    await put({...draft,answers:{1:'B'}},200,alice,'/practice/2021/js-vocab');
+    await put({...draft,answers:{86:'test'}},400,alice,'/practice/2012/js-c2eb');
+    await put({...draft,answers:{89:'test'}},200,alice,'/practice/2012/js-c2eb');
+    const editions = ['/practice/2012/js-write','/practice/2012/js-writb'];
+    await put({...draft,answers:{writing:'First essay'}},200,alice,editions[0]);
+    await put({...draft,answers:{writing:'Second essay'},strokes:[]},200,alice,editions[1]);
+    assert.deepEqual((await call(editions[0],{cookie:otherDevice})).data.sheet,{answers:{writing:'First essay'},strokes});
+    assert.deepEqual((await call(editions[1],{cookie:otherDevice})).data.sheet,{answers:{writing:'Second essay'},strokes:[]});
+    assert.deepEqual((await call(editions[0],{cookie:bob})).data,empty);
+    for(const prefix of ['sc','ln','js','hn','sd']) {
+      const url='/practice/2020/'+prefix+'-write';
+      if(prefix==='sc') {
+        await call(url,{cookie:alice,status:404});
+        continue;
+      }
+      await put({...draft,answers:{writing:prefix}},200,alice,url);
+      assert.equal((await call(url,{cookie:otherDevice})).data.sheet.answers.writing,prefix);
+    }
     assert.deepEqual((await call(path,{cookie:alice})).data,{revision:1,sheet:{answers,strokes}});
     await put({...draft,answers:{1:'A'}},400,alice,'/practice/2006/hn-r1');
     await put({...draft,answers:{51:'C'}},200,alice,'/practice/2006/hn-r1');

@@ -1,4 +1,5 @@
 import { cp, mkdir, copyFile, readFile, readdir, writeFile } from 'node:fs/promises';
+import { bookletRegions } from '../server/booklets.js';
 
 const output = new URL('../dist/', import.meta.url);
 await mkdir(output, { recursive: true });
@@ -9,8 +10,7 @@ for (const name of [
 ]) {
   await copyFile(new URL('../' + name, import.meta.url), new URL(name, output));
 }
-const booklets = ['henan', 'shandong'];
-for (const name of ['data', 'dict', ...booklets]) {
+for (const name of ['data', 'dict', ...bookletRegions]) {
   await cp(new URL('../' + name, import.meta.url), new URL(name, output), { recursive: true });
 }
 
@@ -57,7 +57,7 @@ for (const [word, { senses = [] }] of entries) {
     }
   }
 }
-for (const region of booklets) {
+for (const region of bookletRegions) {
   const catalog = JSON.parse(await readFile(new URL(region+'/catalog.json', output), 'utf8'));
   for (const year of Object.keys(catalog)) {
     const file = new URL(region+'/' + year + '.json', output);

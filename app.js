@@ -1,4 +1,4 @@
-import { createPractice, originalMaterial } from './practice.js';
+import { createPractice, originalMaterial, questionLabel } from './practice.js';
 import { Dictionary } from './wordcard.js';
 const TYPES=[
   ['bank','选词填空','cloze','file'],['reading','阅读理解','reading','reading'],
@@ -14,7 +14,8 @@ const BOOKLET_TYPES = [...TYPES,
   ['gram','语法结构','form','structure'], ['terms','术语匹配','talk','layers'],
   ['match','英汉匹配','talk','layers']
 ];
-const provinces={zhejiang:'浙江省', henan:'河南省', shandong:'山东省'};
+const provinces=new Map(Array.from($('#province').options, option=>
+  [option.value, option.label+(option.dataset.exam||'专升本')+'英语历年真题']));
 let province='zhejiang';
 const positions=new Map();
 const unitCache=new Map();
@@ -62,13 +63,19 @@ function nav(){
   document.body.classList.toggle('practicing',solving);
   for(const button of $$('.mode-nav [data-mode]'))button.setAttribute('aria-pressed',String(button.dataset.mode===mode));
   $('#section-label').textContent=solving?'试卷目录':'题型';
-  const types=province!=='zhejiang'
-    ? [...new Set(catalog[year].map(u=>typeOf(u.id)))].map(key=>BOOKLET_TYPES.find(row=>row[0]===key))
-    : TYPES;
-  $('#type-nav').innerHTML=types.map(([id,title,cls,ic])=>{
+  const entries=new Map(catalog[year].map(u=>[typeOf(u.id),u]));
+  const types=province==='zhejiang' ? TYPES : [...entries].map(([id,u])=>{
+    const [,,cls,ic]=BOOKLET_TYPES.find(row=>row[0]===(u.kind||id));
+    return [id,u.title,cls,ic,u.edition];
+  });
+  $('#type-nav').innerHTML=types.map(([id,title,cls,ic,edition],i)=>{
     const active=typeOf(unitId)===id;
-    const row='<button class="type-link type-'+cls+(active?' active':'')+'" data-type="'+id+'" aria-label="'+title+'" title="'+title+'" '+(id==='reading'?'aria-controls="reading-menu" aria-expanded="'+readingMenu+'"':(active?'aria-current="page"':''))+'><span class="type-icon">'+icon(ic)+'</span><span class="type-card-name">'+title+'</span></button>';
-    if(id!=='reading')return row;
+    const label=E(edition ? edition+' · '+title : title);
+    const row='<button class="type-link type-'+cls+(active?' active':'')+'" data-type="'+id+'" aria-label="'+label+'" title="'+label+'" '+(id==='reading'?'aria-controls="reading-menu" aria-expanded="'+readingMenu+'"':(active?'aria-current="page"':''))+'><span class="type-icon">'+icon(ic)+'</span><span class="type-card-name">'+E(title)+'</span></button>';
+    if(id!=='reading'){
+      const group=edition && types[i-1]?.[4]!==edition ? '<span class="sidebar-section-label edition-title">'+E(edition)+'</span>' : '';
+      return group+row;
+    }
     const passages=rr.map((u,i)=>{
       const titleOnly=solving || province!=='zhejiang';
       const label=titleOnly ? E(u.topic) : 'Passage '+['One','Two','Three','Four'][i];
@@ -88,14 +95,14 @@ async function loadUnit(y,id){
     const paper=await cachedJSON(province+'/'+y+'.json');
     const lesson=paper.units.find(u=>u.id===id);
     if(!lesson)throw Error('试卷中无此小节');
-    return {...lesson,notice:paper.notice,omission:paper.omission};
+    return {...lesson,notice:paper.notice,omission:paper.omission,selection:paper.selection};
   }
   return cachedJSON('data/'+y+'/'+id+'.json');
 }
 function displayProvince(region){
   province=region;
   $('#province').value=province;
-  const name=provinces[province]+'专升本英语历年真题';
+  const name=provinces.get(province);
   $('.brand-name').textContent=name;
   $('.brand').setAttribute('aria-label',name+'首页');
   const link=$('.mode-nav [data-mode=analysis]');
@@ -137,7 +144,7 @@ async function navigate(y,id,{push=true,keepDrawer=false,anchor='',initial=false
       return;
     }
   }
-  if(!Object.hasOwn(catalog,y))y='2026';
+  if(!Object.hasOwn(catalog,y))y=Object.keys(catalog).sort().at(-1);
   if(!catalog[y].some(u=>u.id===id))id=province==='zhejiang'?'bank':catalog[y][0].id;
   year=String(y);unitId=id;
   positions.set(province,{year,id});
@@ -150,7 +157,7 @@ async function navigate(y,id,{push=true,keepDrawer=false,anchor='',initial=false
   $('#lesson-kicker').hidden=!solving;
   $('#lesson-kicker').textContent=year+' 年真题  /  刷题';
   const booklet=province!=='zhejiang';
-  document.title=year+' '+target.title+(solving?' · 刷题':booklet?' · 原文':' · 解析')+' · '+$('.brand-name').textContent;
+  document.title=year+' '+(target.edition?target.edition+' · ':'')+target.title+(solving?' · 刷题':booklet?' · 原文':' · 解析')+' · '+$('.brand-name').textContent;
   if(!initial)window.scrollTo({top:0,behavior:'instant'});
   const link=new URL(location.href);link.searchParams.set('year',year);link.searchParams.set('unit',id);link.hash=anchor;
   if(booklet)link.searchParams.set('province',province);
@@ -164,6 +171,7 @@ async function navigate(y,id,{push=true,keepDrawer=false,anchor='',initial=false
     unit=result;sentences=unit.passages.flatMap(p=>p.sentences||[]);questions=new Map((unit.questions||[]).map(q=>[q.n,q]));
     wordSources=[];
     if(solving){
+      if(unit.selection)$('#lesson-kicker').textContent=year+' 年'+unit.selection+'  /  '+(unit.edition||'刷题');
       practice=createPractice({year, unit, sections:catalog[year], lookupText:booklet ? words : null});
     }else if(booklet)renderOriginal();
     else render();
@@ -332,9 +340,10 @@ function renderOriginal(){
   const options=rows=>Object.entries(rows || {}).map(([letter,text])=>
     '<div class="choice-option"><span class="choice-letter">'+E(letter)+'</span><span>'+words(text)+'</span></div>').join('');
   const list=unit.groups ? '' : unit.questions.filter(q=>q.stem || q.options).map(q=>
-    '<article class="exam-question"><div class="exam-stem"><b>'+q.n+'.</b><span>'+words(q.stem || '')+'</span></div>'+
+    '<article class="exam-question"><div class="exam-stem"><b>'+questionLabel(q)+'</b><span>'+words(q.stem || '')+'</span></div>'+
     '<div class="comprehension-options">'+options(q.options)+'</div></article>').join('');
-  $('#lesson-content').innerHTML='<div class="original-guide"><span>本卷仅收录题目，暂无答案与解析。点击英文单词可查词并收藏。</span>'+
+  const scope=unit.selection ? E(unit.selection)+'，仅收录部分题目' : '本卷仅收录题目';
+  $('#lesson-content').innerHTML='<div class="original-guide"><span>'+scope+'，暂无答案与解析。点击英文单词可查词并收藏。</span>'+
     '<button type="button" data-mode="practice" class="text-button">返回刷题</button></div>'+
     '<section class="original-sheet passage-card"><h2>'+E(unit.heading)+'</h2>'+
     (unit.subheading?'<h3>'+E(unit.subheading)+'</h3>':'')+
@@ -387,8 +396,8 @@ function currentURL(){
   // Published lesson links keep their original analysis view and anchors.
   const home=!p.has('year')&&!p.has('unit')&&!p.has('mode')&&(!location.hash||location.hash==='#main');
   const view=home||p.get('mode')==='practice'?'practice':'analysis';
-  const region=Object.hasOwn(provinces,p.get('province'))?p.get('province'):'zhejiang';
-  return [p.get('year')||'2026',p.get('unit')||(view==='practice'||region!=='zhejiang'?'r1':'bank'),view,region];
+  const region=provinces.has(p.get('province'))?p.get('province'):'zhejiang';
+  return [p.get('year'),p.get('unit')||(view==='practice'||region!=='zhejiang'?'r1':'bank'),view,region];
 }
 function openWord(button) {
   let source = wordSources[Number(button.dataset.sid)];
@@ -414,7 +423,7 @@ document.addEventListener('click',e=>{
   if(b.id==='sidebar-toggle'||b.id==='sidebar-year-shortcut'){toggleSidebar();return}
   if(b.id==='sidebar-backdrop'){closeDrawer();return}
   if(!catalog)return;
-  if(b.matches('.brand')){e.preventDefault();readingMenu=false;navigate('2026','r1',{view:'practice'});return}
+  if(b.matches('.brand')){e.preventDefault();readingMenu=false;navigate(null,'r1',{view:'practice'});return}
   if(b.dataset.mode){navigate(year,unitId,{view:b.dataset.mode});return}
   if(b.dataset.type){
     const id=b.dataset.type;
@@ -444,7 +453,7 @@ document.addEventListener('change',e=>{
     const last=positions.get(region);
     navigate(last?.year||year,last?.id||unitId,{region});
   }
-  if(e.target.id==='year')navigate(e.target.value,unitId,{keepDrawer:true});
+  if(e.target.id==='year')navigate(e.target.value,unit?.kind||unitId,{keepDrawer:true});
   if(e.target.id==='pos-labels'){showLabels=e.target.checked;$('#lesson-content').classList.toggle('show-pos',showLabels);Learning.set('pos',showLabels?'on':'off')}
 });
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&drawer&&!document.querySelector('dialog[open]'))closeDrawer()});
@@ -457,7 +466,7 @@ mobile.addEventListener('change',()=>{drawer=false;sidebar()});
 async function start(){
   hydrateIcons();sidebar();
   const [y,id,view,region]=currentURL();
-  if(region==='zhejiang' && y==='2026' && ['bank','r1'].includes(id))loadUnit(y,id).catch(()=>{});
+  if(region==='zhejiang' && (!y||y==='2026') && ['bank','r1'].includes(id))loadUnit('2026',id).catch(()=>{});
   await navigate(y,id,{view,region,push:false,anchor:location.hash,initial:true});
 }
 start();

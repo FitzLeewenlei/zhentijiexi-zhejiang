@@ -2,13 +2,18 @@ import { readFile } from 'node:fs/promises';
 import { isDeepStrictEqual } from 'node:util';
 import { Router, json } from 'express';
 import { HttpError, invalid } from './errors.js';
+import { bookletRegions } from './booklets.js';
 
 const catalog = JSON.parse(await readFile(new URL('../dist/data/catalog.json', import.meta.url), 'utf8'));
 const booklets = new Map();
-for (const region of ['henan', 'shandong']) {
+for (const region of bookletRegions) {
   const papers = JSON.parse(await readFile(new URL('../dist/'+region+'/catalog.json', import.meta.url), 'utf8'));
   for (const [year, units] of Object.entries(papers)) {
-    for (const {sheetId} of units) booklets.set(year+'/'+sheetId, region);
+    for (const {sheetId} of units) {
+      const key = year+'/'+sheetId;
+      if (booklets.has(key)) throw new Error('重复的试卷标识 '+key);
+      booklets.set(key,region);
+    }
   }
 }
 const questions = new Map();
@@ -28,7 +33,7 @@ async function validAnswers(year, unit, answers) {
     const source = JSON.parse(await readFile(new URL('../dist/' + path + '.json', import.meta.url), 'utf8'));
     const lesson = region ? source.units.find(u => u.sheetId === unit) : source;
     const fields = new Map();
-    if (lesson.id === 'writing') fields.set('writing', null);
+    if ((lesson.kind || lesson.id) === 'writing') fields.set('writing', null);
     for (const q of lesson.questions || []) {
       const options = q.options ?? lesson.options ?? lesson.groups?.[q.group].options ?? null;
       fields.set(String(q.n), options);

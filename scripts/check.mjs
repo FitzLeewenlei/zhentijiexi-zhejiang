@@ -92,3 +92,50 @@ sdDigest.update(JSON.stringify(shandong));
 assert.equal(sdDigest.digest('hex'),'1a058ea560c2ce4bf2c1e153024176e53dcb413c948827fed70a7837a94fd398');
 assert.deepEqual([count,pairs,underlines],[1098,10,27]);
 console.log('Verified all 23 Shandong papers, 1,098 numbered questions, 23 writing tasks and 27 underlined ranges.');
+
+// These booklets are excerpts. A gap is intentional, never pad a missing year or question.
+const selections = [
+  ['sichuan','sc',2022,2026,[10,10,4,0],'628ae4f1d14ea615230604c862de852802a4fffac249d1e1576c7dd3adbfa9b0'],
+  ['liaoning','ln',2017,2023,[16,16,7,0],'ca680c4b75b2b28dce378ef5c666ff011c405b310fb5d090702985ce19c60a15'],
+  ['jiangsu','js',2001,2021,[42,37,18,13],'0cf2120a2c7e2671d617789cc32165cc3772db8530d8a1189d92bf5ada181945']
+];
+for (const [region,prefix,start,end,expected,hash] of selections) {
+  const contents = JSON.parse(await readFile(region+'/catalog.json','utf8'));
+  const years = Array.from({length:end-start+1},(_,i)=>start+i)
+    .filter(y=>region!=='jiangsu' || (y!==2018 && y!==2019));
+  assert.deepEqual(Object.keys(contents).map(Number),years);
+  const checksum = createHash('sha256').update(JSON.stringify(contents));
+  let sections=0, questions=0, writing=0, local=0;
+  for (const year of years) {
+    const paper = JSON.parse(await readFile(region+'/'+year+'.json','utf8'));
+    checksum.update(JSON.stringify(paper));
+    assert.equal(paper.year,year);
+    assert.ok(paper.selection && paper.units.length);
+    const ids = new Set(), sheets = new Set();
+    for (const {questions:items, prompt, heading, directions, passages, writingNumber, ...entry} of paper.units) {
+      const {id,sheetId,kind} = entry;
+      assert.deepEqual(contents[year][ids.size],entry);
+      assert.ok(sheetId.startsWith(prefix+'-') && /^[a-z]{2}-[a-z0-9]{1,5}$/.test(sheetId));
+      assert.ok(!ids.has(id) && !sheets.has(sheetId));
+      ids.add(id);
+      sheets.add(sheetId);
+      sections++;
+      if ((kind||id)==='writing') {
+        assert.ok(prompt?.length>=2 && directions && items.length===0);
+        writing++;
+      } else {
+        assert.ok(items.length && new Set(items.map(q=>q.n)).size===items.length);
+        for (const q of items) {
+          assert.ok(q.stem.trim() && Number.isInteger(q.n));
+          if (id==='vocab') assert.deepEqual(Object.keys(q.options),['A','B','C','D']);
+          if (q.local) local++;
+          questions++;
+        }
+      }
+    }
+    assert.equal(ids.size,contents[year].length);
+  }
+  assert.deepEqual([sections,questions,writing,local],expected);
+  assert.equal(checksum.digest('hex'),hash,region);
+  console.log('Verified '+region+': '+sections+' selections, '+questions+' questions and '+writing+' writing prompts.');
+}

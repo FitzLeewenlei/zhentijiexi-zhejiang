@@ -30,7 +30,9 @@
 
 ## 试卷作答与笔迹
 
-浙江卷年份取 2013 至 2026，沿用 `r1` 至 `r4`、`gap`、`bank`、`cloze`、`short`、`c2e`、`e2c` 或 `writing`。河南卷（2006—2026）与山东卷（2004—2026）分别从 `henan/catalog.json` 和 `shandong/catalog.json` 选取当年的 `sheetId`，前缀分别为 `hn-` 和 `sd-`。同一账号的 `/api/practice/2026/r1`、`/api/practice/2026/hn-r1` 与 `/api/practice/2026/sd-r1` 是三条独立记录。所有键均适配已有 8 字符的 `unit_id` 字段。三省单词本均使用同一组 `/api/wordbook` 接口与用户标识。
+浙江卷年份取 2013 至 2026，沿用 `r1` 至 `r4`、`gap`、`bank`、`cloze`、`short`、`c2e`、`e2c` 或 `writing`。其他省份从各自的 `catalog.json` 选取当年的 `sheetId`。河南、山东、四川、辽宁、江苏的标识前缀依次为 `hn-`、`sd-`、`sc-`、`ln-`、`js-`。所有键均适配已有 8 字符的 `unit_id` 字段。六省单词本使用同一组 `/api/wordbook` 接口与用户标识。
+
+江苏 2012 年两套选题的翻译分别使用 `js-c2e` 和 `js-c2eb`，写作使用 `js-write` 和 `js-writb`，各自拥有独立版本号。选编题使用源题号，标记 `local: true` 的无题号题目使用本节内的 `n` 保存。未收录的年份或小节返回 404，提交缺失的题号或无效选项返回 400。
 
 客户端发送同源请求和当前账号的 `X-Wordbook-Account` 请求头。服务端根据会话确定归属。每次提交整节数据，保留答案并发送空数组 `strokes: []` 即可删除本节笔迹。
 

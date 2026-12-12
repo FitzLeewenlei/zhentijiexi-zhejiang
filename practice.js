@@ -7,7 +7,22 @@ const ranges = {
   short:'56–60', c2e:'61–65', e2c:'66–70', writing:'作文'
 };
 const passages = { r1:'Passage One', r2:'Passage Two', r3:'Passage Three', r4:'Passage Four' };
-const sectionName = item => passages[item.id] ? item.title + ' ' + item.id.slice(1) : item.title;
+const sectionName = item => passages[item.id] ? item.title + ' ' + item.id.slice(1) :
+  (item.edition ? item.edition+' · ' : '') + item.title;
+
+export function questionLabel(q) {
+  return q.local ? '选题 '+q.n : q.n+'.';
+}
+
+function sectionRange(unit) {
+  const id = unit.kind || unit.id;
+  if (id==='writing') return unit.writingNumber ? '第 '+unit.writingNumber+' 题' : '书面表达';
+  // A selection may have no source numbers or omit questions between two numbers.
+  if (unit.selection) return '选录 '+unit.questions.length+' 题';
+  const q = unit.questions;
+  const range = unit.sheetId ? (q.length===1 ? q[0].n : q[0].n+'–'+q.at(-1).n) : ranges[id];
+  return '第 '+range+' 题';
+}
 
 // Anchors are stable across line wrapping, sidebar toggles and screen rotation.
 const pinned = text => String(text ?? '').split(/(\s+)/).map(t => !t.trim() ? t : '<span data-pin>' + E(t) + '</span>').join('');
@@ -96,25 +111,26 @@ export function originalMaterial(unit, render) {
   else html += article(unit,render,true);
   return html;
 }
-function answerBox(number) {
+function answerBox(number, label='第 '+number+' 题') {
   const writing = number === 'writing';
-  return '<textarea data-pin class="written-response" aria-label="' + (writing ? '作文' : '第 ' + number + ' 题作答') +
+  return '<textarea data-pin class="written-response" aria-label="' + (writing ? '作文' : label+'作答') +
     '" data-response="' + number + '" maxlength="' + (writing ? 20000 : 3000) + '" rows="' + (writing ? 17 : 3) +
     '" placeholder="' + (writing ? '在此输入作文…' : '在此作答…') + '" spellcheck="false"></textarea>' +
     (writing ? '<div id="writing-count" aria-live="polite"></div>' : '');
 }
 function question(q, render) {
+  const label=q.local ? questionLabel(q) : '第 '+q.n+' 题';
   const fix=q.correction ? '<input data-pin class="exam-fix" data-response="'+q.n+'-fix" maxlength="3000" '+
     'aria-label="第 '+q.n+' 题改正内容" placeholder="请输入改正后的内容">' : '';
   return '<article class="exam-question" data-question="' + q.n + '"><div class="exam-stem">' +
-    '<b data-pin>' + q.n + '.</b>' + (q.stem ? '<span>' + render(q.stem) + '</span>' : '') + '</div>' +
-    (q.options ? '<div class="exam-choices" role="group" aria-label="第 ' + q.n + ' 题选项">' +
+    '<b data-pin>' + questionLabel(q) + '</b>' + (q.stem ? '<span>' + render(q.stem) + '</span>' : '') + '</div>' +
+    (q.options ? '<div class="exam-choices" role="group" aria-label="' + label + '选项">' +
       Object.entries(q.options).map(([k,v]) => '<button type="button" data-pick="' + q.n +
         '" data-value="' + E(k) + '" aria-pressed="false"><b data-pin>' + E(k) + '</b><span lang="en">' +
-        pinned(v) + '</span></button>').join('') + '</div>' : answerBox(q.n)) + fix + '</article>';
+        pinned(v) + '</span></button>').join('') + '</div>' : answerBox(q.n,label)) + fix + '</article>';
 }
 function paperContent(unit, lookupText) {
-  const id = unit.id;
+  const id = unit.kind || unit.id;
   const render=lookupText || pinned;
   if (unit.note) return '<p class="exam-note" data-pin>' + E(unit.note) + '</p>';
   const directions = unit.directions || ({
@@ -124,7 +140,7 @@ function paperContent(unit, lookupText) {
   })[id];
   let html = directions ? '<p class="exam-direction">' + pinned(directions) + '</p>' : '';
   if (unit.sheetId) {
-    html = instructions(unit);
+    if (!unit.selection) html = instructions(unit);
     if (unit.groups) return html + matching(unit,render);
     if (id==='error' && !unit.questions[0].options) {
       html+='<p class="exam-direction">原卷未标出分项，请直接写出错误部分和改正内容。</p>';
@@ -140,7 +156,7 @@ function paperContent(unit, lookupText) {
 function results(unit, answers) {
   if (unit.sheetId) {
     const intro='<p class="exam-score">本卷仅收录题目，以下为你的作答，暂不评分。</p>';
-    if(unit.id==='writing')return intro+'<h3>我的作文</h3><p>'+E(answers.writing||'未作答')+'</p>';
+    if((unit.kind||unit.id)==='writing')return intro+'<h3>我的作文</h3><p>'+E(answers.writing||'未作答')+'</p>';
     return intro + unit.questions.map(q=>{
       const options=q.options||unit.options||unit.groups?.[q.group].options;
       const response=(key,label='')=>{
@@ -150,7 +166,7 @@ function results(unit, answers) {
       const body=q.pair ? q.stem.split('\t').map((part,i)=>
         response(i ? q.n+'-2' : q.n,part.replace(/^（\s*）/,'')+'　')).join('') : response(q.n);
       const fix=answers[q.n+'-fix'];
-      return '<div class="exam-result"><b>'+q.n+'.</b><div>'+body+
+      return '<div class="exam-result"><b>'+questionLabel(q)+'</b><div>'+body+
         (q.correction?'<p>改正　'+E(fix||'未填写')+'</p>':'')+'</div></div>';
     }).join('');
   }
@@ -176,14 +192,12 @@ function results(unit, answers) {
 }
 
 export function createPractice({year, unit, sections, lookupText}) {
-  const id = unit.id, index = sections.findIndex(s => s.id === id);
+  const id = unit.kind || unit.id, index = sections.findIndex(s => s.id === unit.id);
   const root = $('#lesson-content'), actions = $('#practice-actions'), dialog = $('#check-dialog');
   const hasQuestions = Boolean(unit.questions?.length || id === 'writing');
   const total = unit.questions?.reduce((n,q)=>n+(q.pair?2:1),0) || 1;
   const review = unit.sheetId ? '查看作答' : '核对答案';
   const detail = unit.sheetId ? '原文查词' : '查看详细解析';
-  const range = unit.sheetId && id !== 'writing' ? (unit.questions.length===1 ? unit.questions[0].n :
-    unit.questions[0].n+'–'+unit.questions.at(-1).n) : ranges[id];
   const showCheck = '<button type="button" class="exam-primary" data-check>' + icon(unit.sheetId?'file':'check') + review+'</button>';
   const navButton = (offset, text) => {
     const to = sections[index + offset];
@@ -195,9 +209,9 @@ export function createPractice({year, unit, sections, lookupText}) {
   actions.innerHTML = '<span class="exam-progress"></span>' + showCheck;
   root.innerHTML = '<div class="exam-meta"><span>' + icon('file') + '第 ' + (index+1) + ' / ' + sections.length +
     ' 节</span><div id="draft-status" role="status"></div></div>' +
-    '<section id="exam-paper" class="paper-' + id + '" aria-label="真题试卷"><div class="exam-heading">' +
+    '<section id="exam-paper" class="paper-' + unit.id + '" aria-label="真题试卷"><div class="exam-heading">' +
     '<h2 data-pin>' + (passages[id] || (id === 'writing' ? 'Writing' : unit.title)) + '</h2>' +
-    '<span data-pin>' + (id === 'writing' ? '书面表达' : '第 ' + range + ' 题') +
+    '<span data-pin>' + sectionRange(unit) +
     '</span></div>' + paperContent(unit,lookupText) + '<svg class="ink-layer" aria-hidden="true"></svg></section>' +
     '<nav class="exam-pager" aria-label="切换试题">' + navButton(-1,'上一节') + (hasQuestions ? showCheck :
       '<button type="button" data-mode="analysis">查看解析</button>') + navButton(1,'下一节') + '</nav>' +

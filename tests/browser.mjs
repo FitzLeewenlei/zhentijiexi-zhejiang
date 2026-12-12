@@ -13,8 +13,13 @@ assert.ok(health.ok && (await health.json()).isolatedTest === true,
   'Use the test server connected to zhejiang_exam_test. No browser test accounts were created.');
 const cat = JSON.parse(await readFile(new URL('../data/catalog.json', import.meta.url), 'utf8'));
 const lessons = Object.entries(cat).flatMap(([year, units]) => units.map(unit => ({ year, ...unit })));
-const henan = JSON.parse(await readFile(new URL('../henan/catalog.json', import.meta.url), 'utf8'));
-const shandong = JSON.parse(await readFile(new URL('../shandong/catalog.json', import.meta.url), 'utf8'));
+const booklets = await Promise.all([
+  ['henan','河南省专升本',21],['shandong','山东省专升本',23],['sichuan','四川省专升本',5],
+  ['liaoning','辽宁省专升本',7],['jiangsu','江苏省专转本',19]
+].map(async ([region,name,years]) => ({
+  region,name,years,
+  catalog:JSON.parse(await readFile(new URL('../'+region+'/catalog.json',import.meta.url),'utf8'))
+})));
 const browser = await chromium.launch({
   executablePath: process.env.CHROMIUM_PATH || '/usr/bin/chromium',
   args: ['--disable-dev-shm-usage']
@@ -58,13 +63,13 @@ async function verifyExample(root, en, zh, label) {
 }
 
 async function verifyBooklet(page, year, region, name, years) {
-  const { units } = JSON.parse(await readFile(new URL('../'+region+'/'+year+'.json', import.meta.url), 'utf8'));
+  const { units, selection } = JSON.parse(await readFile(new URL('../'+region+'/'+year+'.json', import.meta.url), 'utf8'));
   await page.goto(base+'/?province='+region+'&mode=practice&year='+year+'&unit='+units[0].id);
   await page.locator('#ink-open').waitFor();
   assert.equal(await page.locator('#province').inputValue(),region);
   assert.equal(await page.locator('#year option').count(),years);
   assert.equal(await page.locator('#year').inputValue(),year);
-  assert.equal(await page.locator('.brand-name').textContent(),name+'专升本英语历年真题');
+  assert.equal(await page.locator('.brand-name').textContent(),name+'英语历年真题');
   assert.doesNotMatch(await page.locator('#type-nav').textContent(), /\d|Passage/);
   for (const [index, unit] of units.entries()) {
     if (index) await page.locator('.exam-pager [data-unit='+unit.id+']').evaluate(b=>b.click());
@@ -82,10 +87,22 @@ async function verifyBooklet(page, year, region, name, years) {
     assert.deepEqual(state.choices,q.flatMap(it=>Object.values(it.options||{})));
     const fields=q.filter(it=>!it.options).flatMap(it=>it.pair ? [String(it.n),it.n+'-2'] : [String(it.n)]);
     if (unit.id==='cloze') fields.push(...q.map(it=>String(it.n)));
-    if (unit.id==='writing') fields.push('writing');
+    if ((unit.kind||unit.id)==='writing') fields.push('writing');
     fields.push(...q.filter(it=>it.correction).map(it=>it.n+'-fix'));
     assert.deepEqual(state.fields,fields,year+'/'+unit.id);
     assert.ok(state.overflow<=1,year+'/'+unit.id+' overflows');
+    if (selection) {
+      assert.ok((await page.locator('#lesson-kicker').textContent()).includes(selection));
+      assert.equal(await paper.locator('.exam-direction').textContent(),unit.directions);
+      if (unit.edition) assert.ok((await page.locator('#lesson-kicker').textContent()).includes(unit.edition));
+      if (unit.prompt) {
+        assert.deepEqual(await paper.locator('.exam-passage p').allTextContents(),unit.prompt);
+      } else {
+        assert.deepEqual(await paper.locator('.exam-stem>span').allTextContents(),q.map(it=>it.stem));
+        assert.deepEqual(await paper.locator('.exam-stem>b').allTextContents(),q.map(it=>it.local?'选题 '+it.n:it.n+'.'));
+        assert.equal(await paper.locator('.exam-heading>span').textContent(),'选录 '+q.length+' 题');
+      }
+    }
     if (region==='shandong') {
       assert.equal(await paper.locator('.paper-omission').count(),year<2020?1:0);
       assert.equal(await paper.locator('table').count(),unit.table?1:0);
@@ -97,6 +114,11 @@ async function verifyBooklet(page, year, region, name, years) {
     await page.locator('.mode-nav [data-mode=analysis]').evaluate(b=>b.click());
     await page.locator('.original-sheet').waitFor();
     assert.equal(await page.locator('.original-sheet h2').textContent(),unit.heading);
+    if (selection) {
+      assert.ok((await page.locator('.original-guide').textContent()).includes(selection));
+      assert.deepEqual(await page.locator('.original-sheet .exam-stem>span').allTextContents(),q.map(it=>it.stem));
+      if (unit.prompt) assert.deepEqual(await page.locator('.original-sheet .exam-passage p').allTextContents(),unit.prompt);
+    }
     if (unit.groups) assert.equal(await page.locator('.original-sheet .matching-row').count(),q.length);
     if (unit.table) assert.equal(await page.locator('.original-sheet table td').count(),4);
     assert.match(await page.locator('.original-guide').innerText(),/暂无答案/);
@@ -105,45 +127,67 @@ async function verifyBooklet(page, year, region, name, years) {
   }
 }
 
+async function verifyEditions(page) {
+  await page.goto(base+'/?province=jiangsu&year=2018&mode=practice');
+  await page.locator('#ink-open').waitFor();
+  assert.equal(await page.locator('#year').inputValue(),'2021');
+  assert.equal(await page.locator('#year :is([value="2018"],[value="2019"])').count(),0);
+  await page.selectOption('#year','2012');
+  assert.deepEqual(await page.locator('.edition-title').allTextContents(),['沉迷电子书','网络聊天']);
+  const essay=page.locator('[data-response=writing]');
+  for (const name of ['沉迷电子书','网络聊天']) {
+    await page.getByRole('button',{name:name+' · 写作',exact:true}).click();
+    await page.locator('#ink-open').waitFor();
+    assert.equal(await essay.inputValue(),'');
+    await essay.fill(name);
+    await page.locator('#draft-status').filter({hasText:'已保存到本机'}).waitFor();
+  }
+  await page.reload();
+  await page.locator('#ink-open').waitFor();
+  assert.equal(await essay.inputValue(),'网络聊天');
+  await page.locator('#practice-actions [data-check]').click();
+  await page.locator('#check-dialog').getByText('网络聊天',{exact:true}).waitFor();
+  await page.locator('#check-dialog [data-close]').first().click();
+  await page.locator('[data-type=writing]').click();
+  await page.locator('#ink-open').waitFor();
+  assert.equal(await essay.inputValue(),'沉迷电子书');
+}
+
 async function verifySharedBook(first,second,word) {
   const a=await first.newPage(), b=await second.newPage();
   await a.goto(base);
   await a.locator('#ink-open').waitFor();
-  await a.selectOption('#province','henan');
-  await a.locator('#ink-open').waitFor();
-  await a.locator('.exam-passage [data-word=companions]').first().click();
-  await a.locator('#dict-content .dict-sense').first().waitFor();
-  await a.locator('#wordbook-save').click();
-  await a.getByText('已同步到云端。').waitFor();
-  await a.locator('#dict-close').click();
-  await a.selectOption('#province','shandong');
-  await a.locator('#ink-open').waitFor();
-  await a.locator('.exam-passage [data-word=situation]').first().click();
-  await a.locator('#dict-content .dict-sense').first().waitFor();
-  await a.locator('#wordbook-save').click();
-  await a.getByText('已同步到云端。').waitFor();
-  await a.locator('#dict-close').click();
+  const sources=[
+    ['henan','companions','Trees are close companions in our daily life.'],
+    ['shandong','situation','Almost everyone has faced this situation.'],
+    ['sichuan','umbrella',"You'd better __________ an umbrella with you."],
+    ['liaoning','dictionary',"This dictionary doesn't belong to (I) __________."],
+    ['jiangsu','art','His paintings have been __________ in art galleries all over the world.']
+  ];
+  for (const [province,token] of sources) {
+    await a.selectOption('#province',province);
+    await a.locator('#ink-open').waitFor();
+    await a.locator('#exam-paper [data-word='+token+']').first().click();
+    await a.locator('#dict-content .dict-sense').first().waitFor();
+    await a.locator('#wordbook-save').click();
+    await a.getByText('已同步到云端。').waitFor();
+    await a.locator('#dict-close').click();
+  }
   await openLesson(b,2026,'r1');
   await b.locator('#wordbook-open').click();
   await b.locator('[data-book-view=plan]').click();
-  const henanWord=b.locator('[data-review-word=companions]');
-  await henanWord.waitFor();
+  await b.locator('[data-review-word=companions]').waitFor();
   assert.equal(await b.locator('[data-review-word='+JSON.stringify(word)+']').count(),1);
-  await b.locator('[data-review-word=situation]').click();
-  const sdSource=b.locator('#dict-content .study-sentence');
-  await sdSource.waitFor();
-  assert.equal(await sdSource.textContent(),'Almost everyone has faced this situation.');
-  assert.equal(await sdSource.locator('strong').textContent(),'situation');
-  await b.locator('#wordbook-save[aria-pressed=true]').click();
-  await b.getByText('已移出单词本。').waitFor();
-  await b.locator('#dict-close').click();
-  await henanWord.click();
-  const source=b.locator('#dict-content .study-sentence');
-  await source.waitFor();
-  assert.equal(await source.textContent(),'Trees are close companions in our daily life.');
-  assert.equal(await source.locator('strong').textContent(),'companions');
-  await b.locator('#wordbook-save[aria-pressed=true]').click();
-  await b.getByText('已移出单词本。').waitFor();
+  for (const [,token,sentence] of sources) {
+    await b.locator('[data-review-word='+token+']').click();
+    const source=b.locator('#dict-content .study-sentence');
+    await source.waitFor();
+    assert.equal(await source.textContent(),sentence);
+    assert.equal(await source.locator('strong').textContent(),token);
+    await b.locator('#wordbook-save[aria-pressed=true]').click();
+    await b.getByText('已移出单词本。').waitFor();
+    await b.locator('#dict-close').click();
+  }
   await a.close();
   await b.close();
 }
@@ -166,14 +210,19 @@ try {
       assert.ok(await content.locator('section, .editor-note').count(), year + '/' + id);
       await verifyPracticeRoute(page,year,id);
     }
-    for (const y of Object.keys(henan).filter((_y,i)=>i%workers.length===index)) await verifyBooklet(page,y,'henan','河南省',21);
-    for (const y of Object.keys(shandong).filter((_y,i)=>i%workers.length===index)) await verifyBooklet(page,y,'shandong','山东省',23);
+    for (const {region,name,years,catalog} of booklets) {
+      for (const y of Object.keys(catalog).filter((_y,i)=>i%workers.length===index)) {
+        await verifyBooklet(page,y,region,name,years);
+      }
+    }
     assert.deepEqual(errors, []);
   }));
+  await verifyEditions(workers[0]);
   await reader.close();
   await guestInk(base, context);
-  console.log('Opened '+Object.values(henan).flat().length+' Henan sections in practice and original-text views.');
-  console.log('Opened '+Object.values(shandong).flat().length+' Shandong sections in practice and original-text views.');
+  for (const {region,catalog} of booklets) {
+    console.log('Opened '+Object.values(catalog).flat().length+' '+region+' sections in practice and original-text views.');
+  }
   console.log('Opened ' + lessons.length + ' analysis and practice routes each across ' + Object.keys(cat).length + ' years.');
 
   const username = 'Browser-' + randomUUID().slice(0, 14);

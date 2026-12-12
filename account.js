@@ -21,7 +21,7 @@ const Account = (() => {
       const headers = new Headers();
       if (body !== undefined) headers.set('Content-Type', 'application/json');
       if (method !== 'GET') headers.set('X-Zhejiang-Request', '1');
-      if (user && (path.startsWith('/wordbook') || path === '/settings' || path === '/auth/logout')) headers.set('X-Wordbook-Account', user.id);
+      if (user && (path.startsWith('/wordbook') || path.startsWith('/practice/') || path === '/settings' || path === '/auth/logout')) headers.set('X-Wordbook-Account', user.id);
       response = await fetch('/api' + path, {
         method, credentials: 'same-origin',
         headers,

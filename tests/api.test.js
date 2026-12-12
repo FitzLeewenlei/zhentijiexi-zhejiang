@@ -118,6 +118,38 @@ test('MySQL-backed authentication, vocabulary and legacy import', { timeout: 450
     method: 'POST', body: { username: usernames[1], password }, status: 201
   })).cookie;
   assert.deepEqual((await call('/wordbook', { cookie: bob })).data.items, []);
+  await t.test('practice is scoped by account, year and section, with safe retries and independent clearing', async () => {
+    const path = '/practice/2026/r1';
+    const answers = { 1:'B' };
+    const strokes = [{ pin:7, color:2, width:4, points:[0,0,20,30] }];
+    const draft = { revision:0, answers, strokes };
+    const empty = { revision:0, sheet:{answers:{}, strokes:[]} };
+    const put = (body, status = 200, cookie = alice, url = path) => call(url, {method:'PUT', body, cookie, status});
+    await call(path,{status:401});
+    await call(path,{method:'PUT',body:draft,status:401});
+    await call(path,{cookie:bob,headers:{'X-Wordbook-Account':account.id},status:409});
+    await call('/practice/2012/r1',{cookie:alice,status:404});
+    await call('/practice/2026/missing',{cookie:alice,status:404});
+    await put({...draft,answers:{6:'A'}},400);
+    await put({...draft,answers:{1:'E'}},400);
+    await put({...draft,strokes:[{...strokes[0],color:'<svg>'}]},400);
+    await put({...draft,strokes:[{...strokes[0],points:[1]}]},400);
+    await put({...draft,strokes:[{...strokes[0],points:Array(240002).fill(0)}]},400);
+    await put({...draft,answers:{writing:'English practice.'}},200,alice,'/practice/2019/writing');
+    assert.deepEqual((await put(draft)).data,{revision:1});
+    assert.deepEqual((await put(draft)).data,{revision:1});
+    assert.deepEqual((await call(path,{cookie:otherDevice})).data,{revision:1,sheet:{answers,strokes}});
+    assert.deepEqual((await call(path,{cookie:bob})).data,empty);
+    assert.deepEqual((await call('/practice/2025/r1',{cookie:alice})).data,empty);
+    assert.deepEqual((await call('/practice/2026/r2',{cookie:alice})).data,empty);
+    await put({...draft,answers:{}},409,otherDevice);
+    await put({...draft,revision:1,strokes:[]},200,otherDevice);
+    await put({...draft,revision:1,answers:{}},409);
+    assert.deepEqual((await call(path,{cookie:alice})).data,{revision:2,sheet:{answers,strokes:[]}});
+    await put({...draft,revision:2,answers:{},strokes:[]});
+    assert.deepEqual((await call(path,{cookie:otherDevice})).data,{...empty,revision:3});
+  });
+
   const reviewPath = '/wordbook/' + item.id;
   const grade = { word: item.word, reviewCount:0, rating:'again' };
   await call(reviewPath, { method:'PATCH', body:grade, status:401 });

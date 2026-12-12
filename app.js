@@ -1,4 +1,4 @@
-'use strict';
+import { Dictionary } from './wordcard.js';
 const TYPES=[
   ['bank','选词填空','cloze','file'],['reading','阅读理解','reading','reading'],
   ['gap','七选五','sentence-choice','layers'],['cloze','完形填空','integrated','structure'],
@@ -7,6 +7,8 @@ const TYPES=[
 ];
 const fallbackWords=/(?:[A-Za-z]\.){2,}|[A-Za-z]+(?:[’'-][A-Za-z]+)*/g;
 const unitCache=new Map();
+// Passage tokens use their original sentence index. Questions and options also need a text source.
+let wordSources = [];
 const E=escapeHTML;
 const mobile=matchMedia('(max-width:960px)');
 let catalog,year,unit,unitId='bank',generation=0,sentences=[],questions=new Map(),activeQuestion;
@@ -88,13 +90,17 @@ const family=p=>({proper:'n',aux:'v',link:'v',art:'det',particle:'adv',contract:
 function word(en,t,idx=-1,gloss=''){
   const [a,b,pos,lemma]=t,label=en.slice(a,b);
   if(!/[a-z]/i.test(label)||/^\d/.test(label))return E(label);
-  return '<button type="button" class="word" lang="en" data-word="'+E(label)+'" data-lemma="'+E(lemma||label)+'" data-pos="'+E(pos||'')+'" data-sid="'+idx+'"'+(gloss?' data-gloss="'+E(gloss)+'"':'')+'>'+E(label)+'</button>';
+  return '<button type="button" class="word" lang="en" data-word="'+E(label)+'" data-lemma="'+E(lemma||label)+'" data-pos="'+E(pos||'')+'" data-sid="'+idx+'" data-offset="'+(t[7]??a)+'"'+(gloss?' data-gloss="'+E(gloss)+'"':'')+'>'+E(label)+'</button>';
 }
 function words(text,tokens=null,sid=-1,low=0,high=text.length){
   const rows=tokens||unit.lex[text]||[...text.matchAll(fallbackWords)].map(m=>[m.index,m.index+m[0].length,'',m[0]]);
   let cursor=low,out='';
   const original=sentences[sid];
   const gs=(original?.en===text?original.gloss:null)||unit.lexGloss?.[text]||{};
+  if (rows.length && rows[0][5] == null && original?.en !== text) {
+    sid = wordSources.findIndex(source => source.en === text);
+    if (sid < 0) sid = wordSources.push({en:text, zh:original?.zh}) - 1;
+  }
   for(const t of rows){
     if(t[0]<low||t[1]>high)continue;
     const index=t[5]??sid;
@@ -117,7 +123,7 @@ function paragraph(p){
   let rows=[],cursor=0,out='';
   for(const s of p.sentences){
     const ix=sentences.indexOf(s);
-    for(const t of s.tokens)rows.push([t[0]+s.offset,t[1]+s.offset,t[2],t[3],t[4],ix,s.gloss?.[t[0]]||'']);
+    for(const t of s.tokens)rows.push([t[0]+s.offset,t[1]+s.offset,t[2],t[3],t[4],ix,s.gloss?.[t[0]]||'',t[0]]);
   }
   const marks=p.spans.map(([a,b,n])=>({a,b,n,kind:'blank'}));
   if(unitId==='e2c'){
@@ -143,17 +149,22 @@ function paragraph(p){
   }
   return '<p lang="en">'+out+words(p.en,rows,-1,cursor,p.en.length)+'</p>';
 }
-function choice(k,tx){return '<div class="choice-option"><span class="choice-letter">'+E(k)+'</span><span class="choice-text" lang="en">'+words(tx)+'</span></div>'}
+function optionWords(text, question) {
+  if (!question) return words(text);
+  const sid = sentences.findIndex(s => s.spans.some(span => span[2] === question.n));
+  const sentence = sentences[sid];
+  if (!sentence) return words(text);
+  const [start, end] = sentence.spans.find(span => span[2] === question.n);
+  if (sentence.en.slice(start, end).toLowerCase() !== text.toLowerCase()) return words(text);
+  const tokens = sentence.tokens.filter(t => t[0] >= start && t[1] <= end)
+    .map(t => [t[0]-start, t[1]-start, t[2], t[3], t[4], sid, sentence.gloss?.[t[0]] || '', t[0]]);
+  return words(text, tokens.length ? tokens : null, sid);
+}
+function choice(k,tx,q){return '<div class="choice-option"><span class="choice-letter">'+E(k)+'</span><span class="choice-text" lang="en">'+optionWords(tx,q)+'</span></div>'}
 function wordBank(){
   return '<div class="word-bank-wrap"><div class="word-bank">'+Object.entries(unit.options).sort(([a],[b])=>a.localeCompare(b)).map(([k,v])=>{
     const q=[...questions.values()].find(q=>q.a===k);
-    const idx=sentences.findIndex(s=>q&&s.spans.some(span=>span[2]===q.n));
-    let tokens=null;
-    if(idx>=0){
-      const s=sentences[idx],span=s.spans.find(x=>x[2]===q.n);
-      if(s.en.slice(span[0],span[1]).toLowerCase()===v.toLowerCase())tokens=s.tokens.filter(t=>t[0]>=span[0]&&t[1]<=span[1]).map(t=>[t[0]-span[0],t[1]-span[0],...t.slice(2),idx,s.gloss?.[t[0]]||'']);
-    }
-    return '<div class="bank-item"><span class="bank-letter">'+k+'</span><span>'+words(v,tokens,idx)+'</span></div>';
+    return '<div class="bank-item"><span class="bank-letter">'+k+'</span><span>'+optionWords(v,q)+'</span></div>';
   }).join('')+'</div></div>';
 }
 const h2=(id,title,extra='')=>'<div class="section-heading"><h2 id="'+id+'-heading">'+title+'</h2>'+extra+'</div>';
@@ -165,7 +176,7 @@ function questionList(){
   }else{
     content='<div class="comprehension-question-list">'+[...questions.values()].map(q=>{
       const opts=q.options||{};const stem=(q.stem||'').replace(/\s*_{2,}\s*([.?!。]?)\s*$/,'$1');
-      return '<article class="comprehension-question"><div class="comprehension-question-heading"><span class="question-index">'+q.n+'.</span><h3 lang="en">'+(stem?words(stem,unit.lex[q.stem]?.filter(t=>t[1]<=stem.length))+' ':'')+fillButton(q.n,unitId!=='cloze')+'</h3></div><div class="comprehension-options">'+Object.entries(opts).map(([k,v])=>choice(k,v)).join('')+'</div></article>';
+      return '<article class="comprehension-question"><div class="comprehension-question-heading"><span class="question-index">'+q.n+'.</span><h3 lang="en">'+(stem?words(stem,unit.lex[q.stem]?.filter(t=>t[1]<=stem.length))+' ':'')+fillButton(q.n,unitId!=='cloze')+'</h3></div><div class="comprehension-options">'+Object.entries(opts).map(([k,v])=>choice(k,v,unitId==='cloze' && k===q.a ? q : null)).join('')+'</div></article>';
     }).join('')+'</div>';
   }
   return '<section id="questions" class="section-anchor">'+h2('questions',unitId==='gap'?'选项':'题目')+content+'</section>';
@@ -223,6 +234,7 @@ function writing(){
   return '<section id="passage" class="passage-card section-anchor"><div class="card-heading"><h2>写作题目</h2></div><div class="original-prompt">'+prompt+'</div></section><section id="model" class="section-anchor">'+h2('model','参考范文')+'<div class="passage-card"><div class="card-heading"><h2 lang="en">'+E(unit.essayTitle)+'</h2></div><div class="article">'+unit.passages.map(paragraph).join('')+'</div></div></section><section id="plan" class="section-anchor">'+h2('plan','写作思路')+'<div class="writing-plans">'+unit.plan.map(p=>'<article class="plan-card"><h3>'+E(p.title)+'</h3><p>'+E(p.body)+'</p></article>').join('')+'</div></section>'+sentenceCards();
 }
 function render(){
+  wordSources = [...sentences];
   let content='',items=[];
   if(unitId==='writing'){
     items=[['passage','写作题目'],['model','参考范文'],['plan','写作思路'],['sentences','逐句分析']];content=writing();
@@ -262,6 +274,21 @@ function openAnswer(n){
   const d=$('#answer-dialog');if(!d.open)d.showModal();d.scrollTop=0;
 }
 function currentURL(){const p=new URLSearchParams(location.search);return [p.get('year')||'2026',p.get('unit')||'bank']}
+function openWord(button) {
+  let source = wordSources[Number(button.dataset.sid)];
+  let offset = Number(button.dataset.offset);
+  // The translation prompt includes a Chinese hint and splits the completed English sentence.
+  const prompt = button.closest('.q-stem');
+  if (unitId === 'c2e' && prompt) {
+    const sameWords = root => $$('.word', root).filter(el =>
+      el.dataset.word.toLowerCase() === button.dataset.word.toLowerCase());
+    const position = sameWords(prompt).indexOf(button);
+    const answer = sameWords($('.full-answer', prompt.closest('.tr-card')))[position];
+    source = answer && wordSources[Number(answer.dataset.sid)];
+    if (answer) offset = Number(answer.dataset.offset);
+  }
+  Dictionary.open(button, source, offset);
+}
 function closeDrawer(){drawer=false;sidebar();$('#sidebar-toggle').focus({preventScroll:true})}
 document.addEventListener('click',e=>{
   const b=e.target.closest('button,a');
@@ -283,7 +310,7 @@ document.addEventListener('click',e=>{
   }
   if(b.dataset.unit){navigate(year,b.dataset.unit);return}
   if(b.id==='retry-unit'){navigate(year,unitId,{push:false});return}
-  if(b.dataset.word){Dictionary.open(b,sentences[Number(b.dataset.sid)]?.zh||'');return}
+  if(b.dataset.word){openWord(b);return}
   if(b.dataset.answer){openAnswer(Number(b.dataset.answer));return}
   if(b.dataset.target){jump('tr-'+b.dataset.target);return}
   if(b.id==='prev-q'||b.id==='next-q'){const ids=[...questions.keys()];openAnswer(ids[ids.indexOf(activeQuestion)+(b.id==='prev-q'?-1:1)]);return}

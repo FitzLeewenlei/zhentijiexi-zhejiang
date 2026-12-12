@@ -120,6 +120,36 @@ try {
   await page.getByText('已同步到云端。').waitFor();
   await page.locator('#dict-close').click();
 
+  const sentenceId = Number(await wordButton.getAttribute('data-sid'));
+  const source = await page.locator('#sentences .sentence-line').nth(sentenceId).textContent();
+  await page.locator('#wordbook-open').click();
+  const card = page.locator('#wordbook-content');
+  await card.locator('.study-sentence strong').waitFor();
+  assert.equal(await card.locator('.study-prompt h3').textContent(), await wordButton.textContent());
+  assert.equal(await card.locator('.study-sentence').textContent(), source);
+  assert.equal((await card.locator('strong').textContent()).toLowerCase(), word);
+  assert.equal(await card.locator('.study-answer, .wordbook-entry-gloss').count(), 0);
+  assert.equal(await card.locator('[data-grade]').count(), 3);
+  await card.locator('[data-star]').click();
+  await card.locator('[data-star][aria-pressed=true]').waitFor();
+  await card.locator('[data-reveal]').click();
+  await card.locator('.study-definition .dict-sense').first().waitFor();
+  await page.route('**/api/wordbook/*', route =>
+    route.request().method() === 'PATCH' ? route.abort() : route.continue());
+  await card.locator('[data-grade=again]').click();
+  await page.locator('#wordbook-study-error').filter({hasText:'无法连接服务器'}).waitFor();
+  assert.equal(await card.locator('.study-sentence').textContent(), source);
+  await page.unroute('**/api/wordbook/*');
+  await card.locator('[data-grade=again]').click();
+  await card.locator('.study-result .rating-again').waitFor();
+  await card.locator('[data-next]').click();
+  assert.equal(await card.locator('.study-prompt h3').textContent(), 'Archive');
+  assert.equal(await card.locator('.study-sentence').count(), 0);
+  await card.locator('[data-grade=familiar]').click();
+  await card.locator('[data-next]').click();
+  await card.getByText('本轮已完成').waitFor();
+  await page.locator('#wordbook-close').click();
+
   async function changePreference(page, action) {
     const saved=page.waitForResponse(response=>response.url().endsWith('/api/settings') && response.request().method()==='PATCH' && response.ok());
     await action();
@@ -142,6 +172,18 @@ try {
   await page.waitForFunction(()=>!document.body.classList.contains('sidebar-collapsed'));
   await page.locator('#account-close').click();
   await other.locator('#wordbook-open').click();
+  await other.getByText('当前没有待学单词').waitFor();
+  await other.locator('[data-book-view=plan]').click();
+  await other.locator('[data-filter=starred]').click();
+  assert.equal(await other.locator('[data-review-word]').count(), 1);
+  assert.equal(await other.locator('.plan-when .rating-again').textContent(), '不认识');
+  await other.locator('[data-practice]').click();
+  assert.equal(await other.locator('.study-sentence').textContent(), source);
+  await other.locator('[data-grade=fuzzy]').click();
+  await other.locator('[data-next]').click();
+  await other.locator('[data-book-view=plan]').click();
+  await other.locator('[data-filter=fuzzy]').click();
+  assert.equal(await other.locator('.plan-when .rating-fuzzy').textContent(), '模糊');
   await other.locator('[data-review-word=' + JSON.stringify(word) + ']').click();
   await other.locator('#wordbook-save[aria-pressed=true]').click();
   await other.getByText('已移出单词本。').waitFor();
@@ -167,6 +209,7 @@ try {
   await page.waitForFunction(() => !document.querySelector('#pos-labels').checked &&
     !Object.keys(localStorage).some(key => key.startsWith('zhejiang-pending-setting:')));
   await page.locator('#wordbook-open').click();
+  await page.locator('[data-book-view=plan]').click();
   await page.locator('[data-review-word=archive]').waitFor();
   assert.equal(await page.locator('[data-review-word=' + JSON.stringify(word) + ']').count(), 0);
   assert.equal(await page.locator('#wordbook-import-button').isVisible(), false);
@@ -185,6 +228,7 @@ try {
   const download = await downloadEvent;
   const backup = await download.path();
   await page.locator('#wordbook-open').click();
+  await page.locator('[data-book-view=plan]').click();
   await page.evaluate(() => {
     const set = Storage.prototype.setItem;
     Storage.prototype.setItem = function(key, value) {
@@ -213,6 +257,74 @@ try {
   assert.equal(await mobilePage.locator('#sidebar-toggle').getAttribute('aria-expanded'), 'true');
   await mobilePage.keyboard.press('Escape');
   assert.equal(await mobilePage.locator('#sidebar-toggle').getAttribute('aria-expanded'), 'false');
+  await openLesson(mobilePage, 2026, 'bank');
+  const repeated = mobilePage.locator('#passage .article [data-word="it\'s"]').nth(1);
+  await repeated.click();
+  await mobilePage.locator('#wordbook-save').click();
+  await mobilePage.getByText('已保存到此浏览器。').waitFor();
+  await mobilePage.locator('#dict-close').click();
+  await mobilePage.locator('#sidebar-toggle').click();
+  await mobilePage.locator('#wordbook-open').click();
+  const prompt = mobilePage.locator('.study-sentence');
+  const sentenceText = await prompt.textContent();
+  assert.equal(await prompt.locator('strong').count(), 1);
+  assert.equal(await prompt.locator('strong').evaluate(el => el.previousSibling.textContent.length),
+    sentenceText.lastIndexOf("it's"));
+  assert.ok(await prompt.locator('strong').evaluate(el =>
+    Number(getComputedStyle(el).fontWeight) >= 700 && getComputedStyle(el).color !== getComputedStyle(el.parentNode).color));
+  assert.ok(await mobilePage.locator('#wordbook-dialog').evaluate(el => el.scrollWidth <= el.clientWidth));
+  await mobilePage.locator('[data-grade=again]').click();
+  await mobilePage.locator('[data-next]').click();
+  await mobilePage.getByText('本轮已完成').waitFor();
+  await openLesson(mobilePage, 2026, 'bank');
+  await mobilePage.locator('#sidebar-toggle').click();
+  await mobilePage.locator('#wordbook-open').click();
+  await mobilePage.getByText('当前没有待学单词').waitFor();
+  await mobilePage.locator('[data-book-view=plan]').click();
+  await mobilePage.locator('.plan-when .rating-again').waitFor();
+  assert.ok(await mobilePage.locator('#wordbook-dialog').evaluate(el => el.scrollWidth <= el.clientWidth));
+  await mobilePage.evaluate(() => {
+    const rows = JSON.parse(localStorage.getItem('zhejiang-wordbook'));
+    rows[0].nextReviewAt = new Date(Date.now() - 1000).toISOString();
+    rows.unshift({ word:'newest', label:'newest' });
+    localStorage.setItem('zhejiang-wordbook', JSON.stringify(rows));
+  });
+  await mobilePage.locator('#wordbook-close').click();
+  await mobilePage.locator('#wordbook-open').click();
+  await mobilePage.locator('.study-sentence strong').waitFor();
+  assert.equal(await prompt.textContent(), sentenceText);
+  await mobilePage.locator('[data-grade=familiar]').click();
+  await mobilePage.locator('[data-next]').click();
+  assert.equal(await mobilePage.locator('.study-prompt h3').textContent(), 'newest');
+  const oldTranslation = await mobilePage.locator('#sentences .translation p').first().textContent();
+  const original = await mobilePage.locator('#sentences .sentence-line').first().textContent();
+  await mobilePage.evaluate(zhContext => {
+    localStorage.setItem('zhejiang-wordbook', JSON.stringify([{word:'classmates', zhContext}]));
+  }, oldTranslation);
+  await openLesson(mobilePage, 2019, 'r1');
+  await mobilePage.locator('#sidebar-toggle').click();
+  await mobilePage.locator('#wordbook-open').click();
+  await prompt.locator('strong').waitFor();
+  assert.equal(await prompt.textContent(), original);
+  assert.equal(await prompt.locator('strong').textContent(), 'classmates');
+  assert.ok(!(await mobilePage.locator('#wordbook-content').textContent()).includes(oldTranslation));
+  await mobilePage.locator('[data-book-view=plan]').click();
+  await mobilePage.locator('[data-filter=new]').click();
+  await mobilePage.locator('[data-practice]').click();
+  await mobilePage.locator('[data-star]').click();
+  await mobilePage.locator('[data-star][aria-pressed=true]').waitFor();
+  await mobilePage.locator('[data-grade=fuzzy]').click();
+  await mobilePage.locator('[data-next]').click();
+  await mobilePage.getByText('本轮已完成').waitFor();
+  await openLesson(mobilePage, 2026, 'c2e');
+  await mobilePage.locator('.translated-fill [data-word=written]').first().click();
+  await mobilePage.locator('#wordbook-save').click();
+  await mobilePage.getByText('已保存到此浏览器。').waitFor();
+  await mobilePage.locator('#dict-close').click();
+  await mobilePage.locator('#sidebar-toggle').click();
+  await mobilePage.locator('#wordbook-open').click();
+  assert.equal(await prompt.textContent(), await mobilePage.locator('.full-answer').first().textContent());
+  assert.equal(await prompt.locator('strong').textContent(), 'written');
   await mobile.close();
 
   const shared = await context();
@@ -242,7 +354,7 @@ try {
   await page.locator('#lesson-content [data-answer]').first().evaluate(node => node.click());
   await page.locator('#answer-dialog[open] #answer-body').waitFor();
   assert.ok((await page.locator('#answer-body').innerText()).trim());
-  console.log('Verified accounts, vocabulary, settings on two devices, private backups, offline recovery and answer dialog.');
+  console.log('Verified accounts, source sentences, spaced reviews, marks, two-device sync, private backups, offline retry and answer dialog.');
 } finally {
   await browser.close();
 }

@@ -12,8 +12,7 @@
   <script src="icons.js" defer></script>
   <script src="account.js" defer></script>
   <script src="learning.js" defer></script>
-  <script src="wordcard.js" defer></script>
-  <script src="app.js" defer></script>
+  <script src="app.js" type="module"></script>
 </head>
 <body>
 <a class="skip-link" href="#main">跳到正文</a>
@@ -58,9 +57,16 @@
 </dialog>
 <dialog class="dictionary-dialog" id="wordbook-dialog" aria-labelledby="wordbook-title">
   <div class="dictionary-top wordbook-heading">
-    <h2 id="wordbook-title">我的单词本</h2>
+    <h2 id="wordbook-title"><span data-icon="book"></span>我的单词本</h2>
+    <div class="book-views" role="group" aria-label="单词本视图">
+      <button type="button" data-book-view="learn" aria-pressed="true"><span data-icon="layers"></span>学习</button>
+      <button type="button" data-book-view="plan" aria-pressed="false"><span data-icon="calendar"></span>计划</button>
+    </div>
     <button type="button" class="icon-button" id="wordbook-close" aria-label="关闭单词本"><span data-icon="close"></span></button>
   </div>
+  <div id="wordbook-content"></div>
+  <p id="wordbook-study-error" role="alert"></p>
+  <div id="wordbook-sync-status" role="status"></div>
   <div id="wordbook-import" hidden>
     <p>此浏览器有旧单词。确认后将其合并到当前账号，重复词会自动跳过。</p>
     <div class="dictionary-actions"><button id="wordbook-import-button" type="button">导入本机单词</button></div>
@@ -70,7 +76,6 @@
     <input id="wordbook-file" type="file" accept=".json,application/json" hidden>
   </div>
   <p id="wordbook-import-status" role="status"></p>
-  <div id="wordbook-content"></div>
 </dialog>
 <dialog class="dictionary-dialog" id="account-dialog" aria-labelledby="account-title">
   <div class="dictionary-top wordbook-heading">

@@ -15,5 +15,6 @@ export default [
     rules:{'no-redeclare':['error',{builtinGlobals:false}], 'no-unused-vars':['error',{vars:'local',argsIgnorePattern:'^_',caughtErrors:'none'}]}
   },
   { files:['icons.js','account.js','learning.js','legacy-wordbook.js'], languageOptions:{sourceType:'script'} },
-  { files:['tests/browser.mjs','tests/practice-browser.mjs'], languageOptions:{globals:{...globals.browser,...globals.node}} }
+  { files:['admin/*.js'], languageOptions:{globals:globals.browser} },
+  { files:['tests/browser.mjs','tests/practice-browser.mjs','tests/admin-browser.mjs'], languageOptions:{globals:{...globals.browser,...globals.node}} }
 ];

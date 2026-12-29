@@ -19,3 +19,4 @@ private/
 !tests/fixtures/*.sql
 *d1-snapshot*.json
 .cloud-mysql/
+server/library/

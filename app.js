@@ -36,7 +36,11 @@ function restoreSettings(prefs){
 }
 document.addEventListener('settings-render',e=>restoreSettings(e.detail));
 restoreSettings(Learning.values());
-const getJSON=async path=>{const r=await fetch(path);if(!r.ok)throw Error('无法载入试卷');return r.json()};
+const getJSON=async path=>{
+  const r=await fetch(path);
+  if(!r.ok) throw Object.assign(Error('无法载入试卷'),{status:r.status});
+  return r.json();
+};
 const typeOf=id=>/^r[1-4]$/.test(id)?'reading':id;
 function sidebar() {
   document.body.classList.toggle('sidebar-collapsed',!mobile.matches&&collapsed);
@@ -91,13 +95,14 @@ function cachedJSON(path){
   return unitCache.get(path);
 }
 async function loadUnit(y,id){
+  const paperJSON=path=>cachedJSON('/api/library/'+path+'?view='+mode);
   if(province!=='zhejiang'){
-    const paper=await cachedJSON(province+'/'+y+'.json');
+    const paper=await paperJSON(province+'/'+y+'.json');
     const lesson=paper.units.find(u=>u.id===id);
     if(!lesson)throw Error('试卷中无此小节');
     return {...lesson,notice:paper.notice,omission:paper.omission,selection:paper.selection};
   }
-  return cachedJSON('data/'+y+'/'+id+'.json');
+  return paperJSON('data/'+y+'/'+id+'.json');
 }
 function displayProvince(region){
   province=region;
@@ -113,6 +118,9 @@ function displayProvince(region){
   document.title=name+' · 知行拾页';
 }
 async function navigate(y,id,{push=true,keepDrawer=false,anchor='',initial=false,view=mode,region=province}={}){
+  const access=Account.user?.access;
+  if(access?.provinces.length && !access.provinces.includes(region))region=access.provinces[0];
+  if(access && !access[view] && (access.practice || access.analysis))view=access.practice?'practice':'analysis';
   const stamp=++generation;
   practice?.destroy();
   practice=null;
@@ -180,6 +188,13 @@ async function navigate(y,id,{push=true,keepDrawer=false,anchor='',initial=false
     else if(!keepDrawer && !initial)$('#main').focus({preventScroll:true});
   }catch(error){
     if(stamp!==generation)return;
+    if(error.status===403 || error.status===401){
+      unit=null;
+      const message=error.status===401?'请先登录，再查看试题。':'当前账号未开通此项权限，请切换省份或功能。';
+      $('#lesson-content').innerHTML='<p role="alert">'+message+' <button class="text-button" id="manage-login">我的账号</button></p>';
+      $('#manage-login').onclick=Account.open;
+      return;
+    }
     $('#lesson-content').innerHTML='<p role="alert">此篇暂时未能载入。 <button class="text-button" id="retry-unit">重新载入</button></p>';
   }finally{if(stamp===generation)$('#main').setAttribute('aria-busy','false')}
 }
@@ -465,10 +480,33 @@ window.addEventListener('popstate',()=>{
   else navigate(y,id,{view,region,push:false,anchor:location.hash});
 });
 mobile.addEventListener('change',()=>{drawer=false;sidebar()});
+function applyAccess(){
+  const a=Account.user?.access;
+  for(const opt of $('#province').options)opt.disabled=Boolean(a&&!a.provinces.includes(opt.value));
+  for(const b of $$('.mode-nav [data-mode]')) b.disabled=a?.[b.dataset.mode]===false;
+  document.body.classList.toggle('no-analysis',a?.analysis===false);
+  document.body.classList.toggle('no-wordbook',a?.wordbook===false);
+  if(a?.wordbook===false)$('#wordbook-dialog').close();
+}
+let scope=JSON.stringify(Account.user?.access);
+document.addEventListener('account-change',()=>{
+  applyAccess();
+  const next=JSON.stringify(Account.user?.access);
+  const changed=scope!==next;
+  scope=next;
+  unitCache.clear();
+  if(!changed && !$('#manage-login'))return;
+  for(const id of ['#answer-dialog','#dictionary-dialog'])$(id).close();
+  // Account lookup can finish while the first catalog is still loading.
+  const [y,id,view,region]=year?[year,unitId,mode,province]:currentURL();
+  navigate(y,id,{view,region,push:false,anchor:location.hash});
+});
 async function start(){
+  applyAccess();
   hydrateIcons();sidebar();
   const [y,id,view,region]=currentURL();
-  if(region==='zhejiang' && (!y||y==='2026') && ['bank','r1'].includes(id))loadUnit('2026',id).catch(()=>{});
+  mode=view;
+  if(!Account.user?.access && region==='zhejiang' && (!y||y==='2026') && ['bank','r1'].includes(id))loadUnit('2026',id).catch(()=>{});
   await navigate(y,id,{view,region,push:false,anchor:location.hash,initial:true});
 }
 start();

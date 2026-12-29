@@ -7,6 +7,8 @@ import { verifyPassword } from './passwords.js';
 import { transaction } from './db.js';
 import { HttpError, invalid } from './errors.js';
 
+import { checkAccount, registerAccess, sitePolicy } from './access.js';
+
 const ttlSeconds = 7 * 24 * 60 * 60;
 const jwtOptions = { issuer: 'zhejiang-exams', audience: 'zhejiang-web' };
 const wrongCredentials = () => new HttpError(401, 'INVALID_CREDENTIALS', '用户名或密码错误。');
@@ -20,10 +22,14 @@ function credentials(body, login = false) {
     throw invalid('用户名须为 3–32 位字母、数字、下划线或连字符。');
   }
   if (login && (typeof password !== 'string' || !password.length || password.length > 128)) throw wrongCredentials();
-  if (!login && (typeof password !== 'string' || [...password].length < 8 || Buffer.byteLength(password) > 72)) {
+  if (!login) validatePassword(password);
+  return { username: name, password };
+}
+
+function validatePassword(password) {
+  if (typeof password !== 'string' || [...password].length < 8 || Buffer.byteLength(password) > 72) {
     throw invalid('密码至少 8 个字符，且 UTF-8 编码最多 72 字节。');
   }
-  return { username: name, password };
 }
 
 export function auth(pool, { secret, secureCookies, usernameKey, updatedAt }) {
@@ -66,17 +72,22 @@ export function auth(pool, { secret, secureCookies, usernameKey, updatedAt }) {
     }
     const [[user]] = await pool.execute(
       `SELECT CAST(u.id AS CHAR) AS id, COALESCE(d.username,u.username) AS username, u.created_at AS createdAt,
-         d.legacy_id AS legacyId
-       FROM sessions s JOIN users u ON u.id = s.user_id LEFT JOIN d1_accounts d ON d.user_id=u.id
+         d.legacy_id AS legacyId, a.*
+       FROM sessions s JOIN users u ON u.id = s.user_id LEFT JOIN account_access a ON a.user_id=u.id LEFT JOIN d1_accounts d ON d.user_id=u.id
        WHERE s.id = ? AND u.id = CAST(? AS UNSIGNED) AND s.expires_at > UTC_TIMESTAMP(3)`,
       [claims.jti, claims.sub]
     );
     if (!user) throw loginRequired();
-    req.user = user;
+    const { id, username, createdAt, legacyId } = user;
+    req.sessionId = claims.jti;
+    req.user = {id,username,createdAt,legacyId,access:checkAccount(user)};
     next();
   }
 
   async function openSession(db, user) {
+    await db.execute('INSERT INTO account_access(user_id,last_login) VALUES (?,UTC_TIMESTAMP(3)) ON DUPLICATE KEY UPDATE last_login=UTC_TIMESTAMP(3)',[user.id]);
+    const [[policy]] = await db.execute('SELECT * FROM account_access WHERE user_id=?',[user.id]);
+    user.access = checkAccount(policy);
     const id = randomUUID();
     const token = jwt.sign({}, secret, {
       ...jwtOptions, algorithm: 'HS256', subject: user.id, jwtid: id, expiresIn: ttlSeconds
@@ -91,6 +102,18 @@ export function auth(pool, { secret, secureCookies, usernameKey, updatedAt }) {
     res.status(status).json({ user });
   }
 
+  async function createUser(db,username,hash) {
+    const timestamps = updatedAt ? ', updated_at' : '';
+    const timestampValues = updatedAt ? ', UTC_TIMESTAMP()' : '';
+    await db.execute(
+      `INSERT INTO users(username, password_hash, created_at${timestamps})
+       VALUES (?, ?, UTC_TIMESTAMP()${timestampValues})`, [username, hash]);
+    const [[user]] = await db.query(
+      'SELECT CAST(id AS CHAR) AS id, username, created_at AS createdAt FROM users WHERE id = LAST_INSERT_ID()'
+    );
+    return user;
+  }
+
   router.post('/register', authLimit, async (req, res) => {
     const { username, password } = credentials(req.body);
     await limitName(req, username);
@@ -98,14 +121,8 @@ export function auth(pool, { secret, secureCookies, usernameKey, updatedAt }) {
     let result;
     try {
       result = await transaction(pool, async db => {
-        const timestamps = updatedAt ? ', updated_at' : '';
-        const timestampValues = updatedAt ? ', UTC_TIMESTAMP()' : '';
-        await db.execute(
-          `INSERT INTO users(username, password_hash, created_at${timestamps})
-           VALUES (?, ?, UTC_TIMESTAMP()${timestampValues})`, [username, hash]);
-        const [[user]] = await db.query(
-          'SELECT CAST(id AS CHAR) AS id, username, created_at AS createdAt FROM users WHERE id = LAST_INSERT_ID()'
-        );
+        const user = await createUser(db,username,hash);
+        await registerAccess(db,user.id,req.body.invite);
         return { user, token: await openSession(db, user) };
       });
     } catch (error) {
@@ -145,6 +162,26 @@ export function auth(pool, { secret, secureCookies, usernameKey, updatedAt }) {
     respond(res, user, token, 200);
   });
 
+  router.post('/password',requireUser,authLimit,async(req,res)=>{
+    if (req.get('X-Wordbook-Account')!==req.user.id || !req.body || !req.is('application/json')) throw loginRequired();
+    const { password }=req.body;
+    validatePassword(password);
+    const current=req.body.current;
+    if(typeof current!=='string' || !current || current.length>128) throw wrongCredentials();
+    await limitName(req,req.user.username);
+    const [[row]]=await pool.execute('SELECT password_hash FROM users WHERE id=?',[req.user.id]);
+    if(!row || !(await verifyPassword(current,row.password_hash)).valid) throw wrongCredentials();
+    if(current===password) throw invalid('新密码需要与原密码不同。');
+    const hash=await bcrypt.hash(password,12);
+    await transaction(pool,async db=>{
+      const [[live]]=await db.execute('SELECT u.password_hash FROM users u JOIN sessions s ON s.user_id=u.id WHERE u.id=? AND s.id=? FOR UPDATE',[req.user.id,req.sessionId]);
+      if(live?.password_hash!==row.password_hash) throw loginRequired();
+      await db.execute('UPDATE users SET password_hash=? WHERE id=?',[hash,req.user.id]);
+      await db.execute('DELETE FROM sessions WHERE user_id=?',[req.user.id]);
+    });
+    res.clearCookie(cookieName,cookieOptions).sendStatus(204);
+  });
+
   router.get('/me', requireUser, (req, res) => res.json({ user: req.user }));
   router.post('/logout', async (req, res) => {
     try {
@@ -158,5 +195,14 @@ export function auth(pool, { secret, secureCookies, usernameKey, updatedAt }) {
     }
     res.clearCookie(cookieName, cookieOptions).sendStatus(204);
   });
-  return { router, requireUser };
+  router.get('/policy',async (_req,res)=>res.json(await sitePolicy(pool)));
+  async function libraryAccess(req,res,next) {
+    if (cookieToken(req)) {
+      try { return await requireUser(req,res,next); }
+      catch(error) { if (error.status !== 401) throw error; }
+    }
+    if (!(await sitePolicy(pool)).guests) throw loginRequired();
+    next();
+  }
+  return { router, requireUser, libraryAccess, createUser };
 }

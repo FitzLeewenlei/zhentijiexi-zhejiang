@@ -204,6 +204,7 @@ export const Dictionary = (() => {
   }
   async function syncWords(){
     const userId=Account.user?.id;
+    if(Account.user?.access?.wordbook===false)return true;
     if(!userId || mutationPending)return;
     const stamp=++syncRevision;
     try{
@@ -241,7 +242,7 @@ export const Dictionary = (() => {
       importStatus.textContent='';
       void syncWords();
     }
-    if(event.detail?.login && userId){
+    if(event.detail?.login && userId && Account.user?.access?.wordbook!==false){
       renderImport();
       if(!importPanel.hidden){
         study.reset('plan');

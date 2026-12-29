@@ -87,6 +87,7 @@ export function createWordMarks(normalize) {
   }
 
   async function refresh() {
+    if (Account.user?.access?.wordbook===false) return true;
     if (saving || Account.user === undefined) return false;
     const stamp = ++revision;
     try {

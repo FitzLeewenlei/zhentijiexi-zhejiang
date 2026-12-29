@@ -30,7 +30,7 @@ async function validAnswers(year, unit, answers) {
     // year and unit have been matched against the original, server-owned catalog.
     const region = booklets.get(key);
     const path = region ? region+'/' + year : 'data/' + key;
-    const source = JSON.parse(await readFile(new URL('../dist/' + path + '.json', import.meta.url), 'utf8'));
+    const source = JSON.parse(await readFile(new URL('./library/' + path + '.json', import.meta.url), 'utf8'));
     const lesson = region ? source.units.find(u => u.sheetId === unit) : source;
     const fields = new Map();
     if ((lesson.kind || lesson.id) === 'writing') fields.set('writing', null);
@@ -73,6 +73,10 @@ export function practiceRouter(pool) {
     const { year, unit } = req.params;
     if (!knownPaper(year, unit)) {
       throw new HttpError(404, 'UNKNOWN_PAPER', '未找到该试题。');
+    }
+    const region = booklets.get(year+'/'+unit) ?? 'zhejiang';
+    if (!req.user.access.practice || !req.user.access.provinces.includes(region)) {
+      throw new HttpError(403,'ACCESS_DENIED','当前账号未开通此省份的刷题权限。');
     }
     res.locals.key = [req.user.id, Number(year), unit];
     next();

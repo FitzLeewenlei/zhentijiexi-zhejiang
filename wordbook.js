@@ -6,10 +6,11 @@ const keyOf = item => String(item.id || item.word);
 const asCard = item => validReview(item) ? item : { ...item, rating: null, reviewCount: 0 };
 const isDue = (item, now) => item.reviewCount > 0 && Date.parse(item.nextReviewAt) <= now;
 let originals;
+document.addEventListener('account-change',()=>{ originals=undefined; });
 
 // Older bookmarks sometimes have only one side of the original sentence pair.
 async function sourceIndex() {
-  originals ??= fetch('word-sources.json').then(async response => {
+  originals ??= fetch('/api/library/word-sources.json').then(async response => {
     if (!response.ok) throw new Error('原句索引暂时无法加载');
     const byZh = new Map(Object.entries(await response.json()));
     const byEn = new Map();

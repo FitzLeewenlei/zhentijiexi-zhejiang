@@ -253,7 +253,7 @@ try {
   const probe = await reader.newPage();
   const lessonRequests = [];
   probe.on('request', request => {
-    const { pathname } = new URL(request.url());
+    const pathname = new URL(request.url()).pathname.replace(/^\/api\/library\//,'/');
     if (/^\/(?:data|henan|shandong|sichuan|liaoning|jiangsu)\/.*\.json$/.test(pathname)) lessonRequests.push(pathname);
   });
   await openLesson(probe, 2026, 'bank');
@@ -476,7 +476,8 @@ try {
   await other.getByRole('button', { name: '登录 / 注册' }).waitFor();
   assert.equal(await other.locator('#lesson-content [data-mark]').count(), 0);
   await authenticate(other, 'Switch-' + randomUUID().slice(0, 14), true);
-  await other.waitForFunction(() => !document.querySelector('#pos-labels').checked);
+  // Switching accounts reloads the lesson under the new permissions. Wait for the new control.
+  await other.waitForFunction(() => document.querySelector('#pos-labels')?.checked === false);
   await other.locator('#wordbook-open').click();
   await other.getByText('还没有收藏的单词。打开任意词卡，点「加入单词本」开始收集。').waitFor();
   assert.equal(await other.locator('[data-review-word=archive]').count(), 0);
@@ -489,7 +490,7 @@ try {
   await page.unroute('**/api/settings');
   await changePreference(page, () => page.reload({ waitUntil: 'domcontentloaded' }));
   await page.getByRole('button', { name: username }).waitFor();
-  await page.waitForFunction(() => !document.querySelector('#pos-labels').checked &&
+  await page.waitForFunction(() => document.querySelector('#pos-labels')?.checked === false &&
     !Object.keys(localStorage).some(key => key.startsWith('zhejiang-pending-setting:')));
   await page.locator('#wordbook-open').click();
   await page.locator('[data-book-view=plan]').click();

@@ -41,6 +41,9 @@ grep -Eiq '^set-cookie: .*HttpOnly' "$scratch/headers"
 grep -Eiq '^set-cookie: .*SameSite=Lax' "$scratch/headers"
 "${client[@]}" -b "$scratch/cookie" -H 'Content-Type: application/json' -d '{"word":"release"}' "$base/api/wordbook" >/dev/null
 "${client[@]}" -b "$scratch/cookie" -X PATCH -H 'Content-Type: application/json' -d '{"key":"pos","value":"on"}' "$base/api/settings" >/dev/null
+practice="$base/api/practice/2026/r1"
+"${client[@]}" -b "$scratch/cookie" -X PUT -H 'Content-Type: application/json' \
+  -d '{"revision":0,"answers":{"1":"B"},"strokes":[{"pin":1,"color":2,"width":2,"points":[0,0,10,10]}]}' "$practice" | jq -e '.revision==1'
 echo 'Rehearsing the GitHub promotion decision against a local copy of the deployment branch'
 git init --bare --quiet "$scratch/personal.git"
 git push --quiet "$scratch/personal.git" "$second:refs/heads/aliyun-deploy"
@@ -97,4 +100,5 @@ unhealthy=$(git -C "$scratch/incompatible" rev-parse HEAD)
 if ./deploy/release.sh publish "$unhealthy"; then echo 'Unhealthy revision must fail'; exit 1; fi
 [[ "$("${client[@]}" "$base/release-id.txt")" == "$second" && -f /srv/zhejiang-exam/.updates-paused ]]
 "${client[@]}" -b "$scratch/cookie" "$base/api/wordbook" | jq -e '.items|length==2'
+"${client[@]}" -b "$scratch/cookie" "$practice" | jq -e '.revision==1 and .sheet.answers["1"]=="B" and (.sheet.strokes|length)==1'
 echo 'Verified checked promotion, read-only schema gate, paused rollback and persistent private data.'

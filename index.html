@@ -127,6 +127,7 @@
   <form id="account-form">
     <label>用户名<input name="username" autocomplete="username" required placeholder="字母、数字、下划线或连字符"></label>
     <label>密码<input name="password" type="password" autocomplete="current-password" required></label>
+    <label id="invite-row" hidden>邀请码<input name="invite" maxlength="64" autocomplete="off" placeholder="请输入一次性邀请码"></label>
     <label id="account-confirm-row" hidden>确认密码<input name="confirmation" type="password" autocomplete="new-password"></label>
     <div class="dictionary-actions">
       <button type="submit" id="account-submit">登录</button>
@@ -134,7 +135,15 @@
     </div>
   </form>
   <div id="account-profile" hidden>
-    <p>已登录为 <strong id="account-username"></strong></p>
+    <p>已登录为 <strong id="account-username"></strong>　<span id="account-id"></span></p>
+    <details id="change-password"><summary>修改密码</summary>
+      <form id="password-form">
+        <label>当前密码<input type="password" name="current" autocomplete="current-password" required></label>
+        <label>新密码<input type="password" name="password" autocomplete="new-password" minlength="8" required></label>
+        <label>再次输入新密码<input type="password" name="confirmation" autocomplete="new-password" required></label>
+        <button type="submit" class="text-button">保存并退出所有设备</button>
+      </form>
+    </details>
     <div class="dictionary-actions"><button type="button" id="account-sync">立即同步</button><button type="button" id="account-logout">退出登录</button></div>
   </div>
   <p id="account-status" role="status"></p>

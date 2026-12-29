@@ -10,6 +10,7 @@ const Account = (() => {
   const logout = document.querySelector('#account-logout');
   const channel = typeof BroadcastChannel === 'function' ? new BroadcastChannel('zhejiang-session') : null;
   let registering = false;
+  let registration = 'open';
   let user;
   let sessionError = '';
   let busy = false;
@@ -21,7 +22,7 @@ const Account = (() => {
       const headers = new Headers();
       if (body !== undefined) headers.set('Content-Type', 'application/json');
       if (method !== 'GET') headers.set('X-Zhejiang-Request', '1');
-      if (user && (path.startsWith('/wordbook') || path.startsWith('/practice/') || path === '/word-marks' || path === '/settings' || path === '/auth/logout')) headers.set('X-Wordbook-Account', user.id);
+      if (user && (path.startsWith('/wordbook') || path.startsWith('/practice/') || path === '/word-marks' || path === '/settings' || path === '/auth/password' || path === '/auth/logout')) headers.set('X-Wordbook-Account', user.id);
       response = await fetch('/api' + path, {
         method, credentials: 'same-origin',
         headers,
@@ -46,12 +47,15 @@ const Account = (() => {
     const title = registering ? '注册' : '登录';
     document.querySelector('#account-title').textContent = user ? '我的账号' : title;
     document.querySelector('#account-username').textContent = user?.username ?? '';
+    document.querySelector('#account-id').textContent=user?'ID '+user.id:'';
     opener.textContent = user?.username ?? '登录 / 注册';
     form.hidden = Boolean(user);
     profile.hidden = !user;
     submit.textContent = title;
     mode.textContent = registering ? '已有账号，去登录' : '注册新账号';
     document.querySelector('#account-confirm-row').hidden = !registering;
+    document.querySelector('#invite-row').hidden=!registering || registration!=='invite';
+    form.elements.invite.required=registering && registration==='invite';
     form.elements.confirmation.required = registering;
     form.elements.password.minLength = registering ? 8 : 1;
     if (registering) form.elements.username.setAttribute('pattern', '[A-Za-z0-9_\\-]{3,32}');
@@ -62,7 +66,7 @@ const Account = (() => {
   }
 
   function setUser(next, login = false, errorMessage = '') {
-    const changed = next?.id !== user?.id || user === undefined || Boolean(sessionError);
+    const changed = JSON.stringify(next?.access)!==JSON.stringify(user?.access) || next?.id !== user?.id || user === undefined || Boolean(sessionError);
     sessionError = errorMessage;
     user = next;
     render();
@@ -76,7 +80,8 @@ const Account = (() => {
       if (stamp === revision) setUser(data.user);
     } catch (error) {
       if (stamp !== revision) return;
-      if (error.status === 401 || error.status === 404) setUser(null);
+      if (error.status === 403) setUser(null,false,error.message);
+      else if (error.status === 401 || error.status === 404) setUser(null);
       else setUser(undefined, false, error.message);
     }
   }
@@ -89,9 +94,21 @@ const Account = (() => {
 
   opener.addEventListener('click', open);
   document.querySelector('#account-close').addEventListener('click', () => dialog.close());
-  dialog.addEventListener('close', () => { form.elements.password.value = ''; form.elements.confirmation.value = ''; });
+  dialog.addEventListener('close', () => { form.elements.password.value = ''; form.elements.confirmation.value = ''; form.elements.invite.value = ''; });
   mode.addEventListener('click', () => {
     registering = !registering;
+    if (registering) {
+      registration='invite';
+      void request('/auth/policy').then(policy=>{
+        if (!registering) return;
+        registration=policy.registration;
+        if (registration==='closed') {
+          registering=false;
+          status.textContent='暂未开放注册，请登录已有账号。';
+        }
+        render();
+      }).catch(()=>{ form.elements.invite.required=false; });
+    }
     form.elements.password.value = '';
     status.textContent = '';
     render();
@@ -101,6 +118,7 @@ const Account = (() => {
     event.preventDefault();
     if (busy) return;
     const body = { username:form.elements.username.value, password:form.elements.password.value };
+    if (registering) body.invite=form.elements.invite.value.trim();
     if (registering && form.elements.confirmation.value !== body.password) {
       status.textContent = '两次输入的密码不一致。';
       return;
@@ -123,6 +141,31 @@ const Account = (() => {
       busy = false;
       render();
     }
+  });
+  const passwordForm=document.querySelector('#password-form');
+  function resetPasswordForm(){
+    passwordForm.reset();
+    document.querySelector('#change-password').open=false;
+  }
+  dialog.addEventListener('close',resetPasswordForm);
+  document.addEventListener('account-change',resetPasswordForm);
+  passwordForm.addEventListener('submit',async event=>{
+    event.preventDefault();
+    if(busy || !user)return;
+    const fields=passwordForm.elements;
+    const password=fields.password.value;
+    if(password!==fields.confirmation.value){status.textContent='两次输入的新密码不一致。';return;}
+    busy=true;
+    ++revision;
+    render();
+    try{
+      await request('/auth/password',{method:'POST',body:{current:fields.current.value,password}});
+      registering=false;
+      setUser(null);
+      status.textContent='密码已更新，请重新登录。';
+      channel?.postMessage('changed');
+    }catch(error){status.textContent=error.message;}
+    finally{busy=false;render();}
   });
   logout.addEventListener('click', async () => {
     ++revision;

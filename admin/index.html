@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>管理后台 · 知行拾页</title>
+<link rel="stylesheet" href="/admin/admin.css">
+<script type="module" src="/admin/admin.js"></script>
+</head>
+<body>
+<section id="gate" aria-labelledby="signin-title">
+  <div class="signin-card">
+    <div class="logo"><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="11" fill="#4671ee"/><path d="M7 10q6-2 11 2 5-4 11-2v15q-5-2-11 2-6-4-11-2zM18 12v15" fill="none" stroke="white" stroke-width="2" stroke-linejoin="round"/></svg>知行拾页</div>
+    <h1 id="signin-title">管理员登录</h1>
+    <p class="signin-text">请输入独立的管理账号和密码。</p>
+    <form id="signin" method="post" action="/api/admin/login">
+      <label for="operator">管理账号</label>
+      <input type="text" id="operator" name="username" maxlength="32" autocomplete="username" autocapitalize="off" spellcheck="false" required>
+      <label for="secret">密码</label>
+      <div class="password-row">
+        <input type="password" id="secret" name="password" autocomplete="current-password" required>
+        <button type="button" id="reveal" aria-label="显示密码" aria-pressed="false">显示</button>
+      </div>
+      <p id="signin-error" role="alert"></p>
+      <button type="submit" class="primary" id="enter" disabled>登录管理后台</button>
+    </form>
+    <small>仅限站点管理员使用</small>
+  </div>
+</section>
+<div id="workspace" hidden>
+  <aside>
+    <div class="logo"><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="11" fill="#4671ee"/><path d="M7 10q6-2 11 2 5-4 11-2v15q-5-2-11 2-6-4-11-2zM18 12v15" fill="none" stroke="white" stroke-width="2" stroke-linejoin="round"/></svg>知行拾页</div>
+    <div class="caption">站点管理</div>
+    <nav aria-label="后台导航">
+      <button data-view="students" data-icon="users">学生管理</button>
+      <button data-view="codes" data-icon="ticket">邀请码</button>
+      <button data-view="policy" data-icon="sliders">访问设置</button>
+      <button data-view="health" data-icon="activity">运行状态</button>
+      <button data-view="events" data-icon="clock">操作记录</button>
+    </nav>
+    <div class="foot"><a href="/" data-icon="back">返回学习站</a><div class="owner"><b id="avatar"></b><div><strong id="owner"></strong><small>管理员</small></div><button id="logout" title="退出登录" aria-label="退出登录" data-icon="exit"></button></div></div>
+  </aside>
+  <main>
+    <header><div><small>管理后台　 /　 <span id="crumb"></span></small><h1 id="title"></h1></div>
+      <div class="actions"><button id="refresh" data-icon="refresh">刷新</button><button class="primary" id="generate" data-icon="plus">生成邀请码</button></div>
+    </header>
+    <p role="alert" id="error" hidden></p>
+    <section id="stats" aria-label="学生概况"></section>
+    <section id="health" class="panel" hidden></section>
+    <section id="policy" class="panel" hidden>
+      <form id="settings">
+        <h2>注册方式</h2>
+        <label><input type="radio" name="registration" value="open">开放注册<small>可访问学习站的访客可以自行创建账号。</small></label>
+        <label><input type="radio" name="registration" value="invite">仅凭邀请码注册<small>每个新账号需要一个有效的一次性邀请码。</small></label>
+        <label><input type="radio" name="registration" value="closed">暂停注册<small>已有账号仍可登录，未用的邀请码不会被删除。</small></label>
+        <h2>访客阅读</h2>
+        <label><input type="checkbox" name="guests">允许未登录访客读取完整题库<small>开启时，退出登录也能查看六省试题与解析。若要按账号限制内容，请关闭此项。</small></label>
+        <p>这些设置仅对已能进入学习站的用户生效，不改变公网预览限制。</p>
+        <button class="primary">保存设置</button>
+      </form>
+    </section>
+    <section id="list" class="panel">
+      <div class="toolbar"><h2 id="list-title"></h2>
+        <div id="filters"><button id="batch">批量建号</button><label data-icon="search"><input aria-label="搜索用户名或 ID" type="search" id="search" placeholder="搜索用户名或 ID" maxlength="96"></label>
+          <select id="status" aria-label="账号状态">
+            <option value="all">全部状态</option><option value="active">正常</option><option value="today">今日登录</option>
+            <option value="expiring">7 天内到期</option><option value="expired">已到期</option><option value="disabled">已停用</option>
+          </select>
+        </div>
+        <button id="strategy" data-icon="sliders"></button>
+      </div>
+      <div class="table"><table><thead></thead><tbody></tbody></table></div>
+      <p id="empty" hidden></p>
+      <footer><span id="count"></span><div class="actions"><button id="prev" aria-label="上一页">‹</button><span id="page"></span><button id="next" aria-label="下一页">›</button></div></footer>
+    </section>
+    <button id="hint" hidden></button>
+    <a class="mobile-link" href="/">返回学习站</a>
+  </main>
+</div>
+<dialog id="modal" aria-labelledby="dialog-title">
+  <form id="editor">
+    <div class="toolbar"><h2 id="dialog-title"></h2><button type="button" id="close" aria-label="关闭">×</button></div>
+    <div id="fields"></div>
+    <p id="problem" role="alert"></p>
+    <footer><button type="button" id="cancel">取消</button><button class="primary" id="submit">保存修改</button></footer>
+  </form>
+</dialog>
+<div id="toast" role="status" hidden></div>
+</body>
+</html>

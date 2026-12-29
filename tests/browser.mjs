@@ -253,7 +253,7 @@ try {
   const probe = await reader.newPage();
   const lessonRequests = [];
   probe.on('request', request => {
-    const { pathname } = new URL(request.url());
+    const pathname = new URL(request.url()).pathname.replace(/^\/api\/library\//,'/');
     if (/^\/(?:data|henan|shandong|sichuan|liaoning|jiangsu)\/.*\.json$/.test(pathname)) lessonRequests.push(pathname);
   });
   await openLesson(probe, 2026, 'bank');

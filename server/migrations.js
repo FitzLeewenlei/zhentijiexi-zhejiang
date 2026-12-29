@@ -2,6 +2,7 @@ import { readFile } from 'node:fs/promises';
 import { schemaInfo, userIdType, wordColumns, wordbookConstraints, existingDefinition, requireWritable, reviewColumns } from './schema.js';
 
 const auxiliary = [
+  ['account_access', '010_account_access.sql', ['user_id','disabled','expires_at','last_login','practice','analysis','wordbook','provinces','revision'], ['user_id']],
   ['word_marks', '009_word_marks.sql', ['user_id','word','color'], ['user_id','word']],
   ['practice_sheets', '008_practice_sheets.sql', ['user_id','exam_year','unit_id','revision','sheet','updated_at'], ['user_id','exam_year','unit_id']],
   ['sessions', '003_sessions.sql', ['id','user_id','expires_at'], ['id']],
@@ -21,7 +22,7 @@ export async function planSchema(db) {
   const [engines] = await db.query(`
     SELECT TABLE_NAME AS name, ENGINE AS engine FROM information_schema.TABLES
     WHERE TABLE_SCHEMA=DATABASE() AND TABLE_NAME IN
-    ('users','wordbook_items','sessions','wordbook_imports','user_settings','d1_accounts','auth_throttle','practice_sheets','word_marks')`);
+    ('users','wordbook_items','sessions','wordbook_imports','user_settings','d1_accounts','auth_throttle','practice_sheets','word_marks','account_access','site_access','registration_codes','admin_events','admin_accounts','admin_sessions')`);
   if (engines.some(table => table.engine !== 'InnoDB')) throw new Error('All account tables must use InnoDB');
   if (!users.size) {
     if (engines.length) throw new Error('Account tables exist without users; review schema');
@@ -109,6 +110,16 @@ export async function planSchema(db) {
   }
   if (!engines.some(row => row.name === 'auth_throttle')) await create('007_auth_throttle.sql');
   else await db.query('SELECT bucket,window_start,attempts FROM auth_throttle LIMIT 0');
+  for (const [table, file, columns] of [
+    ['site_access','011_site_access.sql','id,registration,guests,revision'],
+    ['registration_codes','012_registration_codes.sql','id,digest,suffix,expires_at,created_at,used_by,revoked'],
+    ['admin_events','013_admin_events.sql','id,actor,action_name,detail,created_at'],
+    ['admin_accounts','014_admin_accounts.sql','id,username,password_hash,enabled,created_at,last_login'],
+    ['admin_sessions','015_admin_sessions.sql','digest,admin_id,expires_at']
+  ]) {
+    if (!engines.some(row => row.name === table)) await create(file);
+    else await db.query('SELECT ' + columns + ' FROM ' + table + ' LIMIT 0');
+  }
   return plan;
 }
 

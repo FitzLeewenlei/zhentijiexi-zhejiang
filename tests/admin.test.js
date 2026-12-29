@@ -1,0 +1,167 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { spawn, execFileSync } from 'node:child_process';
+import { once } from 'node:events';
+import { randomUUID } from 'node:crypto';
+import { connect } from '../server/db.js';
+import { digest } from '../server/access.js';
+
+test('admin controls, session invalidation and invitation races', {timeout:60000},async t=>{
+  assert.equal(process.env.DB_NAME,'zhejiang_exam_test','Only run on a disposable test schema');
+  assert.ok(!process.env.DB_SOCKET_PATH && ['127.0.0.1','localhost',undefined].includes(process.env.DB_HOST));
+  const pool=connect();
+  const prefix='Adm'+randomUUID().slice(0,8);
+  const password=randomUUID();
+  const [[original]]=await pool.query('SELECT * FROM site_access WHERE id=1');
+  const child=spawn(process.execPath,['server/index.js'],{env:{...process.env,NODE_ENV:'test',HOST:'127.0.0.1',PORT:'0'},stdio:['ignore','pipe','inherit']});
+  const exit=once(child,'exit');
+  const codes=[];
+  t.after(async()=>{
+    child.kill();await exit;
+    try{
+      if(original)await pool.query('UPDATE site_access SET ? WHERE id=1',[original]);
+      else await pool.query('DELETE FROM site_access WHERE id=1');
+      if(codes.length)await pool.query('DELETE FROM registration_codes WHERE digest IN (?)',[codes.map(digest)]);
+      await pool.execute('DELETE FROM admin_accounts WHERE username=?',[prefix]);
+      await pool.execute('DELETE FROM admin_events WHERE actor=? OR (actor=? AND detail=?)',[prefix,'本机维护',prefix]);
+      await pool.execute('DELETE FROM users WHERE LEFT(username,11)=?',[prefix]);
+    }finally{await pool.end();}
+  });
+  const port=await Promise.race([once(child.stdout,'data').then(([line])=>String(line).match(/port (\d+)/)[1]),exit.then(()=>null)]);
+  assert.ok(port);
+  const base='http://127.0.0.1:'+port;
+  let id;
+  async function call(path,cookie,body,status=200,headers={}){
+    const r=await fetch(base+'/api/'+path,{method:body?'POST':'GET',headers:{
+      ...(cookie && {Cookie:cookie}),...(body && {'Content-Type':'application/json'}),
+      ...(path.startsWith('admin/') && {'X-Admin-Request':'1'}),
+      ...(id && path.startsWith('admin/') && {'X-Admin-Account':id}),...headers
+    },body:body?JSON.stringify(body):undefined});
+    const data=r.status===204?null:await r.json();
+    if(path==='admin/login' && r.status===200){
+      const set=r.headers.get('set-cookie');
+      assert.match(set,/HttpOnly/);
+      assert.match(set,/Path=\/api\/admin;/);
+      assert.match(set,/SameSite=Strict/);
+      assert.equal(data.admin.password_hash,undefined);
+    }
+    if(status)assert.equal(r.status,status,path+' '+data?.error?.message);
+    return {data,status:r.status,cookie:r.headers.get('set-cookie')?.split(';')[0]};
+  }
+  await pool.query("INSERT INTO site_access(id) VALUES(1) ON DUPLICATE KEY UPDATE registration='open',guests=1");
+  const creds={username:prefix,password};
+  const learner=await call('auth/register',null,{...creds,admin:true},201);
+  assert.ok(!('admin' in learner.data.user.access));
+  await call('admin/summary',null,null,401);
+  await call('admin/summary',learner.cookie,null,401);
+  await call('admin/login',learner.cookie,creds,401);
+  await call('admin/login',null,creds,403,{'X-Admin-Request':'0'});
+  await call('admin/register',null,creds,401);
+  const operator={username:prefix,password:randomUUID()};
+  function manage(action){
+    const pipe=action==='disable'?[]:['--stdin'];
+    execFileSync(process.execPath,['server/admin-account.js',action,prefix,...pipe],{input:operator.password});
+  }
+  manage('create');
+  await call('auth/login',null,operator,401);
+  await call('admin/login',null,creds,401);
+  const signed=await call('admin/login',null,operator);
+  id=signed.data.admin.id;
+  const auth=signed.cookie;
+  await call('auth/me',auth,null,401);
+  await call('admin/summary',learner.cookie,null,401);
+  await call('admin/me',auth);
+  await call('admin/summary',auth,null,403,{Origin:'https://other.example'});
+  assert.equal((await call('auth/me',learner.cookie+'; '+auth)).data.user.id,learner.data.user.id);
+  assert.equal((await call('admin/me',learner.cookie+'; '+auth)).data.admin.id,id);
+  const responseIndex=await fetch(base+'/');
+  assert.doesNotMatch(await responseIndex.text(),/管理后台|admin-link|href="\/admin/);
+  assert.equal((await fetch(base+'/admin.html')).status,404);
+  assert.equal((await fetch(base+'/admin/')).status,200);
+  const policy=(await call('admin/summary',auth)).data.policy;
+  const changes={...policy,registration:'invite',guests:false};
+  await call('admin/policy',auth,changes,403,{'X-Admin-Account':'0'});
+  await call('admin/policy',auth,changes,403,{Origin:'https://example.invalid'});
+  await call('admin/policy',auth,changes);
+  await call('admin/policy',auth,changes,409);
+  const paper='library/data/2026/r1.json?view=practice';
+  await call(paper,null,null,401);
+  assert.equal((await fetch(base+'/data/2026/r1.json')).status,404);
+  await call('auth/register',null,{username:prefix+'X',password},403);
+  await call('admin/codes',auth,{count:101,days:3},400);
+  codes.push(...(await call('admin/codes',auth,{count:2,days:1})).data.codes);
+  const invites=(await call('admin/codes',auth)).data.items;
+  assert.ok(!JSON.stringify(invites).includes(codes[0]));
+  const revoke=invites.find(i=>i.suffix===codes[1].slice(-6)).id;
+  await call('admin/codes/'+revoke+'/revoke',auth,{});
+  await call('auth/register',null,{username:prefix+'Y',password,invite:codes[1]},403);
+  const race=await Promise.all(['A','B'].map(key=>call('auth/register',null,{username:prefix+key,password,invite:codes[0]},0)));
+  assert.deepEqual(race.map(r=>r.status).sort(),[201,403]);
+  const {cookie,data:{user}}=race.find(r=>r.status===201);
+  const result=(await call('admin/students?q='+prefix,auth)).data;
+  assert.equal(Number(result.total),2);
+  const student=result.items.find(s=>s.id===user.id);
+  assert.equal(student.id,user.id);
+  assert.ok(student.lastLogin && !('password_hash' in student));
+  const path='admin/students/'+user.id;
+  await call(path,cookie,student,401);
+  await call(path,auth,{...student,provinces:['invalid']},400);
+  const limited={...student,provinces:['zhejiang'],wordbook:false,analysis:false,admin:true};
+  await call(path,auth,limited);
+  await call(path,auth,limited,409);
+  await call('wordbook',cookie,null,403);
+  await call('word-marks',cookie,null,403);
+  await call('practice/2026/sd-r1',cookie,null,403);
+  await call('practice/2026/r1',cookie);
+  await call('library/shandong/2026.json?view=practice',cookie,null,403);
+  await call('library/data/2026/r1.json?view=analysis',cookie,null,403);
+  const masked=(await call(paper,cookie)).data;
+  assert.ok(masked.withoutAnalysis && !masked.questions[0].a && !masked.passages[0].sentences);
+  assert.deepEqual((await call('library/data/2019/writing.json?view=practice',cookie)).data.passages,[]);
+  await call('library/word-sources.json',cookie,null,403);
+  await call('admin/summary',cookie,null,401);
+  await call(path,auth,{...student,revision:1,practice:false});
+  await call('practice/2026/r1',cookie,null,403);
+  await call(path,auth,{...student,revision:2,disabled:true});
+  await call('auth/me',cookie,null,401);
+  const login={username:student.username,password};
+  await call('auth/login',null,login,403);
+  await call(path,auth,{...student,revision:3,expiresAt:'2020-01-01T00:00:00.000Z'});
+  await call('auth/login',null,login,403);
+  await call(path,auth,{...student,revision:4});
+  await call('auth/login',null,login);
+  await call('admin/policy',auth,{registration:'closed',guests:false,revision:policy.revision+1});
+  await call('auth/register',null,{username:prefix+'C',password},403);
+  const health=(await call('admin/health',auth)).data;
+  assert.ok(health.memory>0);
+  const batch={prefix:prefix+'B',start:2,count:2};
+  const response=await call('admin/batch',auth,batch);
+  const [first,second]=response.data.accounts;
+  assert.notEqual(first.password,second.password);
+  assert.equal(first.username,prefix+'B002');
+  await call('admin/batch',auth,{...batch,start:1},409);
+  assert.equal((await call('admin/students?q='+prefix+'B001',auth)).data.items.length,0);
+  const temp=await call('auth/login',null,first);
+  const credentials={current:first.password,password:randomUUID()};
+  await call('auth/password',temp.cookie,credentials,204,{'X-Wordbook-Account':temp.data.user.id});
+  await call('auth/me',temp.cookie,null,401);
+  await call('auth/login',null,first,401);
+  await call('auth/login',null,{...first,password:credentials.password});
+  assert.ok(!JSON.stringify((await call('admin/events',auth)).data).includes(first.password));
+  assert.ok((await call('admin/events',auth)).data.items.some(e=>e.actor===prefix));
+  await call('admin/logout',auth,{},204);
+  await call('admin/me',auth,null,401);
+  await call('auth/me',learner.cookie);
+  const again=await call('admin/login',null,operator);
+  operator.password=randomUUID();
+  manage('reset');
+  await call('admin/summary',again.cookie,null,401);
+  const reset=await call('admin/login',null,operator);
+  await pool.execute('UPDATE admin_sessions SET expires_at=UTC_TIMESTAMP(3) WHERE admin_id=?',[id]);
+  await call('admin/me',reset.cookie,null,401);
+  const final=await call('admin/login',null,operator);
+  manage('disable');
+  await call('admin/me',final.cookie,null,401);
+  await call('admin/login',null,operator,401);
+  await call('auth/me',learner.cookie);
+});

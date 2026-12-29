@@ -1,8 +1,16 @@
-import { cp, mkdir, copyFile, readFile, readdir, writeFile } from 'node:fs/promises';
+import { rm, cp, mkdir, copyFile, readFile, readdir, writeFile } from 'node:fs/promises';
 import { bookletRegions } from '../server/booklets.js';
 
 const output = new URL('../dist/', import.meta.url);
+const library = new URL('../server/library/',import.meta.url);
 await mkdir(output, { recursive: true });
+await mkdir(library,{recursive:true});
+await rm(new URL('word-sources.json',output),{force:true});
+const admin = new URL('admin/',output);
+await mkdir(admin,{recursive:true});
+for (const name of ['index.html','admin.css','admin.js']) {
+  await copyFile(new URL('../admin/'+name,import.meta.url),new URL(name,admin));
+}
 for (const name of [
   'icons.js', 'account.js', 'learning.js', 'app.js', 'wordcard.js', 'wordbook.js', 'review.js', 'styles.css', 'zhejiang.css',
   'practice.js', 'practice-store.js', 'ink.js', 'practice.css', 'word-marks.js',
@@ -10,8 +18,16 @@ for (const name of [
 ]) {
   await copyFile(new URL('../' + name, import.meta.url), new URL(name, output));
 }
-for (const name of ['data', 'dict', ...bookletRegions]) {
-  await cp(new URL('../' + name, import.meta.url), new URL(name, output), { recursive: true });
+// Only catalogs remain static. Remove any public papers from an older in-place build.
+await cp(new URL('../dict/',import.meta.url),new URL('dict/',output),{recursive:true});
+for (const name of ['data', ...bookletRegions]) {
+  const folder = new URL(name+'/',output);
+  const target = new URL(name+'/',library);
+  await rm(folder,{force:true,recursive:true});
+  await rm(target,{force:true,recursive:true});
+  await mkdir(folder,{recursive:true});
+  await cp(new URL('../'+name,import.meta.url),target,{recursive:true});
+  await copyFile(new URL('catalog.json',target),new URL('catalog.json',folder));
 }
 
 // Add the official number, record URL and local PNG file only after approval.
@@ -40,7 +56,7 @@ const catalog = JSON.parse(await readFile(new URL('data/catalog.json', output), 
 const originals = new Map();
 for (const [year, units] of Object.entries(catalog)) {
   for (const { id } of units) {
-    const lesson = JSON.parse(await readFile(new URL('data/' + year + '/' + id + '.json', output), 'utf8'));
+    const lesson = JSON.parse(await readFile(new URL('data/' + year + '/' + id + '.json', library), 'utf8'));
     for (const { zh, en } of lesson.passages.flatMap(passage => passage.sentences)) {
       if (!zh) continue;
       if (!originals.has(zh)) originals.set(zh, en);
@@ -48,7 +64,7 @@ for (const [year, units] of Object.entries(catalog)) {
     }
   }
 }
-await writeFile(new URL('word-sources.json', output), JSON.stringify(Object.fromEntries(originals)));
+await writeFile(new URL('word-sources.json', library), JSON.stringify(Object.fromEntries(originals)));
 
 // The new booklet has no token annotations. Link regular inflections back to
 // unambiguous dictionary headwords, without modifying the dictionary or the saved spelling.
@@ -81,7 +97,7 @@ for (const [word, { senses = [] }] of entries) {
 for (const region of bookletRegions) {
   const catalog = JSON.parse(await readFile(new URL(region+'/catalog.json', output), 'utf8'));
   for (const year of Object.keys(catalog)) {
-    const file = new URL(region+'/' + year + '.json', output);
+    const file = new URL(region+'/' + year + '.json', library);
     const paper = JSON.parse(await readFile(file, 'utf8'));
     for (const unit of paper.units) {
       const tokens = new Set(JSON.stringify(unit).toLowerCase().match(/[a-z]+/g));

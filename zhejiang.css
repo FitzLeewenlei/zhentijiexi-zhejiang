@@ -311,12 +311,12 @@ mark[data-mark] {color:inherit;border-radius:3px;background:var(--highlight);box
   padding: .4rem .7rem;
   cursor: pointer;
 }
-#account-form label {
+#account-form label, #password-form label {
   display: grid;
   gap: .25rem;
   margin-block: .8rem;
 }
-#account-form input {
+#account-form input, #password-form input {
   font: inherit;
   padding: .5rem .65rem;
   border: 1px solid #d2d2d7;
@@ -348,3 +348,7 @@ mark[data-mark] {color:inherit;border-radius:3px;background:var(--highlight);box
   .site-filing { width:100%; gap:2px 12px; }
   .page-footer { gap:2px; }
 }
+
+.no-analysis [data-mode="analysis"],.no-wordbook :is(#wordbook-open,#wordbook-save,#word-marks,#mark-status){display:none!important}
+#change-password{margin:10px 0 18px}
+#change-password summary{cursor:pointer;font-size:14px}

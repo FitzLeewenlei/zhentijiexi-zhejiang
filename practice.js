@@ -154,8 +154,10 @@ function paperContent(unit, lookupText) {
   return html;
 }
 function results(unit, answers) {
-  if (unit.sheetId) {
-    const intro='<p class="exam-score">本卷仅收录题目，以下为你的作答，暂不评分。</p>';
+  if (unit.sheetId || unit.withoutAnalysis) {
+    const intro=unit.withoutAnalysis
+      ? '<p class="exam-score">以下为你的作答。当前账号未开通答案与解析。</p>'
+      : '<p class="exam-score">本卷仅收录题目，以下为你的作答，暂不评分。</p>';
     if((unit.kind||unit.id)==='writing')return intro+'<h3>我的作文</h3><p>'+E(answers.writing||'未作答')+'</p>';
     return intro + unit.questions.map(q=>{
       const options=q.options||unit.options||unit.groups?.[q.group].options;
@@ -196,7 +198,7 @@ export function createPractice({year, unit, sections, lookupText}) {
   const root = $('#lesson-content'), actions = $('#practice-actions'), dialog = $('#check-dialog');
   const hasQuestions = Boolean(unit.questions?.length || id === 'writing');
   const total = unit.questions?.reduce((n,q)=>n+(q.pair?2:1),0) || 1;
-  const review = unit.sheetId ? '查看作答' : '核对答案';
+  const review = unit.sheetId || unit.withoutAnalysis ? '查看作答' : '核对答案';
   const detail = unit.sheetId ? '原文查词' : '查看详细解析';
   const showCheck = '<button type="button" class="exam-primary" data-check>' + icon(unit.sheetId?'file':'check') + review+'</button>';
   const navButton = (offset, text) => {

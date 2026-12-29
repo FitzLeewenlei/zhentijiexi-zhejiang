@@ -4,6 +4,10 @@ import helmet from 'helmet';
 import cors from 'cors';
 import { rateLimit } from 'express-rate-limit';
 import { connect } from './db.js';
+import { adminAuth } from './admin-auth.js';
+import { adminRouter } from './admin.js';
+import { libraryRouter } from './library.js';
+import { denied } from './access.js';
 import { auth } from './auth.js';
 import { practiceRouter } from './practice.js';
 import { settingsRouter } from './settings.js';
@@ -29,9 +33,16 @@ await pool.query('SELECT revision FROM user_settings LIMIT 0');
 await pool.query('SELECT revision, sheet FROM practice_sheets LIMIT 0');
 await pool.query('SELECT user_id, word, color FROM word_marks LIMIT 0');
 await pool.query('SELECT bucket FROM auth_throttle LIMIT 0');
+await pool.query('SELECT user_id, disabled, expires_at, last_login, provinces, revision, practice, analysis, wordbook FROM account_access LIMIT 0');
+await pool.query('SELECT registration, guests, revision FROM site_access LIMIT 0');
+await pool.query('SELECT digest FROM registration_codes LIMIT 0');
+await pool.query('SELECT actor FROM admin_events LIMIT 0');
+await pool.query('SELECT id, username, password_hash, enabled, last_login FROM admin_accounts LIMIT 0');
+await pool.query('SELECT digest, admin_id, expires_at FROM admin_sessions LIMIT 0');
 const cleanup = setInterval(async () => {
   try {
     await pool.query('DELETE FROM auth_throttle WHERE window_start < UTC_TIMESTAMP()-INTERVAL 1 DAY');
+    await pool.query('DELETE FROM admin_sessions WHERE expires_at < UTC_TIMESTAMP(3)');
     await pool.query('DELETE FROM sessions WHERE expires_at < UTC_TIMESTAMP()');
   } catch (error) { console.error('Session cleanup failed', error.code); }
 }, 3600000);
@@ -73,14 +84,17 @@ app.use('/api', cors((req, callback) => callback(null, {
   credentials: true,
   methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS']
 })));
+const { router, requireUser, libraryAccess, createUser } = auth(pool, {
+  secret, secureCookies, usernameKey: users.has('username_key'),
+  updatedAt: users.has('updated_at') && !/(?:VIRTUAL|STORED) GENERATED/i.test(users.get('updated_at').extra)
+});
+app.use('/api/library',rateLimit({
+  windowMs:60000,limit:process.env.NODE_ENV==='test'?5000:600,legacyHeaders:false,standardHeaders:'draft-8'
+}),libraryAccess,libraryRouter());
 app.use('/api', rateLimit({
   windowMs: 60_000, limit: 180, standardHeaders: 'draft-8', legacyHeaders: false,
   handler: (_req, _res, next) => next(new HttpError(429, 'RATE_LIMIT', '请求过于频繁，请稍后重试。'))
 }));
-const { router, requireUser } = auth(pool, {
-  secret, secureCookies, usernameKey: users.has('username_key'),
-  updatedAt: users.has('updated_at') && !/(?:VIRTUAL|STORED) GENERATED/i.test(users.get('updated_at').extra)
-});
 app.get('/api/health', async (_req, res) => {
   const [[row]] = await pool.query('SELECT DATABASE() AS db');
   const isolatedTest = process.env.NODE_ENV === 'test' && row.db === 'zhejiang_exam_test';
@@ -92,6 +106,11 @@ app.use(['/api/wordbook', '/api/word-marks', '/api/settings', '/api/practice'], 
   if (expected && expected !== req.user.id) {
     return next(new HttpError(409, 'ACCOUNT_CHANGED', '当前登录账号已变更，请重试。'));
   }
+  next();
+});
+app.use('/api/admin',adminAuth(pool,secureCookies),adminRouter(pool,createUser));
+app.use(['/api/wordbook','/api/word-marks'],(req,_res,next)=>{
+  if (!req.user.access.wordbook) throw denied('当前账号未开通单词本。');
   next();
 });
 app.use('/api/wordbook', wordbook(pool, columns));

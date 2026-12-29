@@ -48,6 +48,40 @@ try {
   await reader.route('**/api/auth/me', route => route.fulfill({
     status: 401, json: { error: { code: 'AUTH_REQUIRED', message: '请先登录。' } }
   }));
+  // Check the real click behavior without sending a browser request to the registry.
+  const registry = 'https://beian.miit.gov.cn/';
+  await reader.route(registry, route => route.fulfill({ contentType: 'text/html', body: '<title>ICP</title>' }));
+  const probe = await reader.newPage();
+  const lessonRequests = [];
+  probe.on('request', request => {
+    const { pathname } = new URL(request.url());
+    if (/^\/data\/\d{4}\//.test(pathname)) lessonRequests.push(pathname);
+  });
+  await openLesson(probe, 2026, 'bank');
+  assert.deepEqual(lessonRequests, ['/data/2026/bank.json']);
+  for (const view of ['lesson', 'restricted']) {
+    if (view === 'restricted') {
+      await probe.goto(new URL('/restricted.html', base).href);
+      assert.equal(await probe.locator('script,form,#main').count(), 0);
+    }
+    const filing = probe.locator('footer .site-filing');
+    const icp = filing.getByRole('link', { name: '鲁ICP备2026004734号-3', exact: true });
+    assert.ok((await filing.innerText()).includes('知行拾页'));
+    assert.equal(await icp.getAttribute('href'), registry);
+    assert.equal(await icp.getAttribute('target'), '_blank');
+    assert.ok((await icp.getAttribute('rel')).includes('noopener'));
+    for (const width of [1440, 768, 390, 320]) {
+      await probe.setViewportSize({ width, height: 844 });
+      await icp.scrollIntoViewIfNeeded();
+      const bounds = await icp.boundingBox();
+      assert.ok(bounds && bounds.width > 0 && bounds.x >= 0 && bounds.x + bounds.width <= width, view + ' ' + width);
+    }
+    const [tab] = await Promise.all([reader.waitForEvent('page', { timeout: 5000 }), icp.click()]);
+    await tab.waitForURL(registry);
+    await tab.close();
+  }
+  await probe.close();
+  console.log('Verified on-demand lesson loading and both ICP links at four widths.');
   const workers = await Promise.all(Array.from({ length: 4 }, () => reader.newPage()));
   await Promise.all(workers.map(async (page, index) => {
     const errors = [];

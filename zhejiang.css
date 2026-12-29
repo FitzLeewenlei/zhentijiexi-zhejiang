@@ -175,3 +175,13 @@ main {max-width:1120px;padding-top:26px;padding-bottom:24px}
 #settings-status:empty { display: none; }
 #settings-status { padding-inline: .75rem; font-size: .85rem; }
 #account-form label[hidden] { display: none; }
+
+.page-footer { align-items:center; flex-wrap:wrap; gap:10px 20px; font-size:13px; line-height:1.7; }
+.site-filing { display:flex; align-items:center; flex-wrap:wrap; gap:4px 16px; margin-right:auto; color:#626269; }
+.page-footer a { display:inline-flex; align-items:center; gap:5px; min-height:32px; color:#555560; }
+.page-footer a:hover, .page-footer a:focus-visible { color:#005bb5; text-decoration:underline; }
+@media (max-width:540px) {
+  .page-footer, .site-filing { justify-content:center; }
+  .site-filing { width:100%; gap:2px 12px; }
+  .page-footer { gap:2px; }
+}

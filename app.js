@@ -65,7 +65,7 @@ async function navigate(y,id,{push=true,keepDrawer=false,anchor='',initial=false
   $('#year').value=year;sidebar();nav();
   const target=catalog[year].find(u=>u.id===id);
   $('#lesson-title').textContent=target.title;
-  document.title=year+' '+target.title+' · 浙江省专升本英语历年真题解析';
+  document.title=year+' '+target.title+' · 浙江省专升本英语历年真题解析 · 知行拾页';
   $('#main').setAttribute('aria-busy','true');
   if(!initial)window.scrollTo({top:0,behavior:'instant'});
   const link=new URL(location.href);link.searchParams.set('year',year);link.searchParams.set('unit',id);link.hash=anchor;
@@ -288,7 +288,7 @@ document.addEventListener('click',e=>{
   if(b.dataset.target){jump('tr-'+b.dataset.target);return}
   if(b.id==='prev-q'||b.id==='next-q'){const ids=[...questions.keys()];openAnswer(ids[ids.indexOf(activeQuestion)+(b.id==='prev-q'?-1:1)]);return}
   if(b.id==='locate'){const idx=questions.get(activeQuestion)?.sentenceIndex;$('#answer-dialog').close();if(idx!=null)jump('s-'+(idx+1));return}
-  if(b.matches('.section-tabs a,.page-footer a')){e.preventDefault();jump(b.hash.slice(1));return}
+  if(b.matches('.section-tabs a,.page-footer a[href="#main"]')){e.preventDefault();jump(b.hash.slice(1));return}
   if(b.id==='expand-all'){
     const cards=$$('.sentence-card'),open=!cards.every(d=>d.open);
     cards.forEach(d=>d.open=open);b.innerHTML=(open?'全部收起 ':'全部展开 ')+icon('expand');

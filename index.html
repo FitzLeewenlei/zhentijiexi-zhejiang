@@ -47,6 +47,9 @@
     <button type="button" class="type-link" id="wordbook-open" aria-label="我的单词本" title="我的单词本" aria-haspopup="dialog" aria-controls="wordbook-dialog">
       <span class="type-icon" data-icon="book"></span><span class="type-card-name">我的单词本</span>
     </button>
+    <template id="study-entry-template"><a class="type-link study-entry" href="/study/" id="study-entry" title="学习中心" aria-label="学习中心">
+      <span class="type-icon" data-icon="calendar"></span><span class="type-card-name">学习中心</span>
+    </a></template>
   </nav>
   <div class="sidebar-year"><label for="year">年份</label><div class="select-wrap"><select id="year" aria-label="选择真题年份"></select><span class="year-chevron" aria-hidden="true">⌄</span></div></div>
   <button class="sidebar-year-shortcut" id="sidebar-year-shortcut" aria-label="展开侧栏选择年份" title="选择年份" hidden><span data-icon="calendar"></span><span id="sidebar-year-value">2026</span></button>
@@ -66,6 +69,7 @@
     <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">鲁ICP备2026004734号-3</a>
     <!-- public-security-filing -->
   </div>
+  <button class="text-button" type="button" id="report-lesson" hidden>题目纠错</button>
   <a href="#main">回到顶部</a>
 </footer>
 </main></div>
@@ -127,7 +131,8 @@
   <form id="account-form">
     <label>用户名<input name="username" autocomplete="username" required placeholder="字母、数字、下划线或连字符"></label>
     <label>密码<input name="password" type="password" autocomplete="current-password" required></label>
-    <label id="invite-row" hidden>邀请码<input name="invite" maxlength="64" autocomplete="off" placeholder="请输入一次性邀请码"></label>
+    <details id="renew-row"><summary>使用激活码登录或续期</summary><label>激活码<input name="renew" maxlength="64" autocomplete="off" placeholder="如无激活码，请留空"></label><small>兑换后按激活码重新设置权限和有效期。</small></details>
+    <label id="invite-row" hidden>邀请码或激活码<input name="invite" maxlength="64" autocomplete="off" placeholder="请输入一次性邀请码"></label>
     <label id="account-confirm-row" hidden>确认密码<input name="confirmation" type="password" autocomplete="new-password"></label>
     <div class="dictionary-actions">
       <button type="submit" id="account-submit">登录</button>
@@ -136,6 +141,7 @@
   </form>
   <div id="account-profile" hidden>
     <p>已登录为 <strong id="account-username"></strong>　<span id="account-id"></span></p>
+    <a class="study-jump" href="/study/">进入学习中心 · 作业、错题与统计</a>
     <details id="change-password"><summary>修改密码</summary>
       <form id="password-form">
         <label>当前密码<input type="password" name="current" autocomplete="current-password" required></label>

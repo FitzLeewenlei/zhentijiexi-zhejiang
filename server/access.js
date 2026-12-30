@@ -29,9 +29,10 @@ export async function sitePolicy(db, lock = false) {
 }
 
 // Claim and account creation commit together. A duplicate username never burns a code.
-export async function registerAccess(db, id, invite) {
+export async function registerAccess(db, id, invite, redeem) {
   const { registration } = await sitePolicy(db, true);
   if (registration === 'closed') throw denied('暂未开放注册，请使用已有账号登录。');
+  if(typeof invite==='string' && /^ZX-[A-Za-z0-9_-]{24}$/.test(invite.trim()))return redeem(db,id,invite.trim());
   if (registration === 'invite') {
     const code = typeof invite === 'string' ? invite.trim() : '';
     if (!code) throw denied('请输入管理员发放的邀请码。');

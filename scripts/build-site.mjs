@@ -8,7 +8,8 @@ await mkdir(library,{recursive:true});
 await rm(new URL('word-sources.json',output),{force:true});
 const admin = new URL('admin/',output);
 await mkdir(admin,{recursive:true});
-for (const name of ['index.html','admin.css','admin.js']) {
+await cp(new URL('../study/',import.meta.url),new URL('study/',output),{recursive:true});
+for (const name of ['index.html','admin.css','admin.js','teaching.html','teaching.js','docx.js','grades.js']) {
   await copyFile(new URL('../admin/'+name,import.meta.url),new URL(name,admin));
 }
 for (const name of [

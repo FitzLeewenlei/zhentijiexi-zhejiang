@@ -41,7 +41,7 @@ export function adminAuth(pool,secureCookies) {
     if (/^[a-zA-Z0-9_-]{43}$/.test(value ?? '')) req.adminDigest=digest(value);
     next();
   });
-  auth.use(json({limit:'8kb'}));
+  auth.use((req,res,next)=>req.path.startsWith('/editor/')||req.path.startsWith('/school/')?next():json({limit:'8kb'})(req,res,next));
   auth.post('/login',loginLimit,async(req,res)=>{
     const {username,password}=req.body ?? {};
     if (typeof username!=='string' || !/^[a-z0-9_-]{3,32}$/i.test(username) ||

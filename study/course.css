@@ -1,0 +1,87 @@
+:root{font:15px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;color:#162846;background:#f4f7fc;--blue:#285ac9;--muted:#63738d;--line:#e0e7f3;--soft:#f0f5ff}
+*{box-sizing:border-box}
+body,h1,h2,h3,p{margin:0}
+[hidden]{display:none!important}a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{width:min(1160px,92%);margin:auto}
+header,.bar{background:white;border-bottom:1px solid var(--line)}
+.row,nav,.brand,.tools,.split,.cell{display:flex;align-items:center;gap:12px}
+header .row{height:70px}
+.brand{font-size:20px;font-weight:750;color:#192f52;gap:9px}
+.brand svg{width:34px}.label{border-left:1px solid var(--line);padding-left:17px;margin-left:5px}
+#me{margin-left:auto;color:var(--muted);max-width:26%;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+.back{border:1px solid var(--line);border-radius:9px;padding:6px 14px;font-size:14px}
+nav{overflow-x:auto;gap:28px;scrollbar-width:thin}
+nav button{flex:none;padding:15px 3px;border:0;border-bottom:3px solid transparent;border-radius:0;color:var(--muted)}
+nav [aria-current]{border-color:var(--blue);color:var(--blue);font-weight:650}
+main{padding:30px 0 90px}
+h1{font-size:25px;letter-spacing:-.5px}h2{font-size:18px;margin-bottom:14px}h3{font-size:16px;margin:16px 0 7px}
+.split{justify-content:space-between;margin:0 0 18px;flex-wrap:wrap}.split h2{margin:0}
+.tools{flex-wrap:wrap;align-items:end;gap:10px}
+p,small,.muted{color:var(--muted)}small{font-size:13px}
+p+p{margin-top:8px}
+p,td,.text,.item{overflow-wrap:anywhere}
+.text{white-space:pre-wrap;line-height:1.84}
+button,input,select,textarea{font:inherit;color:inherit;border:1px solid #d4deee;background:white;padding:9px 12px;min-width:0;max-width:100%;border-radius:8px;line-height:1.5}
+button{cursor:pointer;transition:background .12s;font-size:14px;font-weight:500;white-space:nowrap}
+button:hover{color:var(--blue);background:var(--soft)}
+button:disabled{opacity:.53;cursor:default}
+button.primary{background:var(--blue);color:white;border-color:var(--blue)}
+button.primary:hover{background:#1745ac}
+button.danger{color:#b12b39}
+button.light{border:none;padding:6px;background:transparent;color:var(--blue)}
+button.light:hover{background:var(--soft)}
+input:not([type=checkbox],[type=radio]),select,textarea{width:100%;display:block}
+textarea{resize:vertical;min-height:78px}
+input[type=checkbox],input[type=radio]{width:17px;height:17px;accent-color:var(--blue);vertical-align:middle;margin:0 7px 1px 0}
+label{font-size:14px;color:#354967;display:block}
+label input,label select,label textarea{margin-top:5px;font-size:15px}
+:focus-visible{outline:3px solid #a9c3ff;outline-offset:2px}
+.tools label{min-width:110px;flex:1}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+.grid>.card{margin:0}
+.grid+.card,.grid+.grid{margin-top:18px}
+.stack{display:grid;gap:14px;min-width:0}
+.card,.stat{padding:23px 25px;border:1px solid var(--line);border-radius:16px;background:white;box-shadow:0 3px 10px #223d6e04;min-width:0;margin:0 0 18px}
+.stat{margin:0;padding:17px 20px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:20px}
+.stat strong{display:block;font-size:30px;letter-spacing:-.6px;font-variant-numeric:tabular-nums}
+.stat:first-child{background:#244db0;color:white;border-color:#244db0}
+.stat:first-child small{color:#d9e6ff}
+.item{padding:16px 0;border-top:1px solid var(--line)}.item:first-child{padding-top:0;border:0}.item:last-child{padding-bottom:0}
+.tag{background:#eaf1ff;color:#2552ae;border-radius:7px;padding:4px 9px;font-size:13px;white-space:nowrap}
+.ok{color:#08795a;background:#e5f7ef}.warn{background:#fff3da;color:#975100}
+.empty{padding:28px 0;text-align:center;color:var(--muted)}
+.scroll{max-width:100%;overflow:auto}
+table{border-collapse:collapse;width:100%;text-align:left;font-size:14px}
+td,th{padding:12px 10px;border-bottom:1px solid #e9eef6;min-width:76px;max-width:380px}
+th{color:#61718b;background:#f6f8fd;font-weight:500;white-space:nowrap}
+td button{margin:3px}tr:last-child td{border:0}
+summary{cursor:pointer;color:var(--blue);font-weight:550}
+details[open]>summary{margin-bottom:12px}
+details+details{margin-top:10px}
+fieldset{border:1px solid var(--line);border-radius:12px;padding:15px;min-width:0;margin:0}
+legend{font-weight:650;padding:0 8px}
+.choice{display:flex;gap:8px;align-items:baseline;border:1px solid var(--line);border-radius:9px;padding:11px 15px;cursor:pointer;overflow-wrap:anywhere}
+.choice:has(:checked){color:var(--blue);background:var(--soft);border-color:#86a8ef}
+.choice input{flex:none}.choice:hover{background:#f8faff}
+#notice{position:sticky;top:8px;z-index:5;background:#fff1ee;color:#982634;border-radius:12px;border:1px solid #f4cecb;padding:12px 16px;margin-bottom:12px}
+#toast{position:fixed;bottom:28px;left:50%;transform:translateX(-50%);width:max-content;max-width:94%;padding:12px 18px;border-radius:12px;color:white;background:#142952;z-index:10;box-shadow:0 8px 25px #14337827}
+.note{background:#f1f6ff;border-radius:10px;padding:13px 16px;color:#355b94;font-size:14px}
+.progress{display:grid;grid-template-columns:53px 1fr 67px;align-items:center;gap:10px;margin-bottom:10px;font-size:13px;color:#526989}
+progress{width:100%;accent-color:#4470df}
+.progress b{text-align:right}
+.hero{background:#eaf1ff;padding:18px 24px;border:1px solid #d7e4ff;border-radius:15px}
+.sticky{position:sticky;bottom:0;z-index:3;background:#fffffffa;border-top:1px solid var(--line);padding:13px;display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap}
+.samples{font-size:13px;white-space:pre-wrap;color:#4e617d}
+select{max-width:100%}
+@media(max-width:780px){
+:root{font-size:14px}
+.wrap{width:94%}.grid{grid-template-columns:minmax(0,1fr);gap:14px}.stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.card{padding:17px 14px;margin-bottom:14px}.stat{padding:12px 14px}.stat strong{font-size:26px}
+header .row{height:60px}.brand{font-size:16px;gap:6px}.brand svg{width:28px}.label{display:none}
+nav{gap:18px}nav button{padding:12px 0;font-size:14px}main{padding-top:19px}
+h1{font-size:21px}h2{font-size:17px}.tools{gap:8px}.tools label{min-width:120px}.hero{padding:16px}.back{font-size:13px;padding:5px 10px}
+td,th{padding:10px 7px;font-size:13px}fieldset{padding:12px}
+input:not([type=checkbox],[type=radio]),select,textarea{font-size:16px}
+}

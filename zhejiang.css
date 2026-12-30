@@ -352,3 +352,8 @@ mark[data-mark] {color:inherit;border-radius:3px;background:var(--highlight);box
 .no-analysis [data-mode="analysis"],.no-wordbook :is(#wordbook-open,#wordbook-save,#word-marks,#mark-status){display:none!important}
 #change-password{margin:10px 0 18px}
 #change-password summary{cursor:pointer;font-size:14px}
+.study-entry,.study-jump{text-decoration:none;color:#245bad}
+.study-entry[hidden],#report-lesson[hidden]{display:none!important}
+.study-jump{display:block;margin:14px 0;padding:12px;border-radius:10px;background:#eef5ff}
+#renew-row{margin:8px 0;color:#5d6f82;font-size:13px}
+#renew-row summary{cursor:pointer}

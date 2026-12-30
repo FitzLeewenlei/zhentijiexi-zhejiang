@@ -120,3 +120,9 @@ textarea{border:1px solid var(--line);resize:vertical;min-height:135px;border-ra
 #enter{width:100%;padding:12px 14px;font-size:15px;margin-top:2px}
 .signin-card small{display:block;text-align:center;margin-top:24px;font-size:12px}
 @media(max-width:460px){.signin-card{padding:26px 22px}}
+#teaching-link{background:#ffffff0d;border:1px solid #ffffff30;border-radius:10px;color:white;padding:12px 14px;display:flex;flex-direction:column;gap:4px;margin:0 0 12px;font-weight:600}
+#teaching-link span{color:#a6bce5;font-size:12px;font-weight:400}
+#teaching-link:hover{background:#365dc9}
+aside{overflow-y:auto}
+@media(max-width:930px){#teaching-link{display:inline-block;position:absolute;top:11px;left:41%;font-size:12px;padding:7px 9px}#teaching-link span{display:none}}
+@media(max-width:500px){.owner strong{max-width:66px}#teaching-link{left:44%}}

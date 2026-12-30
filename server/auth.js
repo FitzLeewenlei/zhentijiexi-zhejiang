@@ -7,6 +7,7 @@ import { verifyPassword } from './passwords.js';
 import { transaction } from './db.js';
 import { HttpError, invalid } from './errors.js';
 
+import { redeem } from './course-access.js';
 import { checkAccount, registerAccess, sitePolicy } from './access.js';
 
 const ttlSeconds = 7 * 24 * 60 * 60;
@@ -122,7 +123,7 @@ export function auth(pool, { secret, secureCookies, usernameKey, updatedAt }) {
     try {
       result = await transaction(pool, async db => {
         const user = await createUser(db,username,hash);
-        await registerAccess(db,user.id,req.body.invite);
+        await registerAccess(db,user.id,req.body.invite,redeem);
         return { user, token: await openSession(db, user) };
       });
     } catch (error) {
@@ -157,6 +158,7 @@ export function auth(pool, { secret, secureCookies, usernameKey, updatedAt }) {
       } else if (result.upgrade) {
         await db.execute('UPDATE users SET password_hash=? WHERE id=CAST(? AS UNSIGNED)', [result.upgrade, user.id]);
       }
+      if(req.body.activation)await redeem(db,user.id,req.body.activation);
       return openSession(db, user);
     });
     respond(res, user, token, 200);

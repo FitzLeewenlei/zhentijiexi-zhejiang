@@ -1,5 +1,7 @@
 # 知行拾页 · 独立管理后台
 
+参阅 [教学管理与学生学习中心](teaching.md) 和 [Windows 自动补拉](windows-backup.md)。
+
 后台地址为 [www.yameiedu.bond/admin/](https://www.yameiedu.bond/admin/)，仅在部署完成且浏览器满足现有访问限制时可用。建议在自己的设备上收藏此地址。学生登录框、个人中心和首页均不放管理链接。后台使用原 HTTPS 端口，不新增端口或云服务。
 
 ## 第一次使用
@@ -23,7 +25,7 @@ read -r revision
 ./deploy/release.sh stage "$revision"
 ```
 
-在已暂存版本目录中，以能读取对应环境文件的受信任身份核对迁移计划。原九表版本预计只新增六张表。若出现未预计的改表、删除或其他业务库，先查明差异。
+在已暂存版本目录中，以能读取对应环境文件的受信任身份核对迁移计划。完整教学版共 25 张业务表，原九表版本预计新增 16 张，已部署独立管理后台的 15 表版本预计新增 10 张。若出现未预计的改表、删除或其他业务库，先查明差异。
 
 ```sh
 cd "/srv/zhejiang-exam/releases/$revision"
@@ -38,7 +40,7 @@ node --env-file=/etc/zhejiang-exam/server.env server/migrate.js --verify
 node --env-file=/etc/zhejiang-exam/server.env server/check-db.js
 ```
 
-新增表为 account_access、site_access、registration_codes、admin_events、admin_accounts、admin_sessions。核对原账号、词本、笔迹及答题记录，检查备份与恢复脚本是否按固定九表工作，确保覆盖全部新增表。只将 dist 作为静态根目录。题库目录仍可静态读取，具体题目与浙江原句索引移至 server/library，由 /api/library/ 校验权限后提供。不要额外挂载源代码、备份或原有静态题库路径。
+后台基础表为 account_access、site_access、registration_codes、admin_events、admin_accounts、admin_sessions。教学功能另增 classes、class_members、access_templates、activation_cards、lesson_versions、assignments、quiz_attempts、review_questions、lesson_feedback、study_minutes。核对原账号、词本、笔迹及答题记录，检查备份与恢复脚本是否按固定九表工作，确保覆盖全部新增表。只将 dist 作为静态根目录。题库目录仍可静态读取，具体题目与浙江原句索引移至 server/library，由 /api/library/ 校验权限后提供。不要额外挂载源代码、备份或原有静态题库路径。
 
 ### 创建管理员
 
@@ -54,7 +56,7 @@ node --env-file=/etc/zhejiang-exam/migration.env server/admin-account.js create 
 ### 切换与复核
 
 - 生产环境确认 NODE_ENV 为 production。单层 Nginx 反代应设置 TRUST_PROXY_HOPS=1，覆盖转发的 Host、X-Forwarded-Proto、X-Forwarded-For。管理接口仅接受本站同源请求。
-- 比对当前 Nginx 配置与 deploy/aliyun-restricted.conf，保留原有预览访问规则。确保 /admin/ 能在原受限通道内提供 /admin/index.html，并确保 /admin/ 下资源、/api/admin/ 和 /api/library/ 也受原有访问限制。若有配置修改，先验证 nginx -t 再平滑重载。不要用模板覆盖现场预览规则。检查旧静态缓存是否到期，尤其是此前缓存的脚本和试卷。
+- 比对当前 Nginx 配置与 deploy/aliyun-restricted.conf，保留原有预览访问规则。确保 /admin/ 能在原受限通道内提供 /admin/index.html，并确保 /admin/ 和 /study/ 下资源、/api/admin/、/api/study/ 和 /api/library/ 也受原有访问限制。若有配置修改，先验证 nginx -t 再平滑重载。不要用模板覆盖现场预览规则。检查旧静态缓存是否到期，尤其是此前缓存的脚本和试卷。
 - 回到部署仓库，以发布账号执行 `./deploy/release.sh publish "$revision"`。验证健康检查、已部署版本、主页及独立管理页。用未获预览权限的浏览器核实公网仍显示备案页且管理接口受限。若原预览已过期，需恢复授权的受限访问方式。
 - 用不同浏览器核对学生无法调用后台、同名学生和管理员登录互不影响、两套会话分别退出。登录失败时核对代理来源、访问授权与数据库迁移，勿移除鉴权。检查旧题库静态地址无法提供试卷正文。
 - 如发布异常，先恢复原受限访问并停止写入，核对新增数据，再以发布账号执行 `./deploy/release.sh rollback "$previous"`，其中 previous 为此前记录的完整旧版本号。旧代码不校验新增权限，不可在旧版本上对外开放。保留新增表与备份，核对恢复结果后再恢复原访问范围。

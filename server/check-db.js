@@ -8,7 +8,7 @@ try {
   const { users, words } = await schemaInfo(pool);
   const [tables] = await pool.query(`
     SELECT TABLE_NAME AS name, ENGINE AS engine FROM information_schema.TABLES
-    WHERE TABLE_SCHEMA=DATABASE() AND TABLE_NAME IN ('users','wordbook_items','sessions','wordbook_imports','user_settings','d1_accounts','auth_throttle','practice_sheets','word_marks','account_access','site_access','registration_codes','admin_events','admin_accounts','admin_sessions')`);
+    WHERE TABLE_SCHEMA=DATABASE() AND TABLE_NAME IN ('users','wordbook_items','sessions','wordbook_imports','user_settings','d1_accounts','auth_throttle','practice_sheets','word_marks','account_access','site_access','registration_codes','admin_events','admin_accounts','admin_sessions','classes','class_members','access_templates','activation_cards','lesson_versions','assignments','quiz_attempts','review_questions','lesson_feedback','study_minutes')`);
   const [grants] = await pool.query('SHOW GRANTS');
   const allowed = new Set(['USAGE','SELECT','INSERT','UPDATE','DELETE']);
   const reviewGrants = grants.some(row => {

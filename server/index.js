@@ -8,6 +8,10 @@ import { adminAuth } from './admin-auth.js';
 import { adminRouter } from './admin.js';
 import { libraryRouter } from './library.js';
 import { denied } from './access.js';
+import { classroomRouter } from './course-access.js';
+import { studyRouter,teacherRouter } from './study.js';
+import { editorRouter } from './lessons.js';
+import { teachingTables } from './migrations.js';
 import { auth } from './auth.js';
 import { practiceRouter } from './practice.js';
 import { settingsRouter } from './settings.js';
@@ -39,6 +43,7 @@ await pool.query('SELECT digest FROM registration_codes LIMIT 0');
 await pool.query('SELECT actor FROM admin_events LIMIT 0');
 await pool.query('SELECT id, username, password_hash, enabled, last_login FROM admin_accounts LIMIT 0');
 await pool.query('SELECT digest, admin_id, expires_at FROM admin_sessions LIMIT 0');
+for (const [name,,fields] of teachingTables) await pool.query('SELECT '+fields+' FROM '+name+' LIMIT 0');
 const cleanup = setInterval(async () => {
   try {
     await pool.query('DELETE FROM auth_throttle WHERE window_start < UTC_TIMESTAMP()-INTERVAL 1 DAY');
@@ -90,7 +95,7 @@ const { router, requireUser, libraryAccess, createUser } = auth(pool, {
 });
 app.use('/api/library',rateLimit({
   windowMs:60000,limit:process.env.NODE_ENV==='test'?5000:600,legacyHeaders:false,standardHeaders:'draft-8'
-}),libraryAccess,libraryRouter());
+}),libraryAccess,libraryRouter(pool));
 app.use('/api', rateLimit({
   windowMs: 60_000, limit: 180, standardHeaders: 'draft-8', legacyHeaders: false,
   handler: (_req, _res, next) => next(new HttpError(429, 'RATE_LIMIT', '请求过于频繁，请稍后重试。'))
@@ -101,14 +106,19 @@ app.get('/api/health', async (_req, res) => {
   res.json({ status: 'ok', database: 'connected', ...(isolatedTest && { isolatedTest: true }) });
 });
 app.use('/api/auth', express.json({ limit: '8kb' }), router);
-app.use(['/api/wordbook', '/api/word-marks', '/api/settings', '/api/practice'], requireUser, (req, _res, next) => {
+app.use(['/api/wordbook', '/api/word-marks', '/api/settings', '/api/practice','/api/study'], requireUser, (req, _res, next) => {
   const expected = req.get('X-Wordbook-Account');
   if (expected && expected !== req.user.id) {
     return next(new HttpError(409, 'ACCOUNT_CHANGED', '当前登录账号已变更，请重试。'));
   }
   next();
 });
-app.use('/api/admin',adminAuth(pool,secureCookies),adminRouter(pool,createUser));
+app.use('/api/study',studyRouter(pool));
+app.use('/api/admin',adminAuth(pool,secureCookies));
+app.use('/api/admin/school',classroomRouter(pool));
+app.use('/api/admin/editor',editorRouter(pool));
+app.use('/api/admin/teacher',teacherRouter(pool));
+app.use('/api/admin',adminRouter(pool,createUser));
 app.use(['/api/wordbook','/api/word-marks'],(req,_res,next)=>{
   if (!req.user.access.wordbook) throw denied('当前账号未开通单词本。');
   next();

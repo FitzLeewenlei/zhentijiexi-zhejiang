@@ -154,11 +154,15 @@ function paperContent(unit, lookupText) {
   return html;
 }
 function results(unit, answers) {
+  const sample=unit.writingReview;
+  const extraWriting=sample&& !unit.withoutAnalysis?'<p>'+E(sample.answer)+'</p><p>'+E(sample.why)+'</p>':'';
   if (unit.sheetId || unit.withoutAnalysis) {
+    const reviewed=unit.questions?.some(q=>q.a||q.answerText||q.why);
     const intro=unit.withoutAnalysis
       ? '<p class="exam-score">以下为你的作答。当前账号未开通答案与解析。</p>'
-      : '<p class="exam-score">本卷仅收录题目，以下为你的作答，暂不评分。</p>';
-    if((unit.kind||unit.id)==='writing')return intro+'<h3>我的作文</h3><p>'+E(answers.writing||'未作答')+'</p>';
+      : reviewed?'<p class="exam-score">以下为你的作答及已补充的参考解析。</p>':
+        '<p class="exam-score">本卷仅收录题目，以下为你的作答，暂不评分。</p>';
+    if((unit.kind||unit.id)==='writing')return intro+'<h3>我的作文</h3><p>'+E(answers.writing||'未作答')+'</p>'+extraWriting;
     return intro + unit.questions.map(q=>{
       const options=q.options||unit.options||unit.groups?.[q.group].options;
       const response=(key,label='')=>{
@@ -169,12 +173,13 @@ function results(unit, answers) {
         response(i ? q.n+'-2' : q.n,part.replace(/^（\s*）/,'')+'　')).join('') : response(q.n);
       const fix=answers[q.n+'-fix'];
       return '<div class="exam-result"><b>'+questionLabel(q)+'</b><div>'+body+
+        (q.a||q.answerText?'<p>参考　'+E(q.a||q.answerText)+'</p>':'')+(q.why?'<p>'+E(q.why)+'</p>':'')+
         (q.correction?'<p>改正　'+E(fix||'未填写')+'</p>':'')+'</div></div>';
     }).join('');
   }
   if (unit.id === 'writing') {
     return '<h3>我的作文</h3><p>' + E(answers.writing || '未作答') + '</p><h3>参考范文</h3><p>' +
-      E(unit.essayTitle) + '</p>' + unit.passages.map(p => '<p>' + E(p.en) + '</p>').join('');
+      E(unit.essayTitle) + '</p>' + unit.passages.map(p => '<p>' + E(p.en) + '</p>').join('')+extraWriting;
   }
   let correct = 0, graded = 0;
   const rows = unit.questions.map(q => {
@@ -193,7 +198,7 @@ function results(unit, answers) {
   return score + (graded < unit.questions.length ? '<p>主观题和无确定选项的题目请对照解析，不计入自动评分。</p>' : '') + rows.join('');
 }
 
-export function createPractice({year, unit, sections, lookupText}) {
+export function createPractice({year, unit, lesson, sections, lookupText}) {
   const id = unit.kind || unit.id, index = sections.findIndex(s => s.id === unit.id);
   const root = $('#lesson-content'), actions = $('#practice-actions'), dialog = $('#check-dialog');
   const hasQuestions = Boolean(unit.questions?.length || id === 'writing');
@@ -253,6 +258,7 @@ export function createPractice({year, unit, sections, lookupText}) {
     update();
     save();
   }
+  let lastSubmission;
   function check() {
     if (!ready) return;
     pins.close();
@@ -263,6 +269,29 @@ export function createPractice({year, unit, sections, lookupText}) {
       '<button type="button" class="exam-primary" data-mode="analysis">'+detail + icon('arrow') + '</button></div>';
     dialog.showModal();
     dialog.scrollTop = 0;
+    if(Account.user?.access?.practice && Object.values(answers).some(v=>v.trim())){
+      const status=document.createElement('p');
+      status.className='exam-score';
+      $('.answer-modal-content',dialog).prepend(status);
+      const data=JSON.stringify(answers);
+      if(lastSubmission?.data!==data)lastSubmission={data,token:crypto.randomUUID()};
+      const saved=lastSubmission;
+      const send=async()=>{
+        status.textContent='正在记录本次练习…';
+        try{
+          const result=await Account.request('/study/submit',{method:'POST',body:{
+            lesson,edition:unit.editionNumber||0,token:saved.token,answers:JSON.parse(data)
+          }});
+          status.textContent=result.duplicate?'本次练习已记录。':'练习已记入学习中心。'+
+            (result.graded?' 已答客观题正确 '+result.right+' / '+result.graded+'，错题已自动整理。':'');
+        }catch(error){
+          status.textContent='练习统计未同步。'+error.message;
+          const retry=document.createElement('button');
+          retry.type='button';retry.textContent='重试';retry.onclick=send;status.append(retry);
+        }
+      };
+      void send();
+    }
   }
   function report(message, state) {
     const status = $('#draft-status');
@@ -297,6 +326,7 @@ export function createPractice({year, unit, sections, lookupText}) {
     update();
   }
   function openStore() {
+    lastSubmission=undefined;
     pins.close();
     store?.destroy();
     apply({answers:{},strokes:[]});

@@ -22,7 +22,7 @@ const Account = (() => {
       const headers = new Headers();
       if (body !== undefined) headers.set('Content-Type', 'application/json');
       if (method !== 'GET') headers.set('X-Zhejiang-Request', '1');
-      if (user && (path.startsWith('/wordbook') || path.startsWith('/practice/') || path === '/word-marks' || path === '/settings' || path === '/auth/password' || path === '/auth/logout')) headers.set('X-Wordbook-Account', user.id);
+      if (user && (path.startsWith('/wordbook') || path.startsWith('/practice/') || path.startsWith('/study/') || path === '/word-marks' || path === '/settings' || path === '/auth/password' || path === '/auth/logout')) headers.set('X-Wordbook-Account', user.id);
       response = await fetch('/api' + path, {
         method, credentials: 'same-origin',
         headers,
@@ -50,6 +50,14 @@ const Account = (() => {
     document.querySelector('#account-id').textContent=user?'ID '+user.id:'';
     opener.textContent = user?.username ?? '登录 / 注册';
     form.hidden = Boolean(user);
+    const studyLink=document.querySelector('#study-entry');
+    if(!user)studyLink?.remove();
+    else if(!studyLink){
+      const link=document.querySelector('#study-entry-template').content.cloneNode(true);
+      hydrateIcons(link);
+      document.querySelector('.mode-nav').append(link);
+    }
+    document.querySelector('#renew-row').hidden=registering;
     profile.hidden = !user;
     submit.textContent = title;
     mode.textContent = registering ? '已有账号，去登录' : '注册新账号';
@@ -94,7 +102,7 @@ const Account = (() => {
 
   opener.addEventListener('click', open);
   document.querySelector('#account-close').addEventListener('click', () => dialog.close());
-  dialog.addEventListener('close', () => { form.elements.password.value = ''; form.elements.confirmation.value = ''; form.elements.invite.value = ''; });
+  dialog.addEventListener('close', () => { form.elements.password.value = ''; form.elements.confirmation.value = ''; form.elements.invite.value = ''; form.elements.renew.value=''; document.querySelector('#renew-row').open=false; });
   mode.addEventListener('click', () => {
     registering = !registering;
     if (registering) {
@@ -119,6 +127,10 @@ const Account = (() => {
     if (busy) return;
     const body = { username:form.elements.username.value, password:form.elements.password.value };
     if (registering) body.invite=form.elements.invite.value.trim();
+    else if(form.elements.renew.value.trim()){
+      if(!confirm('使用激活码会替换原有权限和有效期。确认兑换并登录？'))return;
+      body.activation=form.elements.renew.value.trim();
+    }
     if (registering && form.elements.confirmation.value !== body.password) {
       status.textContent = '两次输入的密码不一致。';
       return;

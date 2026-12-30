@@ -180,7 +180,7 @@ async function navigate(y,id,{push=true,keepDrawer=false,anchor='',initial=false
     wordSources=[];
     if(solving){
       if(unit.selection)$('#lesson-kicker').textContent=year+' 年'+unit.selection+'  /  '+(unit.edition||'刷题');
-      practice=createPractice({year, unit, sections:catalog[year], lookupText:booklet ? words : null});
+      practice=createPractice({year,unit,lesson:[province,year,unitId].join(':'),sections:catalog[year], lookupText:booklet ? words : null});
     }else if(booklet)renderOriginal();
     else render();
     if(!solving)Dictionary.paintMarks($('#lesson-content'));
@@ -481,6 +481,7 @@ window.addEventListener('popstate',()=>{
 });
 mobile.addEventListener('change',()=>{drawer=false;sidebar()});
 function applyAccess(){
+  $('#report-lesson').hidden=!Account.user;
   const a=Account.user?.access;
   for(const opt of $('#province').options)opt.disabled=Boolean(a&&!a.provinces.includes(opt.value));
   for(const b of $$('.mode-nav [data-mode]')) b.disabled=a?.[b.dataset.mode]===false;
@@ -510,3 +511,21 @@ async function start(){
   await navigate(y,id,{view,region,push:false,anchor:location.hash,initial:true});
 }
 start();
+
+$('#report-lesson').onclick=async()=>{
+  if(!Account.user||!year)return;
+  const message=prompt('请填写题号和问题描述。请勿填写个人信息。')?.trim();
+  if(!message)return;
+  try{
+    await Account.request('/study/feedback',{method:'POST',body:{lesson:[province,year,unitId].join(':'),message}});
+    alert('已提交纠错，谢谢你的反馈。');
+  }catch(e){alert(e.message);}
+};
+let lastActive=0;
+for(const name of ['pointerdown','keydown','scroll']){
+  document.addEventListener(name,()=>{if(Account.user&&document.visibilityState==='visible')lastActive=Date.now();},{capture:true,passive:true});
+}
+setInterval(()=>{
+  if(Account.user && !document.hidden && Date.now()-lastActive<60000)
+    void Account.request('/study/minute',{method:'POST',body:{}}).catch(()=>{});
+},30000);

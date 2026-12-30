@@ -2,14 +2,15 @@ import { readFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { Router } from 'express';
 import { bookletRegions } from './booklets.js';
+import { editedPaper } from './lessons.js';
 import { denied } from './access.js';
 import { HttpError } from './errors.js';
 
 // Some cloze passages include the missing words inside their blank spans.
 function practiceOnly(unit) {
-  const { id,title,topic,options,directions,note,prompt,figure,table,underlined } = unit;
+  const { id,title,topic,options,directions,note,prompt,figure,table,underlined,editionNumber } = unit;
   return {
-    id,title,topic,options,directions,note,prompt,figure,table,underlined,withoutAnalysis:true,
+    id,title,topic,options,directions,note,prompt,figure,table,underlined,editionNumber,withoutAnalysis:true,
     questions: unit.questions?.map(({n,stem,options})=>({n,stem,options})),
     passages: ['writing','c2e'].includes(id) ? [] : unit.passages.map(({en,spans,targets})=>{
       for (const [start,end] of spans) en=en.slice(0,start)+'_'.repeat(end-start)+en.slice(end);
@@ -18,7 +19,7 @@ function practiceOnly(unit) {
   };
 }
 
-export function libraryRouter() {
+export function libraryRouter(pool) {
   const router = Router();
   const root = new URL('./library/',import.meta.url);
   router.get('/word-sources.json',(req,res)=>{
@@ -44,8 +45,9 @@ export function libraryRouter() {
       if (error.code==='ENOENT') throw new HttpError(404,'UNKNOWN_PAPER','试题不存在。');
       throw error;
     }
-    if (a && !a.analysis && region==='data') return res.json(practiceOnly(JSON.parse(source)));
-    res.type('json').send(source);
+    const data=await editedPaper(pool,region,year,JSON.parse(source),!a||a.analysis);
+    if (a && !a.analysis && region==='data') return res.json(practiceOnly(data));
+    res.json(data);
   });
   return router;
 }
